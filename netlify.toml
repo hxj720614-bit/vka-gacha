@@ -1,0 +1,22 @@
+# Netlify 配置：纯静态站，不需要构建步骤
+[build]
+  publish = "."
+  command = ""
+
+# 数据文件别缓存太久，改了 songs.js 好让访客尽快看到
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# 基础安全头（不影响 iframe 播放 B 站，别加 X-Frame-Options）
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "no-referrer-when-downgrade"
+    X-Content-Type-Options = "nosniff"

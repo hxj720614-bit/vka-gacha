@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="V 家传说曲抽卡：抽一首中日 V 家的名曲，凑齐你自己的曲库。非官方同人企划，免费无登录。">
+<title>V家传说抽卡</title>
+<link rel="preconnect" href="https://i0.hdslb.com">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fc;color:#24233b;font-family:system-ui,-apple-system,sans-serif}main{max-width:760px;margin:auto;padding:24px 16px 48px}header{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;letter-spacing:2px;color:#62647b}.hero{text-align:center;border:1px solid #d9e1eb;border-radius:26px;background:radial-gradient(circle at 75% 0,#e1d5ff,transparent 60%),radial-gradient(circle at 10% 100%,#c4fff0,transparent 70%),white;padding:30px 16px 24px;margin:20px 0;position:relative;overflow:hidden}.eyebrow{font-size:11px;letter-spacing:4px;color:#666180;font-weight:900}h1{font-size:clamp(26px,7vw,44px);letter-spacing:-2px;margin:12px 0 4px;line-height:1.2}p{font-size:13px;color:#66647d;line-height:1.65}.orb{width:108px;height:108px;margin:23px auto 12px;border-radius:50%;background:linear-gradient(145deg,#fff 0%,#a9efdf 40%,#a99dec 76%,#fff 100%);display:grid;place-items:center;box-shadow:0 12px 30px #8379c64d,inset 0 0 0 5px #ffffff80;font-size:51px;color:white;text-shadow:0 3px 8px #8c8bb3}.rolling .orb{animation:spin .45s ease-in-out infinite}@keyframes spin{50%{transform:translateY(-9px) rotate(22deg);filter:brightness(1.25)}}.actions{display:flex;gap:9px;max-width:440px;margin:20px auto 0}button{font:inherit;font-weight:750;cursor:pointer;border:0;border-radius:12px;padding:13px 16px;background:#fff;color:#454160;border:1px solid #d8d9e8}button.primary{background:#33304e;color:white;border:1px solid #33304e}.actions button{flex:1}button:disabled{opacity:.5;cursor:default}.section{display:flex;align-items:center;justify-content:space-between;margin:25px 0 10px}h2{font-size:17px;margin:0}.section span{font-size:12px;color:#77748e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}.grid>*{min-width:0}.song{min-height:145px;border-radius:15px;border:1px solid #dce2ef;padding:13px 11px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;overflow:hidden;text-align:left;width:100%;min-width:0;font-weight:inherit;color:inherit;gap:7px}.song b{font-size:15px;overflow-wrap:anywhere}.song small{font-size:11px;line-height:1.6;color:#55536d;overflow-wrap:anywhere}.song .new{font-weight:900;font-size:12px;letter-spacing:1px;color:#635880}.locked{background:#e9eaf1;color:#a5a6b5;border-style:dashed}.song a{font-size:11px;color:#454160;text-decoration:underline}.new{font-size:10px;color:#a34475;font-weight:800}.tools{display:flex;gap:8px;flex-wrap:wrap}.tools button{padding:8px 12px;font-size:12px}.empty{padding:24px;text-align:center;border:1px dashed #d2d5e0;border-radius:14px;color:#77748e;font-size:13px}.footer{font-size:11px;color:#77748e;margin-top:25px}.footer a{color:inherit}.result .song{animation:appear .32s both}@keyframes appear{from{opacity:0;transform:translateY(7px) scale(.96)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+a.song{color:inherit;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}a.song:hover{transform:translateY(-3px);box-shadow:0 5px 15px #8379c633}a.song:focus-visible{outline:3px solid #7461bd;outline-offset:3px}.video-link{font-size:11px;font-weight:750;color:#55536d}.draw-note,.link-note{font-size:11px;margin:9px 0 0}.link-note{margin:0 0 9px}.thumb{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#ffffff80}.muted{color:#77748e;font-size:11px}
+button.song{font-weight:inherit;width:100%;color:inherit;cursor:pointer;text-align:left;transition:transform .15s}button.song:hover{transform:translateY(-3px)}.share-sina{background:#e6162d;color:#fff;border-color:#e6162d}.sharebar{margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}.sharebar button{flex:1;min-width:135px}.song:focus-visible{outline:3px solid #7461bd;outline-offset:3px}.video-message{font-size:12px;color:#454160;margin:10px 0;white-space:pre-wrap}.video-message:empty{display:none}button.song:disabled{opacity:.8}.footer{line-height:1.8}h1{letter-spacing:-1px}.video-link{overflow-wrap:anywhere}
+[hidden]{display:none!important}.shared-hero{padding:24px 16px}.shared-hero h1{font-size:clamp(24px,6vw,36px)}.shared-hero .actions{margin-top:14px}.shared-hero .actions button{font-size:17px}.shared-cta{width:100%;margin-top:18px;font-size:17px}.shared-note{text-align:center}.sharebar button{min-width:145px}.share-help{font-size:11px;margin:0 0 12px}.shared-hero p{margin:8px 0}
+.thumb-frame{position:relative;width:100%;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;border-radius:8px;background:linear-gradient(145deg,#e6e2fa,#d9f5ee);flex-shrink:0}.thumb-frame .thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#24233b;border-radius:0}.thumb-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:5px;color:#625c82;font-size:10px;line-height:1.3}.thumb-placeholder strong{font-size:26px;line-height:1}.thumb-frame img[hidden]{display:none!important}
+/* ── 稀有度：顶部色带 + 徽章 ── */
+.song{position:relative}
+.song::before{content:'';position:absolute;left:0;top:0;width:100%;height:4px;background:#d8dae8}
+.song.t-legend::before{background:linear-gradient(90deg,#f6c445,#f08a3c,#f6c445)}
+.song.t-million::before{background:linear-gradient(90deg,#a37bef,#6f7ef0)}
+.song.t-hall::before{background:linear-gradient(90deg,#5fb4e8,#54d3c0)}
+.song.t-novice::before{background:#dfe2ee}
+.badges{position:absolute;right:9px;top:11px;z-index:2;display:flex;gap:4px;align-items:center}
+.rarity{font-size:9px;font-weight:900;letter-spacing:1px;padding:2px 6px;border-radius:99px;background:#ffffffdd;color:#666180}
+.song.t-legend .rarity{background:#f6c445;color:#4a3200}
+.song.t-million .rarity{background:#8b7bec;color:#fff}
+.song.t-hall .rarity{background:#4fb0dd;color:#fff}
+.lang-tag{font-size:9px;font-weight:900;padding:2px 5px;border-radius:99px;background:#eceffe;color:#4f5cae}
+.lang-tag.ja{background:#ffe9f3;color:#c03c78}
+/* ── 中/日筛选按钮 ── */
+button.seg.on{background:#33304e;color:#fff;border-color:#33304e}
+/* ── 播放浮层（B 站官方外嵌播放器） ── */
+#player{position:fixed;inset:0;z-index:60;background:#1a1830e6;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;backdrop-filter:blur(4px);animation:fadein .18s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.player-box{width:min(100%,880px);background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px #0006;display:flex;flex-direction:column;max-height:100%}
+.player-bar{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid #e6e8f2}
+.player-bar .t{flex:1;font-size:13px;font-weight:800;color:#24233b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player-bar a,.player-bar button{font-size:12px;padding:8px 12px;border-radius:9px;text-decoration:none;font-weight:750;flex-shrink:0}
+.player-bar a{background:#00a1d6;color:#fff}
+.player-bar button{border:1px solid #d8d9e8;color:#454160}
+.player-srcs{display:flex;gap:6px;padding:10px 14px 0;flex-wrap:wrap}
+.player-srcs button{padding:6px 13px;font-size:12px;border-radius:99px;border:1px solid #d8d9e8;background:#fff;color:#55536d;font-weight:750}
+.player-srcs button.on{background:#33304e;color:#fff;border-color:#33304e}
+.player-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.player-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-tip{padding:9px 14px 12px;font-size:11px;color:#77748e;line-height:1.6}
+
+</style>
+</head>
+<body><main>
+<header><span>中 V &amp; 日 V / 曲库企划</span><span>POWERED BY BILIBILI</span></header>
+
+<section id="sharedView" hidden>
+  <div class="hero shared-hero">
+    <div class="eyebrow">SHARED GACHA RESULT</div>
+    <h1 id="sharedHeading">V家传说抽卡</h1>
+    <p>看看别人抽到了什么！</p>
+    <div class="actions"><button class="primary" onclick="startMyGacha()">我也要抽</button></div>
+  </div>
+  <div class="section"><h2>抽卡结果</h2><span id="sharedCount"></span></div>
+  <p class="link-note">点卡片可以去 B 站听原曲。</p>
+  <div id="sharedResults" class="grid result"></div>
+  <button class="primary shared-cta" onclick="startMyGacha()">我也要抽</button>
+  <p class="shared-note">免费・无需登录</p>
+</section>
+
+<div id="gameView">
+  <section class="hero" id="hero">
+    <div class="eyebrow">MILLION PLAY COLLECTION</div>
+    <h1>V家传说抽卡</h1>
+    <p>抽一首中日 V 家的名曲，凑齐只属于你的曲库！</p>
+    <div class="orb" aria-hidden="true">♫</div>
+    <div id="status" aria-live="polite">今天会遇见哪一首呢？</div>
+    <div id="dbStatus" class="draw-note"></div>
+    <div class="actions"><button id="one" onclick="draw(1)">抽 1 张</button><button class="primary" id="ten" onclick="draw(10)">抽 10 张</button></div>
+    <p class="draw-note">所有曲目等概率出现！抽 10 张时不会重复同一首曲名。</p>
+  </section>
+
+  <div class="section"><h2>抽卡结果</h2><span id="total">累计 0 抽</span></div>
+  <p class="link-note">点卡片去 B 站听原曲。UP 主禁止外站播放时，B 站页面里会给出提示。</p>
+  <div class="empty" id="results">还没有抽过。</div>
+
+  <div class="sharebar"><button class="share-sina" id="shareSina" onclick="shareWeibo()" disabled>分享到微博</button><button id="copy" onclick="copyResult()" disabled>复制全部结果</button><button id="saveImage" onclick="saveResultImage()" disabled>保存结果图</button></div>
+  <p class="share-help">可以把整手牌分享出去。超过字数限制时，用结果链接和全曲入图。</p>
+  <p id="shareStatus" class="video-message" aria-live="polite"></p>
+
+  <div class="section"><h2>传说曲库</h2><span id="progress"></span></div>
+  <div class="tools"><button class="seg on" id="f-all" onclick="setLang('')">全部</button><button class="seg" id="f-zh" onclick="setLang('zh')">中V</button><button class="seg" id="f-ja" onclick="setLang('ja')">日V</button><button id="toggle" onclick="toggleCollection()">显示未获得的</button><button onclick="reset()">清空记录</button></div>
+  <div class="tools" style="margin:12px 0"><input id="search" placeholder="搜曲名 / P主" style="flex:1;min-width:120px;padding:9px;border:1px solid #d8d9e8;border-radius:10px"><select id="era" aria-label="年份" style="padding:8px;border-radius:10px;border:1px solid #d8d9e8"><option value="">全部年份</option></select></div>
+  <p id="videoStatus" class="video-message" aria-live="polite"></p>
+  <div class="grid" id="collection"></div>
+  <div class="tools" style="margin-top:10px"><button id="prev" onclick="pageMove(-1)">上一页</button><span id="pageInfo" class="muted" style="align-self:center;font-size:12px"></span><button id="next" onclick="pageMove(1)">下一页</button></div>
+</div>
+
+<p class="footer">非官方同人企划，与 B 站、Vsinger、Crypton 均无关联。曲目元数据来自 B 站公开搜索接口，封面与视频版权归各 P 主 / 版权方所有，播放、点赞、投币请回 B 站原稿支持作者。曲库条目与播放量有滞后，不代表官方统计。数据来源：<a href="https://www.bilibili.com" target="_blank" rel="noopener">bilibili</a>。声库名录参考 <a href="https://vsinger.com" target="_blank" rel="noopener">Vsinger</a>。觉得哪条不该出现，删掉 <code>data/songs.js</code> 里那一行即可。</p>
+</main>
+
+<!-- 播放浮层：点卡片弹内嵌播放器，可切 B 站 / YouTube / ニコニコ / ボカコレ -->
+<div id="player" hidden onclick="if(event.target===this)closePlayer()">
+  <div class="player-box">
+    <div class="player-bar">
+      <span class="t" id="playerTitle"></span>
+      <a id="playerOpen" href="#" target="_blank" rel="noopener">新窗口 ↗</a>
+      <button onclick="closePlayer()">关闭</button>
+    </div>
+    <div class="player-srcs" id="playerSrcs"></div>
+    <div class="player-frame"><iframe id="playerFrame" allowfullscreen scrolling="no" frameborder="0"></iframe></div>
+    <div class="player-tip" id="playerTip">播放器由各平台提供。黑屏或提示无法播放时，通常是 UP 主关闭了外站嵌入——点右上「新窗口」即可。</div>
+  </div>
+</div>
+
+<script src="data/songs.js"></script>
+<script>
+'use strict';
+const $ = (id) => document.getElementById(id);
+const SONGS = window.SONGS || [];
+const KEY = 'vka-gacha-v1';
+const PAGE = 60;
+const TAG = '#V家传说抽卡';
+
+/* ───────── 稀有度 ───────── */
+const TIERS = { legend: '传说', million: '殿堂', hall: '优秀', novice: '新人' };
+const tierOf = (p) => (p >= 1e7 ? 'legend' : p >= 1e6 ? 'million' : p >= 1e5 ? 'hall' : 'novice');
+
+/* ───────── 数据 ───────── */
+// 原站 SEED 顺序不可变；这里同理：分享码存的是下标，加歌只能往后追加。
+const DB = SONGS.map((s, i) => ({ ...s, _i: i }));
+const byId = new Map(DB.map((s) => [s.bvid, s]));
+
+let state = { counts: {}, total: 0, last: [] };
+let showAll = false, page = 0, busy = false, langFilter = '';
+
+try {
+  const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (saved && saved.state && saved.state.counts) {
+    state = {
+      counts: saved.state.counts || {},
+      total: Number(saved.state.total) || 0,
+      last: Array.isArray(saved.state.last) ? saved.state.last : [],
+    };
+  }
+} catch (e) { /* 隐私模式：只在内存里玩 */ }
+
+state.last = state.last.filter((x) => x && byId.has(x.id));
+
+const norm = (s) => String(s || '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
+
+function save() {
+  try {
+    localStorage.setItem(KEY, JSON.stringify({ db: DB.map(({ _i, ...r }) => r), state }));
+  } catch (e) {
+    $('shareStatus').textContent = '浏览器不允许本地记录，这次抽的关掉页面就没了。';
+  }
+}
+
+/* ───────── 缩略图 ───────── */
+function thumbSrc(s, w, h) {
+  if (!s.cover) return '';
+  return s.cover.replace(/@\d+w_\d+h_1c\.webp$/, `@${w}w_${h}h_1c.webp`);
+}
+
+function makeThumb(s) {
+  const frame = document.createElement('div');
+  frame.className = 'thumb-frame';
+  const ph = document.createElement('div');
+  ph.className = 'thumb-placeholder';
+  const note = document.createElement('strong');
+  note.textContent = '♫';
+  const msg = document.createElement('span');
+  msg.textContent = '封面加载中…';
+  ph.append(note, msg);
+  frame.append(ph);
+  if (!s.cover) { msg.textContent = '暂无封面'; return frame; }
+
+  const img = document.createElement('img');
+  img.className = 'thumb';
+  img.alt = '';
+  img.hidden = true;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.referrerPolicy = 'no-referrer';
+  img.onload = () => { img.hidden = false; };
+  img.onerror = () => { msg.textContent = '封面加载失败'; img.remove(); };
+  img.src = thumbSrc(s, 480, 270);
+  frame.append(img);
+  return frame;
+}
+
+/* ───────── 卡片 ───────── */
+function card(s, fresh, count, locked) {
+  const tier = tierOf(s.play || 0);
+  const d = document.createElement(locked ? 'article' : 'button');
+  if (!locked) d.type = 'button';
+  d.className = (locked ? 'song locked' : 'song') + ' t-' + tier;
+
+  if (locked || fresh) {
+    const top = document.createElement('div');
+    top.className = 'new';
+    top.textContent = locked ? '???' : 'NEW';
+    d.append(top);
+  }
+
+  if (!locked) {
+    const badges = document.createElement('div');
+    badges.className = 'badges';
+    const lt = document.createElement('span');
+    lt.className = 'lang-tag ' + (s.lang === 'ja' ? 'ja' : 'zh');
+    lt.textContent = s.lang === 'ja' ? '日' : '中';
+    lt.title = s.lang === 'ja' ? '日文原曲（B 站搬运稿）' : '中文原创稿';
+    const r = document.createElement('span');
+    r.className = 'rarity';
+    r.textContent = TIERS[tier];
+    badges.append(lt, r);
+    d.append(badges);
+  }
+
+  const b = document.createElement('b');
+  b.textContent = locked ? '未获得' : s.title;
+  const small = document.createElement('small');
+  small.textContent = locked
+    ? '还没遇见的曲子'
+    : (s.artist || 'P主未知') + (s.year ? ' · ' + s.year + ' 年' : '') + (count ? ' · ×' + count : '');
+
+  if (!locked) {
+    const label = document.createElement('span');
+    label.className = 'video-link';
+    label.textContent = '▶ B 站 ↗';
+    d.append(makeThumb(s), b, small, label);
+    d.addEventListener('click', () => openSong(s));
+  } else {
+    d.append(b, small);
+  }
+  return d;
+}
+
+/* ───────── 播放浮层（多渠道） ───────── */
+let curSong = null, curSrc = 'bili';
+
+// 每个渠道三种能力：能不能内嵌播放、打开时的外链、没有 ID 时的说明。
+// 数据里只有 bvid 是必有的；yt / nico 以后补上了就自动升级成精确嵌入，没有就退化为按曲名搜索。
+const SRC_DEFS = [
+  {
+    id: 'bili', label: 'B 站',
+    embed: (s) => s.bvid
+      ? 'https://player.bilibili.com/player.html?bvid=' + s.bvid +
+        '&page=1&high_quality=1&danmaku=1&autoplay=1&isOutside=true'
+      : '',
+    open: (s) => 'https://www.bilibili.com/video/' + s.bvid,
+    tip: () => '',
+  },
+  {
+    id: 'yt', label: 'YouTube',
+    embed: (s) => s.yt ? 'https://www.youtube.com/embed/' + s.yt + '?autoplay=1&rel=0' : '',
+    open: (s) => s.yt
+      ? 'https://www.youtube.com/watch?v=' + s.yt
+      : 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.title + ' ' + (s.artist || '')),
+    tip: (s) => s.yt ? '' : '曲库没收录这首的 YouTube 原稿号，已改为按曲名搜索——点「新窗口」直接在 YouTube 搜。',
+  },
+  {
+    id: 'nico', label: 'ニコニコ',
+    embed: (s) => s.nico ? 'https://embed.nicovideo.jp/watch/' + s.nico + '?autoplay=1' : '',
+    open: (s) => s.nico
+      ? 'https://www.nicovideo.jp/watch/' + s.nico
+      : 'https://www.nicovideo.jp/search/' + encodeURIComponent(s.title),
+    tip: (s) => s.nico ? '' : '没有这首的 sm 号，已改为按曲名搜索——点「新窗口」直接在ニコニコ 搜。',
+  },
+  {
+    id: 'boka', label: 'ボカコレ',
+    embed: () => '',
+    open: () => 'https://www.nicovideo.jp/tag/' + encodeURIComponent('ボカコレ'),
+    tip: () => 'ボカコレ 是ニコニコ 的 V 家投稿祭，没有单曲播放器；「新窗口」会打开 ボカコレ 标签页，在里面按曲名再找。',
+  },
+];
+
+function renderSrcs() {
+  const box = $('playerSrcs');
+  box.replaceChildren();
+  SRC_DEFS.forEach((d) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = d.label;
+    b.className = curSrc === d.id ? 'on' : '';
+    b.onclick = () => switchSrc(d.id);
+    box.append(b);
+  });
+}
+
+function switchSrc(id) {
+  const def = SRC_DEFS.find((d) => d.id === id);
+  if (!def || !curSong) return;
+  curSrc = id;
+  renderSrcs();
+  $('playerOpen').href = def.open(curSong);
+
+  const emb = def.embed(curSong);
+  const frame = document.querySelector('.player-frame');
+  const f = $('playerFrame');
+  const tip = def.tip(curSong) ||
+    '播放器由各平台提供。黑屏或提示无法播放时，通常是作者关闭了外站嵌入——点右上「新窗口」。';
+
+  if (emb) {
+    frame.style.display = '';
+    f.src = emb;
+    $('playerTip').textContent = tip;
+  } else {
+    frame.style.display = 'none';
+    f.src = 'about:blank';
+    $('playerTip').textContent = tip;
+  }
+}
+
+function openSong(s) {
+  if (!s) return;
+  curSong = s;
+  $('playerTitle').textContent = s.title + ' — ' + (s.artist || '');
+  $('player').hidden = false;
+  document.body.style.overflow = 'hidden';
+  switchSrc(s.bvid ? 'bili' : 'yt');
+}
+
+function closePlayer() {
+  $('player').hidden = true;
+  $('playerFrame').src = 'about:blank';
+  document.body.style.overflow = '';
+  curSong = null;
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !$('player').hidden) closePlayer();
+});
+
+/* ───────── 渲染 ───────── */
+function render() {
+  const pool = langFilter ? DB.filter((s) => (s.lang || 'zh') === langFilter) : DB;
+  const owned = pool.filter((s) => state.counts[s.bvid]).length;
+  const cnN = DB.filter((s) => (s.lang || 'zh') !== 'ja').length;
+  const jaN = DB.length - cnN;
+
+  $('progress').textContent = owned + ' / ' + pool.length + ' 首' +
+    (langFilter ? '' : '（中 ' + cnN + ' · 日 ' + jaN + '）');
+  $('total').textContent = '累计 ' + state.total + ' 抽';
+  $('dbStatus').textContent = '曲库 ' + DB.length + ' 首 · 中文 ' + cnN + ' / 日文 ' + jaN +
+    ' · 免费 · 无需登录';
+
+  const q = norm($('search').value);
+  const year = $('era').value;
+  const filtered = pool.filter((s) =>
+    (showAll || state.counts[s.bvid]) &&
+    (!q || norm(s.title + ' ' + (s.artist || '') + ' ' + (s.source || '')).includes(q)) &&
+    (!year || String(s.year) === year)
+  );
+
+  const max = Math.max(1, Math.ceil(filtered.length / PAGE));
+  page = Math.max(0, Math.min(page, max - 1));
+  $('pageInfo').textContent = (page + 1) + ' / ' + max + ' 页';
+  $('prev').disabled = page === 0;
+  $('next').disabled = page >= max - 1;
+
+  const grid = $('collection');
+  grid.replaceChildren();
+  filtered.slice(page * PAGE, page * PAGE + PAGE).forEach((s) => {
+    grid.append(card(s, false, state.counts[s.bvid] || 0, !state.counts[s.bvid]));
+  });
+  if (!grid.children.length) {
+    const p = document.createElement('p');
+    p.className = 'empty';
+    p.textContent = showAll ? '曲库是空的，先跑一次导入脚本。' : '还没有抽过卡，点上面的按钮开抽。';
+    grid.append(p);
+  }
+
+  const res = $('results');
+  const last = state.last.map((x) => byId.get(x.id)).filter(Boolean);
+  res.className = last.length ? 'grid result' : 'empty';
+  res.replaceChildren();
+  if (last.length) {
+    last.forEach((s, i) => res.append(card(s, state.last[i].fresh, 0, false)));
+  } else {
+    res.textContent = '还没有抽过。';
+  }
+  $('shareSina').disabled = $('copy').disabled = $('saveImage').disabled = !last.length;
+  $('toggle').textContent = showAll ? '只看已获得' : '显示未获得的';
+}
+
+/* ───────── 抽卡 ───────── */
+function pick(pool, excluded) {
+  const candidates = pool.filter((s) => !excluded.has(norm(s.title)));
+  if (!candidates.length) return null;
+  return candidates[Math.floor(Math.random() * candidates.length)];
+}
+
+function draw(n) {
+  if (busy || !DB.length) return;
+  // 抽卡池跟着中/日筛选走
+  const pool = langFilter ? DB.filter((s) => (s.lang || 'zh') === langFilter) : DB;
+  if (!pool.length) return;
+  if (pool.length < n) n = pool.length;
+  busy = true;
+  $('one').disabled = $('ten').disabled = true;
+  $('hero').classList.add('rolling');
+  $('status').textContent = '正在召唤传说曲目…';
+  $('shareStatus').textContent = '';
+
+  setTimeout(() => {
+    const excluded = new Set();
+    state.last = [];
+    for (let i = 0; i < n; i++) {
+      const s = pick(pool, excluded);
+      if (!s) break;
+      excluded.add(norm(s.title));
+      const fresh = !state.counts[s.bvid];
+      state.counts[s.bvid] = (state.counts[s.bvid] || 0) + 1;
+      state.last.push({ id: s.bvid, fresh });
+    }
+    state.total += state.last.length;
+    save();
+    render();
+    $('status').textContent = '抽完了！';
+    $('hero').classList.remove('rolling');
+    $('one').disabled = $('ten').disabled = false;
+    busy = false;
+  }, 480);
+}
+
+function toggleCollection() { showAll = !showAll; page = 0; render(); }
+
+function setLang(v) {
+  langFilter = v;
+  page = 0;
+  [['f-all', ''], ['f-zh', 'zh'], ['f-ja', 'ja']].forEach(([id, key]) => {
+    const el = $(id);
+    if (el) el.classList.toggle('on', langFilter === key);
+  });
+  render();
+}
+function pageMove(x) { page += x; render(); }
+
+function reset() {
+  if (busy || !confirm('清空所有收藏记录？曲库进度会归零。')) return;
+  state = { counts: {}, total: 0, last: [] };
+  save();
+  render();
+}
+
+['search', 'era'].forEach((id) => $(id).addEventListener('input', () => { page = 0; render(); }));
+document.getElementById('era').addEventListener('change', () => { page = 0; render(); });
+
+/* ───────── 分享 ───────── */
+// 分享格式：SEED 顺序不可变；每个下标编成 2 个 base64url 字符（上限 4096 首）
+const A64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+
+function encodeShare(rows) {
+  return rows.map((s) => {
+    const i = s._i;
+    if (!Number.isInteger(i) || i < 0 || i >= 4096) throw new Error('Unknown song');
+    return A64[i >> 6] + A64[i & 63];
+  }).join('');
+}
+function decodeShare(code) {
+  if (!/^[A-Za-z0-9_-]{2,64}$/.test(code) || code.length % 2) return [];
+  const ids = [];
+  for (let j = 0; j < code.length; j += 2) {
+    const i = A64.indexOf(code[j]) * 64 + A64.indexOf(code[j + 1]);
+    if (i < 0 || !DB[i]) return [];
+    ids.push(DB[i].bvid);
+  }
+  return ids;
+}
+const siteURL = () => /^https?:$/.test(location.protocol) ? location.origin + location.pathname : '';
+function resultURL(rows) {
+  const base = siteURL();
+  if (!base) return '';
+  const u = new URL(base);
+  u.searchParams.set('r', encodeShare(rows));
+  return u.href;
+}
+function currentRows() { return state.last.map((x) => byId.get(x.id)).filter(Boolean); }
+
+function sharedRows() {
+  const p = new URLSearchParams(location.search);
+  const code = p.get('r');
+  if (!code) return [];
+  const ids = decodeShare(code);
+  if (ids.length > 10 || !ids.length) return [];
+  return ids.map((id) => byId.get(id)).filter(Boolean);
+}
+function showShared() {
+  const rows = sharedRows();
+  if (!rows.length) {
+    $('sharedView').hidden = true;
+    $('gameView').hidden = false;
+    return;
+  }
+  $('gameView').hidden = true;
+  $('sharedView').hidden = false;
+  $('sharedHeading').textContent = 'V家传说抽卡 ' + rows.length + ' 抽结果！';
+  $('sharedCount').textContent = rows.length + ' 首';
+  $('sharedResults').replaceChildren(...rows.map((s) => card(s, false, 0, false)));
+}
+function startMyGacha() {
+  const u = new URL(location.href);
+  u.searchParams.delete('r');
+  u.searchParams.delete('result');
+  u.hash = '';
+  history.replaceState(null, '', u.href);
+  $('sharedView').hidden = true;
+  $('gameView').hidden = false;
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+window.addEventListener('popstate', showShared);
+
+function resultHeading(rows) { return 'V家传说抽卡 ' + rows.length + ' 抽结果！'; }
+function allText(rows) {
+  return resultHeading(rows) + '\n' + rows.map((s) => s.title).join('\n') + '\n' + TAG;
+}
+
+async function copyResult() {
+  const rows = currentRows();
+  if (!rows.length) return;
+  const url = resultURL(rows);
+  const t = allText(rows) + (url ? '\n' + url : '');
+  try {
+    await navigator.clipboard.writeText(t);
+    $('shareStatus').textContent = '已复制 ' + rows.length + ' 首的全部结果！';
+  } catch (e) {
+    const a = document.createElement('textarea');
+    a.value = t; a.readOnly = true; a.style.width = '100%';
+    $('shareStatus').replaceChildren(a);
+    a.select();
+  }
+}
+
+function shareWeibo() {
+  const rows = currentRows();
+  if (!rows.length) return;
+  const url = resultURL(rows);
+  if (!url) { $('shareStatus').textContent = '本地打开时没有可分享的网址，先部署到 Netlify / GitHub Pages。'; return; }
+  const title = resultHeading(rows) + rows.map((s) => '《' + s.title + '》').join(' ') + ' ' + TAG;
+  const p = 'https://service.weibo.com/share/share.php?url=' + encodeURIComponent(url) +
+    '&title=' + encodeURIComponent(title);
+  window.open(p, '_blank', 'noopener,noreferrer');
+  $('shareStatus').textContent = '已打开微博分享，' + rows.length + ' 首的完整结果在链接里。';
+}
+
+/* 结果图：纯 canvas 排文字（跨域封面会污染画布，不贴图） */
+function wrapText(ctx, text, width) {
+  const lines = [];
+  let line = '';
+  for (const ch of String(text)) {
+    if (line && ctx.measureText(line + ch).width > width) { lines.push(line); line = ch; }
+    else line += ch;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+async function saveResultImage() {
+  const rows = currentRows();
+  if (!rows.length) return;
+  try {
+    if (document.fonts) await document.fonts.ready;
+    const c = document.createElement('canvas');
+    const ctx = c.getContext('2d');
+    const W = 1080, cols = 2, cw = 468, gap = 16, pad = 64;
+    ctx.font = 'bold 29px system-ui, sans-serif';
+    const blocks = rows.map((s) => {
+      const title = wrapText(ctx, s.title, cw - 40);
+      ctx.font = '22px system-ui, sans-serif';
+      const artist = wrapText(ctx, (s.artist || '') + (s.year ? ' · ' + s.year : ''), cw - 40);
+      return { title, artist };
+    });
+    const rowH = Math.max(180, ...blocks.map((b) => 35 + b.title.length * 36 + b.artist.length * 28 + 28));
+    const step = rowH + 16;
+    c.width = W;
+    c.height = 240 + Math.ceil(rows.length / cols) * step + 90;
+
+    const g = ctx.createLinearGradient(0, 0, W, c.height);
+    g.addColorStop(0, '#e0d8ff');
+    g.addColorStop(1, '#d4fff3');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, c.width, c.height);
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#34304f';
+    ctx.font = 'bold 54px system-ui, sans-serif';
+    ctx.fillText('V家传说抽卡', 540, 90);
+    ctx.font = 'bold 32px system-ui, sans-serif';
+    ctx.fillText(rows.length + ' 抽结果！', 540, 145);
+    ctx.font = '23px system-ui, sans-serif';
+    ctx.fillText('MILLION PLAY COLLECTION', 540, 190);
+
+    rows.forEach((s, i) => {
+      const x = pad + (i % 2) * (cw + gap);
+      const y = 220 + Math.floor(i / 2) * step;
+      const b = blocks[i];
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(x, y, cw, rowH);
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#26243d';
+      ctx.font = 'bold 29px system-ui, sans-serif';
+      b.title.forEach((t, j) => ctx.fillText(t, x + 20, y + 48 + j * 36));
+      ctx.fillStyle = '#646078';
+      ctx.font = '22px system-ui, sans-serif';
+      b.artist.forEach((t, j) => ctx.fillText(t, x + 20, y + 48 + b.title.length * 36 + j * 28));
+    });
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#34304f';
+    ctx.font = 'bold 31px system-ui, sans-serif';
+    ctx.fillText(TAG, 540, c.height - 47);
+
+    c.toBlob((blob) => {
+      if (!blob) { $('shareStatus').textContent = '图片没生成出来。'; return; }
+      const a = document.createElement('a');
+      const u = URL.createObjectURL(blob);
+      a.href = u;
+      a.download = 'V家传说抽卡-' + rows.length + '抽.png';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(u), 60000);
+      $('shareStatus').textContent = '已保存 ' + rows.length + ' 首的结果图。';
+    }, 'image/png');
+  } catch (e) {
+    $('shareStatus').textContent = '图片没生成出来。';
+  }
+}
+
+/* ───────── 启动 ───────── */
+[...new Set(DB.map((s) => s.year).filter(Boolean))].sort((a, b) => b - a).forEach((y) => {
+  $('era').add(new Option(y + ' 年', String(y)));
+});
+if (!DB.length) {
+  $('status').textContent = '曲库还没导入';
+  $('dbStatus').textContent = '先跑 node scripts/import-bili.mjs 生成 data/songs.js';
+}
+render();
+showShared();
+</script>
+</body>
+</html>

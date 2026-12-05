@@ -1,0 +1,65 @@
+name: 每日更新曲库
+
+on:
+  schedule:
+    # 每天 UTC 03:17（北京时间 11:17）跑一次。避开整点，减少和别的任务撞车。
+    - cron: '17 3 * * *'
+  workflow_dispatch:        # 也能在 Actions 页面手动点运行
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-songs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓新曲（B 站搜索）
+        # 每词 2 页、1.2 万播放以上，合并进现有曲库
+        run: node scripts/import-bili.mjs --pages 2 --minplay 12000 --limit 1600 --merge
+        continue-on-error: true
+
+      - name: 清洗（去翻唱/教程/伴奏、同曲去重）
+        run: node scripts/filter-existing.mjs
+
+      - name: 补原稿号（YouTube / ニコニコ）
+        # 有 .enrich-state.json 就跳过已处理的，每天只补新歌
+        run: node scripts/enrich-pv.mjs --delay 1200
+        continue-on-error: true
+
+      - name: 体检
+        run: node scripts/audit.mjs || true
+
+      - name: 统计
+        run: |
+          node -e "
+          const S = require('./data/songs.json');
+          const l = S.reduce((m,s)=>(m[s.lang||'zh']=(m[s.lang||'zh']||0)+1,m),{});
+          const any = S.filter(s=>s.nico||s.yt).length;
+          console.log('曲库', S.length, '首｜中文', l.zh||0, '日文', l.ja||0, '｜有原稿号', any);
+          "
+
+      - name: 提交并推送
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/songs.js data/songs.json .enrich-state.json
+          if git diff --cached --quiet; then
+            echo "曲库没有变化，不提交。"
+          else
+            git commit -m "chore(曲库): 自动更新 $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
