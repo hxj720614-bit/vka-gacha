@@ -10,7 +10,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 30503457,
+  "play": 30515758,
   "duration": "3:2",
   "cover": "https://i0.hdslb.com/bfs/archive/cb57a835ced66703577b203f8dff9075dc2bc95b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -111,7 +111,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 23012153,
+  "play": 23029666,
   "duration": "3:39",
   "cover": "https://i2.hdslb.com/bfs/archive/3b475713e8e976c910160d8712f3d376a46f98da.jpg@480w_270h_1c.webp",
   "tags": [
@@ -136,7 +136,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 22238319,
+  "play": 22247524,
   "duration": "2:44",
   "cover": "https://i1.hdslb.com/bfs/archive/e3e43ede3d0d379f294a3bfc4a8730e07047da8b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -187,7 +187,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 19081608,
+  "play": 19087159,
   "duration": "3:31",
   "cover": "https://i1.hdslb.com/bfs/archive/a4c934ff0228fd78886a61e3bfbbe5d40b8f762a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -211,7 +211,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 17191154,
+  "play": 17198588,
   "duration": "2:58",
   "cover": "https://i0.hdslb.com/bfs/archive/56bafa53c974f4c60dc258dd42c8f1e9df278488.jpg@480w_270h_1c.webp",
   "tags": [
@@ -254,7 +254,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 16085294,
+  "play": 16093047,
   "duration": "3:3",
   "cover": "https://i2.hdslb.com/bfs/archive/90aa2fb1a20f53fb8d5616e6e2d51898d54f1167.jpg@480w_270h_1c.webp",
   "tags": [
@@ -275,7 +275,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 15890722,
+  "play": 15898534,
   "duration": "3:1",
   "cover": "https://i2.hdslb.com/bfs/archive/a96015ca8705340b1fa9b6ba33ba311f668c8fbc.jpg@480w_270h_1c.webp",
   "tags": [
@@ -297,7 +297,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 15125423,
+  "play": 15128420,
   "duration": "3:25",
   "cover": "https://i1.hdslb.com/bfs/archive/27d1479ac09bc0ce6bd1cf1fc981fed509607784.jpg@480w_270h_1c.webp",
   "tags": [
@@ -346,7 +346,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 13251778,
+  "play": 13255212,
   "duration": "2:41",
   "cover": "https://i1.hdslb.com/bfs/archive/47d88096db4772e08281e078bc9f77f73c4d694f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -368,7 +368,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 12054066,
+  "play": 12068516,
   "duration": "2:11",
   "cover": "https://i1.hdslb.com/bfs/archive/5655555cc56ed25a4c4b33eb2edf9845c7c83f8a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -464,7 +464,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 11548492,
+  "play": 11560028,
   "duration": "3:12",
   "cover": "https://i2.hdslb.com/bfs/archive/a46300f7974db5c140ba113259c9bbf2c7fe6d49.jpg@480w_270h_1c.webp",
   "tags": [
@@ -542,7 +542,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 9868273,
+  "play": 9872184,
   "duration": "2:53",
   "cover": "https://i2.hdslb.com/bfs/archive/f8e627edaf0c401dc27978c2180435839157e720.jpg@480w_270h_1c.webp",
   "tags": [
@@ -620,7 +620,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 8844067,
+  "play": 8848190,
   "duration": "2:53",
   "cover": "https://i1.hdslb.com/bfs/archive/cc1c78ae06376bcadf46abbf86e402f7a577f7b9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -669,7 +669,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 8428733,
+  "play": 8461142,
   "duration": "1:27",
   "cover": "https://i1.hdslb.com/bfs/archive/bb53c4819f2c45a4f85b52f650849a5ca407fe26.jpg@480w_270h_1c.webp",
   "tags": [
@@ -718,7 +718,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 8170072,
+  "play": 8175976,
   "duration": "2:32",
   "cover": "https://i2.hdslb.com/bfs/archive/fcd9feef58242a36db3e309eca88b4d21a3398cf.jpg@480w_270h_1c.webp",
   "tags": [
@@ -742,7 +742,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 8128184,
+  "play": 8130199,
   "duration": "2:25",
   "cover": "https://i1.hdslb.com/bfs/archive/02dae0d6f830ade998a29b3a567e0d8a7f158203.jpg@480w_270h_1c.webp",
   "tags": [
@@ -785,7 +785,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 7227663,
+  "play": 7229871,
   "duration": "2:43",
   "cover": "https://i1.hdslb.com/bfs/archive/93c3134fa63032a667b7e43279f9b0a616454fed.jpg@480w_270h_1c.webp",
   "tags": [
@@ -806,7 +806,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 7026260,
+  "play": 7028424,
   "duration": "3:37",
   "cover": "https://i1.hdslb.com/bfs/archive/cc37cf6541ef47cc12b4000b8754872c8be5bd8f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -908,7 +908,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2013,
-  "play": 6576029,
+  "play": 6578964,
   "duration": "4:42",
   "cover": "https://i2.hdslb.com/bfs/archive/25db4e0ef9f63f8cd032c2015454b845eb47f22f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -931,7 +931,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 6332773,
+  "play": 6338345,
   "duration": "3:29",
   "cover": "https://i1.hdslb.com/bfs/archive/c653d51bd98e087a9c4c0f3a9a19fe2fc8cf570d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -954,7 +954,7 @@ window.SONGS = [
   "lang": "ja",
   "source": "bokacore",
   "year": 2025,
-  "play": 6258010,
+  "play": 6260323,
   "duration": "2:1",
   "cover": "https://i1.hdslb.com/bfs/archive/1641dc9b1856dcc8bf4022c50bd6f3323a8a3c61.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1005,7 +1005,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 6065067,
+  "play": 6066488,
   "duration": "4:29",
   "cover": "https://i1.hdslb.com/bfs/archive/13f24e7919902f7a7703fa4014ca48e8d3b5c830.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1055,7 +1055,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 5925561,
+  "play": 5926862,
   "duration": "2:38",
   "cover": "https://i2.hdslb.com/bfs/archive/7dcf74f1f9fca144f3fbe939a1785ba72c66f0ba.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1072,30 +1072,6 @@ window.SONGS = [
   "tier": "million"
  },
  {
-  "bvid": "BV1hg4y1q73Q",
-  "aid": 838544467,
-  "title": "【40mP】恋愛裁判 Love Trial【初音ミク】",
-  "artist": "40mP_公式",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2020,
-  "play": 5826073,
-  "duration": "3:42",
-  "cover": "https://i2.hdslb.com/bfs/archive/9e976b09698c03fa176818dd3b24ee14fcbd5475.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "初音未来",
-   "初音MIKU",
-   "40mP",
-   "恋爱裁判"
-  ],
-  "desc": "我已做好了以终身监禁来赎罪的觉悟。 主唱：初音ミク 作词、作曲、编曲：40mP 动画 、插画：たま 钢琴：事務員G 贝斯",
-  "tier": "million"
- },
- {
   "bvid": "BV1pSdpBCE29",
   "aid": 116424936849429,
   "title": "アダチ・レイ / アダチ・レイ（CV：足立レイ）、重音テト（CV：重音テト）",
@@ -1105,7 +1081,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 5829391,
+  "play": 5832985,
   "duration": "2:24",
   "cover": "https://i1.hdslb.com/bfs/archive/2cac90e12664cb7da91f0f0faa9b4b99479336f4.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1120,6 +1096,30 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV1hg4y1q73Q",
+  "aid": 838544467,
+  "title": "【40mP】恋愛裁判 Love Trial【初音ミク】",
+  "artist": "40mP_公式",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2020,
+  "play": 5827757,
+  "duration": "3:42",
+  "cover": "https://i2.hdslb.com/bfs/archive/9e976b09698c03fa176818dd3b24ee14fcbd5475.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "初音未来",
+   "初音MIKU",
+   "40mP",
+   "恋爱裁判"
+  ],
+  "desc": "我已做好了以终身监禁来赎罪的觉悟。 主唱：初音ミク 作词、作曲、编曲：40mP 动画 、插画：たま 钢琴：事務員G 贝斯",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1GADYYmEnd",
   "aid": 113447568148949,
   "title": "テトリス / 重音テトSV",
@@ -1130,7 +1130,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 5817954,
+  "play": 5820076,
   "duration": "2:23",
   "cover": "https://i1.hdslb.com/bfs/archive/3e804cd6f9d2b77a93aada8a64872158354c9d12.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1238,7 +1238,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 5687957,
+  "play": 5692583,
   "duration": "2:35",
   "cover": "https://i0.hdslb.com/bfs/archive/4709a1516efb9566e1ec06458eb65c50f2d7100d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1317,7 +1317,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 5236721,
+  "play": 5238040,
   "duration": "3:8",
   "cover": "https://i2.hdslb.com/bfs/archive/ec310d5fc28c2b9a459864ef007d6e92830fe4f1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1420,7 +1420,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 4891982,
+  "play": 4894042,
   "duration": "3:10",
   "cover": "https://i2.hdslb.com/bfs/archive/5d9206af22b375d3e236cbe52aca8fd9c216993d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1445,7 +1445,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 4841163,
+  "play": 4846562,
   "duration": "3:1",
   "cover": "https://i2.hdslb.com/bfs/archive/1a583d1935ec700ea3315530617bc035b0ca8a6a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1494,7 +1494,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 4793547,
+  "play": 4802570,
   "duration": "2:27",
   "cover": "https://i2.hdslb.com/bfs/archive/b7d6626c68e6e4a59c1aec61ee986fd9c99db0a3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1505,6 +1505,31 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "当发现心仪的人身边有其他女性的影子时该如何应对，这确实是个颇为有趣的话题呢！ 关于“本不该看到的东西却看得见”这种情况的",
+  "tier": "million"
+ },
+ {
+  "bvid": "BV1ds411i7AV",
+  "aid": 4849808,
+  "title": "脳漿炸裂少女",
+  "artist": "rerulilikitty",
+  "singers": [
+   "初音ミク",
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2016,
+  "play": 4685709,
+  "duration": "3:11",
+  "cover": "https://i1.hdslb.com/bfs/archive/6eb0d3069bef55ecfa73a15a9b749a4c9e2ea7e8.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "脳漿炸裂Girl",
+   "MIKU",
+   "脳漿炸裂ガール",
+   "GUMI",
+   "rerulili"
+  ],
+  "desc": "自制 很高興見到你，太 我是rerulili",
   "tier": "million"
  },
  {
@@ -1529,31 +1554,6 @@ window.SONGS = [
   "desc": "sm32012728 【授权转载，为什么播放量看不到了。审核在干嘛】 【Mylist】 mylist/17912525 ",
   "tier": "million",
   "nico": "sm32012728"
- },
- {
-  "bvid": "BV1ds411i7AV",
-  "aid": 4849808,
-  "title": "脳漿炸裂少女",
-  "artist": "rerulilikitty",
-  "singers": [
-   "初音ミク",
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2016,
-  "play": 4684443,
-  "duration": "3:11",
-  "cover": "https://i1.hdslb.com/bfs/archive/6eb0d3069bef55ecfa73a15a9b749a4c9e2ea7e8.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "脳漿炸裂Girl",
-   "MIKU",
-   "脳漿炸裂ガール",
-   "GUMI",
-   "rerulili"
-  ],
-  "desc": "自制 很高興見到你，太 我是rerulili",
-  "tier": "million"
  },
  {
   "bvid": "BV1Ax411878H",
@@ -1722,7 +1722,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 4177384,
+  "play": 4179168,
   "duration": "2:8",
   "cover": "https://i2.hdslb.com/bfs/archive/f107f4267f1ff8cddac194a8f492d411516d206a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1749,7 +1749,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 4157417,
+  "play": 4158249,
   "duration": "2:38",
   "cover": "https://i2.hdslb.com/bfs/archive/ab52fdcb12d90121434016dbe6489860a2cfcce3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1771,7 +1771,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 4100276,
+  "play": 4101593,
   "duration": "2:40",
   "cover": "https://i1.hdslb.com/bfs/archive/7a880427d016d72d58be3923dd8c33a0c81b839b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1792,7 +1792,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 4098612,
+  "play": 4101538,
   "duration": "2:31",
   "cover": "https://i1.hdslb.com/bfs/archive/c4b6235ffec61d63f495657a801c79d94868ceb8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -1818,7 +1818,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 4091329,
+  "play": 4092369,
   "duration": "3:51",
   "cover": "https://i1.hdslb.com/bfs/archive/89e5694da8a01d95c043103e1ca62f81f57ad3b1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2025,7 +2025,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 3361175,
+  "play": 3362669,
   "duration": "3:29",
   "cover": "https://i1.hdslb.com/bfs/archive/f18c9ff3eb0df27fe75c30aa79d885192ab96d8b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2075,7 +2075,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 3327277,
+  "play": 3327913,
   "duration": "2:57",
   "cover": "https://i0.hdslb.com/bfs/archive/cca9dbd519312684991dc5e5543df2cec014f929.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2229,7 +2229,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 3038967,
+  "play": 3040744,
   "duration": "2:33",
   "cover": "https://i1.hdslb.com/bfs/archive/123ddfa0f6ca7a8e349819020b48f757ec0fa0e6.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2255,7 +2255,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 3026744,
+  "play": 3029305,
   "duration": "4:34",
   "cover": "https://i2.hdslb.com/bfs/archive/d2987476e38f9949e4cf16c6535ec4aa767ae4ab.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2280,7 +2280,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 3015884,
+  "play": 3016532,
   "duration": "3:40",
   "cover": "https://i2.hdslb.com/bfs/archive/2b4165744ed4f22c2489fcce3db4720a18428092.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2389,7 +2389,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 2813371,
+  "play": 2814130,
   "duration": "5:31",
   "cover": "https://i2.hdslb.com/bfs/archive/03445cf7b1b3ed8d24b24aa0d94cbbf4b1414e19.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2542,7 +2542,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 2660695,
+  "play": 2661271,
   "duration": "3:38",
   "cover": "https://i0.hdslb.com/bfs/archive/9675ca144bf5f5525f81d49bf72d894f43d4bfab.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2593,7 +2593,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 2629852,
+  "play": 2631843,
   "duration": "3:24",
   "cover": "https://i0.hdslb.com/bfs/archive/de75ad074608ccb595588f9842ec8dad0018157d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2694,7 +2694,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 2584391,
+  "play": 2586375,
   "duration": "2:43",
   "cover": "https://i1.hdslb.com/bfs/archive/18cf5439dc661c6ac208d258488f222d5ba4d9f0.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2792,7 +2792,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 2462517,
+  "play": 2462971,
   "duration": "4:10",
   "cover": "https://i2.hdslb.com/bfs/archive/b3a382740e99368070fc3e2b822ad8d6b4fc076a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2820,7 +2820,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 2456247,
+  "play": 2457681,
   "duration": "3:28",
   "cover": "https://i0.hdslb.com/bfs/archive/4db7e5d286deea0d48a00382b482c9af155f5566.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2845,7 +2845,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 2438621,
+  "play": 2442447,
   "duration": "3:37",
   "cover": "https://i1.hdslb.com/bfs/archive/ad8fe4186a1dedfe939a6170689e107717102cfb.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2871,7 +2871,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 2431703,
+  "play": 2434443,
   "duration": "4:11",
   "cover": "https://i0.hdslb.com/bfs/archive/e67485d138cc0a05459a9f5487dd596985bb5e67.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2949,7 +2949,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 2371333,
+  "play": 2390188,
   "duration": "2:20",
   "cover": "https://i0.hdslb.com/bfs/archive/2d876bc6433452c6acfeee64277ecbea310261c7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -2997,7 +2997,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 2292573,
+  "play": 2295005,
   "duration": "3:9",
   "cover": "https://i2.hdslb.com/bfs/archive/7d1acbe0f293a6309920a26e9e982652a843eb24.jpg@480w_270h_1c.webp",
   "tags": [
@@ -3092,6 +3092,34 @@ window.SONGS = [
   "nico": "sm44267219"
  },
  {
+  "bvid": "BV1gukYzeEaa",
+  "aid": 117733408643166,
+  "title": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
+  "artist": "TRAP_CHICK",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 2239373,
+  "duration": "2:34",
+  "cover": "https://i1.hdslb.com/bfs/archive/32e1b6a48f97ccb862ca16878442d626878a324f.jpg@480w_270h_1c.webp",
+  "tags": [
+   "trapchick",
+   "Ghost Train",
+   "术力口",
+   "重音テト",
+   "初音未来",
+   "VOCALOID",
+   "初音ミク",
+   "Synthesizer V"
+  ],
+  "desc": "#HatsuneMiku #KasaneTeto #ghosttrain \"幽灵列车，即将出发!” For cover:",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1wH4y1s7Kv",
   "aid": 1051847149,
   "title": "【中日字幕/謎J】人間のパクリ/人类的山寨品 - feat.鏡音リン",
@@ -3101,7 +3129,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 2187216,
+  "play": 2187799,
   "duration": "2:53",
   "cover": "https://i0.hdslb.com/bfs/archive/59175ea2a1ea4e282fb1a1ad9ffe8749d69f9a01.jpg@480w_270h_1c.webp",
   "tags": [
@@ -3195,34 +3223,6 @@ window.SONGS = [
    "原创音乐"
   ],
   "desc": "作/编/混/调/MV：乌托邦P 歌：星尘Infinity =========================== 随着夏",
-  "tier": "million"
- },
- {
-  "bvid": "BV1gukYzeEaa",
-  "aid": 117733408643166,
-  "title": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
-  "artist": "TRAP_CHICK",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 2190316,
-  "duration": "2:34",
-  "cover": "https://i1.hdslb.com/bfs/archive/32e1b6a48f97ccb862ca16878442d626878a324f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "trapchick",
-   "Ghost Train",
-   "术力口",
-   "重音テト",
-   "初音未来",
-   "VOCALOID",
-   "初音ミク",
-   "Synthesizer V"
-  ],
-  "desc": "#HatsuneMiku #KasaneTeto #ghosttrain \"幽灵列车，即将出发!” For cover:",
   "tier": "million"
  },
  {
@@ -3384,7 +3384,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 1981764,
+  "play": 1982005,
   "duration": "4:7",
   "cover": "https://i2.hdslb.com/bfs/archive/e2741ebc3700682d3808809b76dae6a47ab290e9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -3410,7 +3410,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 1978889,
+  "play": 1979353,
   "duration": "4:1",
   "cover": "https://i1.hdslb.com/bfs/archive/e65bcce5cc2a09cdf5a58c3836ef2370e5f5c860.jpg@480w_270h_1c.webp",
   "tags": [
@@ -3476,6 +3476,55 @@ window.SONGS = [
    "洛天依"
   ],
   "desc": "本曲纯属虚构，且含有极端个人理解及创作夸张成分，请勿带入现实 作词/作曲/编曲/调音/混音/视频：JUSF周存 绘：Sy",
+  "tier": "million"
+ },
+ {
+  "bvid": "BV1bH4B6dEuy",
+  "aid": 117568287284190,
+  "title": "Playback feat. 初音未来、雨衣",
+  "artist": "我的VOCALOID有点奇怪",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 1941482,
+  "duration": "2:30",
+  "cover": "https://i1.hdslb.com/bfs/archive/4a1cc6b76d1fa672c9416f759f5f11bdb572fb0d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音未来",
+   "VOCALOID",
+   "Playback",
+   "雨衣"
+  ],
+  "desc": "::: 绝密数据 ::: 141226_驱魔实验日志 (1).xlsx [效果验证] ------ ◻️ 根据咒语次数 ",
+  "tier": "million"
+ },
+ {
+  "bvid": "BV1WS456JEXS",
+  "aid": 117572414477929,
+  "title": "[PV]像个笨蛋一样/バカみたいに",
+  "artist": "Map1estrike",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 1935345,
+  "duration": "1:12",
+  "cover": "https://i1.hdslb.com/bfs/archive/54e5b22049679280ea67525385b0cd3f00327ff9.jpg@480w_270h_1c.webp",
+  "tags": [
+   "PV",
+   "初音未来",
+   "动画",
+   "バカみたいに",
+   "像个笨蛋一样",
+   "カササギ",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "做拉了，后面ae卡成ppt了不想改了，就这样吧 在AI生成视频的时代下，老一辈人依旧坚持手搓 做了挺久的，时间跨度一个月",
   "tier": "million"
  },
  {
@@ -3556,33 +3605,6 @@ window.SONGS = [
   "nico": "sm22960446"
  },
  {
-  "bvid": "BV1WS456JEXS",
-  "aid": 117572414477929,
-  "title": "[PV]像个笨蛋一样/バカみたいに",
-  "artist": "Map1estrike",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 1930637,
-  "duration": "1:12",
-  "cover": "https://i1.hdslb.com/bfs/archive/54e5b22049679280ea67525385b0cd3f00327ff9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "PV",
-   "初音未来",
-   "动画",
-   "バカみたいに",
-   "像个笨蛋一样",
-   "カササギ",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "做拉了，后面ae卡成ppt了不想改了，就这样吧 在AI生成视频的时代下，老一辈人依旧坚持手搓 做了挺久的，时间跨度一个月",
-  "tier": "million"
- },
- {
   "bvid": "BV1Ys411X7vP",
   "aid": 3709035,
   "title": "心华原创《一人行者》",
@@ -3603,28 +3625,6 @@ window.SONGS = [
   "tier": "million"
  },
  {
-  "bvid": "BV1bH4B6dEuy",
-  "aid": 117568287284190,
-  "title": "Playback feat. 初音未来、雨衣",
-  "artist": "我的VOCALOID有点奇怪",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 1932138,
-  "duration": "2:30",
-  "cover": "https://i1.hdslb.com/bfs/archive/4a1cc6b76d1fa672c9416f759f5f11bdb572fb0d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音未来",
-   "VOCALOID",
-   "Playback",
-   "雨衣"
-  ],
-  "desc": "::: 绝密数据 ::: 141226_驱魔实验日志 (1).xlsx [效果验证] ------ ◻️ 根据咒语次数 ",
-  "tier": "million"
- },
- {
   "bvid": "BV1kK8ie6ERA",
   "aid": 112834595916602,
   "title": "被生命所厌恶。／初音未来 Official MV 神绮一织",
@@ -3634,7 +3634,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 1900630,
+  "play": 1902148,
   "duration": "4:34",
   "cover": "https://i1.hdslb.com/bfs/archive/82c201dd6894afc62034b10365e26d4fa444ccb3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -3661,7 +3661,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1891774,
+  "play": 1892865,
   "duration": "2:53",
   "cover": "https://i1.hdslb.com/bfs/archive/1990b0672ac4bee26abdb8ef4c995b2273320b33.jpg@480w_270h_1c.webp",
   "tags": [
@@ -4166,7 +4166,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 1662624,
+  "play": 1662953,
   "duration": "4:29",
   "cover": "https://i0.hdslb.com/bfs/archive/53be3c134deadcfbe34129a645f6bc08a627c4a5.jpg@480w_270h_1c.webp",
   "tags": [
@@ -4203,6 +4203,27 @@ window.SONGS = [
   ],
   "desc": "1.上次参与专辑《绫》的曲，感觉用来混更新实在是桩一石二鸟的美差。2.讲的是我不怎么擅长的恋爱相关话题。3.由于工程年久",
   "tier": "million"
+ },
+ {
+  "bvid": "BV1ps411R7mY",
+  "aid": 3540151,
+  "title": "【初音ミク】幽灵法则【DECO*27】",
+  "artist": "等待呢歌",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2016,
+  "play": 1657616,
+  "duration": "3:26",
+  "cover": "https://i1.hdslb.com/bfs/archive/baf6e7d3b20699ea8498b81bd97e63036e75d9a6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "DECO*27",
+   "初音ミク"
+  ],
+  "desc": "sm27965309 DECO*27です。 Music : DECO*27 mylist/9850666 ■http:/",
+  "tier": "million",
+  "nico": "sm27965309"
  },
  {
   "bvid": "BV1rvu76yEJJ",
@@ -4291,7 +4312,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 1621533,
+  "play": 1622270,
   "duration": "3:11",
   "cover": "https://i0.hdslb.com/bfs/archive/5075713da8df9e8dcd195359473f8aa17f01f28f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -4466,6 +4487,29 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV1rjJq6REW9",
+  "aid": 117455712163785,
+  "title": "【官方投稿】シスターに懺悔を / 重音テトsv",
+  "artist": "廃原メモリ",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 1563571,
+  "duration": "3:6",
+  "cover": "https://i0.hdslb.com/bfs/archive/5eeca2aa0d93ba9ae375067bb367e0c4e0f89d80.jpg@480w_270h_1c.webp",
+  "tags": [
+   "シスターに懺悔を",
+   "廃原メモリ",
+   "术力口",
+   "重音テト",
+   "VOCALOID"
+  ],
+  "desc": "廃原メモリです。 赦してください。 ボカコレ2025冬ルーキー 参加楽曲です 最終結果 99位でした！ありがとうございま",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1Rs411Y7Xo",
   "aid": 7411554,
   "title": "【初音ミク】Dance Robot Dance【ナユタン星人】",
@@ -4512,29 +4556,6 @@ window.SONGS = [
   "desc": "https://m.youtube.com/watch?v=cQKGUgOfD8U 细化处理了一下 字幕：卡内斯蒂文 耗",
   "tier": "million",
   "yt": "cQKGUgOfD8U"
- },
- {
-  "bvid": "BV1rjJq6REW9",
-  "aid": 117455712163785,
-  "title": "【官方投稿】シスターに懺悔を / 重音テトsv",
-  "artist": "廃原メモリ",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 1558626,
-  "duration": "3:6",
-  "cover": "https://i0.hdslb.com/bfs/archive/5eeca2aa0d93ba9ae375067bb367e0c4e0f89d80.jpg@480w_270h_1c.webp",
-  "tags": [
-   "シスターに懺悔を",
-   "廃原メモリ",
-   "术力口",
-   "重音テト",
-   "VOCALOID"
-  ],
-  "desc": "廃原メモリです。 赦してください。 ボカコレ2025冬ルーキー 参加楽曲です 最終結果 99位でした！ありがとうございま",
-  "tier": "million"
  },
  {
   "bvid": "BV1b4411r77w",
@@ -4586,6 +4607,33 @@ window.SONGS = [
   "yt": "n8wUkPiKWGg"
  },
  {
+  "bvid": "BV1Gi4y1g77Q",
+  "aid": 541703943,
+  "title": "【初音未来】flos【R Sound Design】",
+  "artist": "R_SoundDesign",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2020,
+  "play": 1535519,
+  "duration": "4:36",
+  "cover": "https://i0.hdslb.com/bfs/archive/77a24146d1cb08aebf03f3712fe17a3c4596f830.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "初音",
+   "flos",
+   "自制",
+   "日本",
+   "初音MIKU",
+   "初音未来",
+   "日语"
+  ],
+  "desc": "大家好，我是R Sound Design！ 花粉是食物 请大家多多指教！ 1st Album特設サイト：https://",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1AV7KzSERc",
   "aid": 114603182792036,
   "title": "【乐正绫 Feat.乐正龙牙】下等马【ACE COVER】",
@@ -4613,33 +4661,6 @@ window.SONGS = [
   "tier": "million"
  },
  {
-  "bvid": "BV1Gi4y1g77Q",
-  "aid": 541703943,
-  "title": "【初音未来】flos【R Sound Design】",
-  "artist": "R_SoundDesign",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2020,
-  "play": 1534642,
-  "duration": "4:36",
-  "cover": "https://i0.hdslb.com/bfs/archive/77a24146d1cb08aebf03f3712fe17a3c4596f830.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "初音",
-   "flos",
-   "自制",
-   "日本",
-   "初音MIKU",
-   "初音未来",
-   "日语"
-  ],
-  "desc": "大家好，我是R Sound Design！ 花粉是食物 请大家多多指教！ 1st Album特設サイト：https://",
-  "tier": "million"
- },
- {
   "bvid": "BV1vt421h7tq",
   "aid": 1800923601,
   "title": "羽生まゐご&v flower&初音未来 《朗朗晴天》百万豪装录音棚大声听【Hi-res】",
@@ -4650,7 +4671,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 1513945,
+  "play": 1514698,
   "duration": "3:30",
   "cover": "https://i1.hdslb.com/bfs/archive/356fc4c04e8145117105a5f748b44431d65e5f11.jpg@480w_270h_1c.webp",
   "tags": [
@@ -4730,7 +4751,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 1503978,
+  "play": 1504294,
   "duration": "5:2",
   "cover": "https://i2.hdslb.com/bfs/archive/fe4310fb819ba803a927e39d16538f6430816d94.jpg@480w_270h_1c.webp",
   "tags": [
@@ -4952,7 +4973,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1420240,
+  "play": 1420393,
   "duration": "3:37",
   "cover": "https://i2.hdslb.com/bfs/archive/e8d1196f8859f02a6aa344357ae82545e370b338.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5034,7 +5055,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 1402538,
+  "play": 1402872,
   "duration": "4:16",
   "cover": "https://i0.hdslb.com/bfs/archive/21a57bdfcd89ce331cb963bc87f1ff7aa076490a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5085,7 +5106,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1378480,
+  "play": 1378882,
   "duration": "2:35",
   "cover": "https://i2.hdslb.com/bfs/archive/8bf6665bd8ea8f7e9160552eb509e3cf4056f94c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5361,7 +5382,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1343079,
+  "play": 1344724,
   "duration": "2:11",
   "cover": "https://i0.hdslb.com/bfs/archive/198991fa877ae2750000089a4fb335aadb502535.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5700,7 +5721,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 1268481,
+  "play": 1268983,
   "duration": "4:50",
   "cover": "https://i1.hdslb.com/bfs/archive/b8244c779a05c2f6ec30cb31bb4b2175d65a3f8d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5764,6 +5785,32 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV1zW411n7W8",
+  "aid": 18900448,
+  "title": "【初音ミク】おばけのウケねらい (拍鬼怪的马屁)【ピノキオピー】",
+  "artist": "ピノキオピー_official",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2018,
+  "play": 1264602,
+  "duration": "3:50",
+  "cover": "https://i2.hdslb.com/bfs/archive/1e6b32f3119a9c8f700433486fb7334abe881cd7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "おばけのウケねらい",
+   "sm32659903",
+   "初音ミク",
+   "miku",
+   "匹老板",
+   "匹诺曹P",
+   "ピノキオピー"
+  ],
+  "desc": "作品類型: オリジナル曲 調教: ピノキオピー 作詞家: ピノキオピー 作曲家: ピノキオピー 曲絵: ピノキオピー P",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1Tj411B7xQ",
   "aid": 447233915,
   "title": "【星尘原创】《碎镜》——“我用泪与火尽力歌唱。”【星尘2023诞生日】",
@@ -5787,32 +5834,6 @@ window.SONGS = [
    "2023虚拟歌手创作赛"
   ],
   "desc": "《碎镜》 ✡作曲/编曲：被遗忘者的哀伤 ✡作词：北山薇 & 被遗忘者的哀伤 ✡演唱：星尘 ✡调校：血焰玖蝶 & Akaz",
-  "tier": "million"
- },
- {
-  "bvid": "BV1zW411n7W8",
-  "aid": 18900448,
-  "title": "【初音ミク】おばけのウケねらい (拍鬼怪的马屁)【ピノキオピー】",
-  "artist": "ピノキオピー_official",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2018,
-  "play": 1263883,
-  "duration": "3:50",
-  "cover": "https://i2.hdslb.com/bfs/archive/1e6b32f3119a9c8f700433486fb7334abe881cd7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "おばけのウケねらい",
-   "sm32659903",
-   "初音ミク",
-   "miku",
-   "匹老板",
-   "匹诺曹P",
-   "ピノキオピー"
-  ],
-  "desc": "作品類型: オリジナル曲 調教: ピノキオピー 作詞家: ピノキオピー 作曲家: ピノキオピー 曲絵: ピノキオピー P",
   "tier": "million"
  },
  {
@@ -5877,7 +5898,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2019,
-  "play": 1232119,
+  "play": 1232159,
   "duration": "3:24",
   "cover": "https://i2.hdslb.com/bfs/archive/a98d64e09fd723ae187bf7a7e423b4ca88ba9545.jpg@480w_270h_1c.webp",
   "tags": [
@@ -5950,7 +5971,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1203934,
+  "play": 1204439,
   "duration": "2:43",
   "cover": "https://i0.hdslb.com/bfs/archive/4537c00753dbca3a66d894809fd92ea62ba80d0e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6024,7 +6045,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 1190772,
+  "play": 1192218,
   "duration": "3:50",
   "cover": "https://i2.hdslb.com/bfs/archive/54b43dbe3da087724b35c3eab804cad827beb001.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6073,7 +6094,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 1186062,
+  "play": 1186105,
   "duration": "3:27",
   "cover": "https://i1.hdslb.com/bfs/archive/b6ac0fd96d9f4693d0cd5cb29c7eaed33e0200c5.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6221,6 +6242,32 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV1B1x168EmR",
+  "aid": 117535202740614,
+  "title": "【官方投稿】カソウセカイ / 初音ミク・重音テトSV（伪装的世界）",
+  "artist": "田中三日千譜",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 1150967,
+  "duration": "2:42",
+  "cover": "https://i1.hdslb.com/bfs/archive/0dd233b54d03508e79e8c77c34f7209384f3a5fe.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テト",
+   "初音未来",
+   "VOCALOID",
+   "初音ミク",
+   "重音teto",
+   "ボカロ"
+  ],
+  "desc": "音楽・Live2Dモデリング・動画：田中三日千譜 イラスト制作：白ロック",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1G1sdz4EGD",
   "aid": 115434628121330,
   "title": "[本家] ぐるぐる / 初音未來 & 歌愛雪",
@@ -6230,7 +6277,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 1142767,
+  "play": 1142898,
   "duration": "2:2",
   "cover": "https://i1.hdslb.com/bfs/archive/ace78ef35bf1bb2638699d3ae496969c5348840d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6270,32 +6317,6 @@ window.SONGS = [
   "tier": "million",
   "nico": "sm29145868",
   "yt": "OuLZlZ18APQ"
- },
- {
-  "bvid": "BV1B1x168EmR",
-  "aid": 117535202740614,
-  "title": "【官方投稿】カソウセカイ / 初音ミク・重音テトSV（伪装的世界）",
-  "artist": "田中三日千譜",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 1147149,
-  "duration": "2:42",
-  "cover": "https://i1.hdslb.com/bfs/archive/0dd233b54d03508e79e8c77c34f7209384f3a5fe.jpg@480w_270h_1c.webp",
-  "tags": [
-   "重音テト",
-   "初音未来",
-   "VOCALOID",
-   "初音ミク",
-   "重音teto",
-   "ボカロ"
-  ],
-  "desc": "音楽・Live2Dモデリング・動画：田中三日千譜 イラスト制作：白ロック",
-  "tier": "million"
  },
  {
   "bvid": "BV1bU4y1n7Nx",
@@ -6466,7 +6487,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 1092418,
+  "play": 1092682,
   "duration": "5:14",
   "cover": "https://i1.hdslb.com/bfs/archive/a356d5f505ad8d3f173807d85ae19f27210d7a21.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6533,6 +6554,30 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV1D88cz2E3S",
+  "aid": 114901347601041,
+  "title": "【4K60FPS | Hi-Res】少女A（少女A）",
+  "artist": "夏涵なつか",
+  "singers": [
+   "鏡音リン",
+   "镜音铃"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 1078810,
+  "duration": "4:3",
+  "cover": "https://i0.hdslb.com/bfs/archive/292f9a9eb7be50a6198f89bb349aa1d02de58425.jpg@480w_270h_1c.webp",
+  "tags": [
+   "椎名もた",
+   "VOCALOID",
+   "少女A",
+   "术力口",
+   "4K"
+  ],
+  "desc": "转载自椎名もた的《少女A》 晚安，椎名もた ======== 中文字幕制作：@夏涵不姓涵 中文字幕校对：@隔壁老武114",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1px411c7LF",
   "aid": 21229,
   "title": "【初音ミク】マトリョシカ【GUMI】",
@@ -6559,30 +6604,6 @@ window.SONGS = [
   "nico": "sm11809611"
  },
  {
-  "bvid": "BV1D88cz2E3S",
-  "aid": 114901347601041,
-  "title": "【4K60FPS | Hi-Res】少女A（少女A）",
-  "artist": "夏涵なつか",
-  "singers": [
-   "鏡音リン",
-   "镜音铃"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 1078459,
-  "duration": "4:3",
-  "cover": "https://i0.hdslb.com/bfs/archive/292f9a9eb7be50a6198f89bb349aa1d02de58425.jpg@480w_270h_1c.webp",
-  "tags": [
-   "椎名もた",
-   "VOCALOID",
-   "少女A",
-   "术力口",
-   "4K"
-  ],
-  "desc": "转载自椎名もた的《少女A》 晚安，椎名もた ======== 中文字幕制作：@夏涵不姓涵 中文字幕校对：@隔壁老武114",
-  "tier": "million"
- },
- {
   "bvid": "BV1p24y1z72m",
   "aid": 693424195,
   "title": "DECO*27 - ゾンビ feat. 初音未来 (Giga Waha Remix)",
@@ -6593,7 +6614,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 1057871,
+  "play": 1057971,
   "duration": "2:33",
   "cover": "https://i2.hdslb.com/bfs/archive/d33d1b0db6d325bb88e3737e9ee08a549aa666ec.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6694,7 +6715,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 1049165,
+  "play": 1049294,
   "duration": "3:49",
   "cover": "https://i2.hdslb.com/bfs/archive/43b2d632ac94ddfa9d1799be04ca6d34402296c9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6748,7 +6769,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 1045254,
+  "play": 1045514,
   "duration": "3:17",
   "cover": "https://i1.hdslb.com/bfs/archive/f96d28030d4749ff7d8902f0bf4e7fc723147c39.jpg@480w_270h_1c.webp",
   "tags": [
@@ -6837,6 +6858,33 @@ window.SONGS = [
   "tier": "million"
  },
  {
+  "bvid": "BV14x411c7gs",
+  "aid": 7527,
+  "title": "[現實逃避P]初音ミク巡音ルカ「ワールズエンド ダンスホール」",
+  "artist": "911",
+  "singers": [
+   "初音ミク",
+   "巡音ルカ"
+  ],
+  "lang": "ja",
+  "source": "bokacore",
+  "year": 2010,
+  "play": 1031278,
+  "duration": "3:37",
+  "cover": "https://i2.hdslb.com/bfs/archive/061e1aaf104f3854b812bd42a03269643ebe38d1.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "现実逃避P",
+   "巡音LUKA",
+   "ワールズエンド ダンスホール",
+   "初音MIKU",
+   "SM10759623",
+   "世末舞厅"
+  ],
+  "desc": "1274147368 看封面猜作者系列 久等的現實逃避P新曲 自里表和rolling girl之後能不能達到一個新的高度",
+  "tier": "million"
+ },
+ {
   "bvid": "BV1hryGYzEC1",
   "aid": 113345092984387,
   "title": "【洛天依x乐正绫】《三月雨2024》|“空余忆，良辰美景多可惜”【南北组】【原创PV付】",
@@ -6861,33 +6909,6 @@ window.SONGS = [
    "VOCALOID CHINA"
   ],
   "desc": "原作: BV1vx411F7Ey 作词: 圣月樱泪 作曲: Wing翼 编曲: 马宇琦 演唱：洛天依、乐正绫 调/混/视",
-  "tier": "million"
- },
- {
-  "bvid": "BV14x411c7gs",
-  "aid": 7527,
-  "title": "[現實逃避P]初音ミク巡音ルカ「ワールズエンド ダンスホール」",
-  "artist": "911",
-  "singers": [
-   "初音ミク",
-   "巡音ルカ"
-  ],
-  "lang": "ja",
-  "source": "bokacore",
-  "year": 2010,
-  "play": 1030628,
-  "duration": "3:37",
-  "cover": "https://i2.hdslb.com/bfs/archive/061e1aaf104f3854b812bd42a03269643ebe38d1.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "现実逃避P",
-   "巡音LUKA",
-   "ワールズエンド ダンスホール",
-   "初音MIKU",
-   "SM10759623",
-   "世末舞厅"
-  ],
-  "desc": "1274147368 看封面猜作者系列 久等的現實逃避P新曲 自里表和rolling girl之後能不能達到一個新的高度",
   "tier": "million"
  },
  {
@@ -7062,7 +7083,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 990045,
+  "play": 990297,
   "duration": "3:53",
   "cover": "https://i2.hdslb.com/bfs/archive/39937a7c899cb0495d5d081f2c2478592106a223.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7088,7 +7109,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 981252,
+  "play": 983256,
   "duration": "4:30",
   "cover": "https://i0.hdslb.com/bfs/archive/c64dc25a21a536153f2de39675723b5a916daf95.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7102,6 +7123,28 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1vKyBzZEsL",
+  "aid": 117675493692828,
+  "title": "DECO*27 - Gesture feat. 初音未来",
+  "artist": "DECO27_Official",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 984210,
+  "duration": "2:41",
+  "cover": "https://i1.hdslb.com/bfs/archive/cb46fc5799f1ecea3428014cf0b677ba76e4eea7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "DECO*27",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "“Crank it up louder, platinum gesture!” 2027.2.17 RELEASE DE",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1BKD6BMEZW",
   "aid": 116366166198880,
   "title": "Kikuo - 推推推推推推推推钱钱钱钱钱钱钱钱 (Vocaloid ver.)",
@@ -7111,7 +7154,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 971352,
+  "play": 971588,
   "duration": "2:21",
   "cover": "https://i0.hdslb.com/bfs/archive/e35594a1b27ca7b5de795c18e0a5dc935594685e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7203,28 +7246,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1vKyBzZEsL",
-  "aid": 117675493692828,
-  "title": "DECO*27 - Gesture feat. 初音未来",
-  "artist": "DECO27_Official",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 976760,
-  "duration": "2:41",
-  "cover": "https://i1.hdslb.com/bfs/archive/cb46fc5799f1ecea3428014cf0b677ba76e4eea7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "DECO*27",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "“Crank it up louder, platinum gesture!” 2027.2.17 RELEASE DE",
-  "tier": "hall"
- },
- {
   "bvid": "BV16aa5zzEvB",
   "aid": 115123477814382,
   "title": "《少女A》镜音铃",
@@ -7234,7 +7255,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 958165,
+  "play": 958388,
   "duration": "3:52",
   "cover": "https://i1.hdslb.com/bfs/archive/065697fc1c077798a8cb9563aec2edaf7531584d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7329,6 +7350,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1VhH46WEZj",
+  "aid": 117388133734103,
+  "title": "花腐誕生－初音ミク【ＰＶ重制】",
+  "artist": "小鷹CORE",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 946157,
+  "duration": "2:30",
+  "cover": "https://i1.hdslb.com/bfs/archive/e959294816c53ad220f6a9545a318fc74535081e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "原创音乐",
+   "初音未来",
+   "VOCALOID",
+   "新世代音乐人计划手搓赛道",
+   "术力口"
+  ],
+  "desc": "Music, Lyrics: 小鷹 Movie: @-鸽子熟了-Dove- Vocal: 初音ミク — 音频用来手书，m",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Fc411f7R2",
   "aid": 277727740,
   "title": "【中字】【初音ミク】无呼吸义务【ピノキオピー】",
@@ -7401,30 +7446,6 @@ window.SONGS = [
    "原创音乐"
   ],
   "desc": "这位朋友，对我有些兴趣？ 既是相逢，自是有缘，那便请听我一言。 任凭你如何谱曲调律，乐意奉陪到底。 无需在意流言蜚语，我",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1VhH46WEZj",
-  "aid": 117388133734103,
-  "title": "花腐誕生－初音ミク【ＰＶ重制】",
-  "artist": "小鷹CORE",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 941281,
-  "duration": "2:30",
-  "cover": "https://i1.hdslb.com/bfs/archive/e959294816c53ad220f6a9545a318fc74535081e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "原创音乐",
-   "初音未来",
-   "VOCALOID",
-   "新世代音乐人计划手搓赛道",
-   "术力口"
-  ],
-  "desc": "Music, Lyrics: 小鷹 Movie: @-鸽子熟了-Dove- Vocal: 初音ミク — 音频用来手书，m",
   "tier": "hall"
  },
  {
@@ -7516,7 +7537,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 906528,
+  "play": 906929,
   "duration": "2:38",
   "cover": "https://i1.hdslb.com/bfs/archive/aeeaebc5de24fa2fe69adfa7aa6cf83b22fe93a7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7600,6 +7621,32 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "未来就■■去吧。 all by@白施不是白痴",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1HJUUYNEB9",
+  "aid": 113520129678201,
+  "title": "【乐正绫】《寄明月2024》|“将相思寄明月，期盼你能察觉”【原创PV付】",
+  "artist": "鬼面P",
+  "singers": [
+   "乐正绫"
+  ],
+  "lang": "zh",
+  "year": 2024,
+  "play": 883588,
+  "duration": "3:50",
+  "cover": "https://i2.hdslb.com/bfs/archive/5bb7caaac382405f77bd9df1686e41855d63e423.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ACE虚拟歌姬",
+   "Vsinger创作激励计划2024秋日漫游",
+   "乐正绫",
+   "Vsinger创作激励计划",
+   "ACE Studio",
+   "寄明月2024",
+   "寄明月",
+   "虚拟歌手"
+  ],
+  "desc": "原作：BV1ux41137MC BV1Wx411M7T1 作词：李懋扬 （T2o） 作曲：李懋扬（T2o） 编曲：纪粹希",
   "tier": "hall"
  },
  {
@@ -7709,6 +7756,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1src6zrEsV",
+  "aid": 116214668138726,
+  "title": "【本家投稿】アンコールダンス / MIMI feat. 重音テトSV【Official Video】",
+  "artist": "MIMI_music",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 868026,
+  "duration": "2:18",
+  "cover": "https://i2.hdslb.com/bfs/archive/e0426008c8c652d23d411907712cf6fada6bad3d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "アンコールダンス",
+   "日语MV",
+   "重音Teto",
+   "记录",
+   "重音テト",
+   "MV",
+   "音乐",
+   "VOCALOID"
+  ],
+  "desc": "这是《Encore Dance》的官方音乐录影带！请欣赏！ MIMI X→https://x.com/mimi_3mi ",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1F44y1Q7BA",
   "aid": 988157934,
   "title": "【中文字幕】×缺陷♡残障×【ぺぽよ】",
@@ -7731,32 +7804,6 @@ window.SONGS = [
   "desc": "https://m.youtube.com/watch?v=76MrbZhgZ9E 原标题：×はんでぃ♡きゃっぱー× 作",
   "tier": "hall",
   "yt": "76MrbZhgZ9E"
- },
- {
-  "bvid": "BV1src6zrEsV",
-  "aid": 116214668138726,
-  "title": "【本家投稿】アンコールダンス / MIMI feat. 重音テトSV【Official Video】",
-  "artist": "MIMI_music",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 867416,
-  "duration": "2:18",
-  "cover": "https://i2.hdslb.com/bfs/archive/e0426008c8c652d23d411907712cf6fada6bad3d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "アンコールダンス",
-   "日语MV",
-   "重音Teto",
-   "记录",
-   "重音テト",
-   "MV",
-   "音乐",
-   "VOCALOID"
-  ],
-  "desc": "这是《Encore Dance》的官方音乐录影带！请欣赏！ MIMI X→https://x.com/mimi_3mi ",
-  "tier": "hall"
  },
  {
   "bvid": "BV1owCAYnEvF",
@@ -7941,6 +7988,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1cDWj62EnV",
+  "aid": 117595365772490,
+  "title": "メモリ/東京真中 feat. 初音未来",
+  "artist": "初音未来_Crypton",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 848296,
+  "duration": "2:18",
+  "cover": "https://i2.hdslb.com/bfs/archive/74b4360bd0f61a5fd9d1af895c68e2c44fb01e93.jpg@480w_270h_1c.webp",
+  "tags": [
+   "虚拟歌手",
+   "MV",
+   "初音未来",
+   "音乐",
+   "VOCALOID"
+  ],
+  "desc": "39ch Originals New Song 由Youtube的音乐频道「39ch」所带来的原创曲・MV系列。 作词・",
+  "source": "bokacore",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1wg4y1d76P",
   "aid": 833077577,
   "title": "【UNDERTALE AU】Megalovania (Miku Swing) / 初音未来,夏色花梨",
@@ -7950,7 +8021,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 845281,
+  "play": 845360,
   "duration": "2:51",
   "cover": "https://i0.hdslb.com/bfs/archive/8ed6b768017b67d6423cf2c0d26a747c9c811089.jpg@480w_270h_1c.webp",
   "tags": [
@@ -7967,30 +8038,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1cDWj62EnV",
-  "aid": 117595365772490,
-  "title": "メモリ/東京真中 feat. 初音未来",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 846248,
-  "duration": "2:18",
-  "cover": "https://i2.hdslb.com/bfs/archive/74b4360bd0f61a5fd9d1af895c68e2c44fb01e93.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟歌手",
-   "MV",
-   "初音未来",
-   "音乐",
-   "VOCALOID"
-  ],
-  "desc": "39ch Originals New Song 由Youtube的音乐频道「39ch」所带来的原创曲・MV系列。 作词・",
-  "source": "bokacore",
-  "tier": "hall"
- },
- {
   "bvid": "BV1Db411z7ow",
   "aid": 42857943,
   "title": "【初音未来】DECO*27 - アイ / AI【原创MV】",
@@ -8002,7 +8049,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2019,
-  "play": 835122,
+  "play": 835273,
   "duration": "4:31",
   "cover": "https://i1.hdslb.com/bfs/archive/96ed224e97c04866aa8e74f53c1f6b3fdbfe0f6c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8117,30 +8164,6 @@ window.SONGS = [
   "yt": "LaEgpNBt-bQ"
  },
  {
-  "bvid": "BV16bCTBZEcC",
-  "aid": 115547438061339,
-  "title": "oc当防伪水印？！匹诺曹p的千层马甲~【p主安利】",
-  "artist": "任意门和挖煤姬",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 809800,
-  "duration": "7:32",
-  "cover": "https://i1.hdslb.com/bfs/archive/5088bf9c2aada352d30c0a45948b99a02f0dedac.jpg@480w_270h_1c.webp",
-  "tags": [
-   "匹诺曹p",
-   "初音未来",
-   "挖煤姬",
-   "术力口",
-   "音乐",
-   "日淘"
-  ],
-  "desc": "作曲作画和声怎么都是你一个人？！听完匹诺曹p的歌有种四大名著居然是一个人写的感觉…… 如果没有提到的暧昧酱和为什么酱，欢",
-  "tier": "hall"
- },
- {
   "bvid": "BV1oPxn6nEFR",
   "aid": 117536175687242,
   "title": "【敌人·Enemy】えねみぃ—鏡音双子/全曲",
@@ -8151,7 +8174,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 816994,
+  "play": 819294,
   "duration": "3:0",
   "cover": "https://i1.hdslb.com/bfs/archive/08f19b0138f4ace7dc080f2f040f3dd83dc8ee69.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8166,6 +8189,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV16bCTBZEcC",
+  "aid": 115547438061339,
+  "title": "oc当防伪水印？！匹诺曹p的千层马甲~【p主安利】",
+  "artist": "任意门和挖煤姬",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 809821,
+  "duration": "7:32",
+  "cover": "https://i1.hdslb.com/bfs/archive/5088bf9c2aada352d30c0a45948b99a02f0dedac.jpg@480w_270h_1c.webp",
+  "tags": [
+   "匹诺曹p",
+   "初音未来",
+   "挖煤姬",
+   "术力口",
+   "音乐",
+   "日淘"
+  ],
+  "desc": "作曲作画和声怎么都是你一个人？！听完匹诺曹p的歌有种四大名著居然是一个人写的感觉…… 如果没有提到的暧昧酱和为什么酱，欢",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1RHDgB1EYK",
   "aid": 116348248202545,
   "title": "ピノキオピー - Q feat.初音ミク",
@@ -8175,7 +8222,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 804935,
+  "play": 805020,
   "duration": "4:0",
   "cover": "https://i2.hdslb.com/bfs/archive/92f5d03ae45f95cc67001b0a95ef122d81dfce0a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8304,7 +8351,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 789639,
+  "play": 791713,
   "duration": "2:32",
   "cover": "https://i2.hdslb.com/bfs/archive/1f10ec55b3e5a545169ae4cd34e5bc31cfe5e647.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8400,6 +8447,33 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1ub411d7oG",
+  "aid": 224592173,
+  "title": "【中文字幕】匿名M【ピノキオピー】",
+  "artist": "中门对狙第一人",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2023,
+  "play": 775273,
+  "duration": "2:40",
+  "cover": "https://i1.hdslb.com/bfs/archive/0358a9cf35f19882047d22f901b32ae4a34bbd9f.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ピノキオピー",
+   "日语",
+   "中文字幕",
+   "初音未来",
+   "VOCALOID",
+   "虚拟歌手",
+   "MV",
+   "VOCALOID·UTAU"
+  ],
+  "desc": "-自制中文字幕- Music, Lyrics, Video, Illustration / ピノキオピー Vocal /",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV13W411E7hy",
   "aid": 19439384,
   "title": "【洛天依V4/感染者编号04】安娜的橱窗【半木生出品】",
@@ -8426,33 +8500,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1ub411d7oG",
-  "aid": 224592173,
-  "title": "【中文字幕】匿名M【ピノキオピー】",
-  "artist": "中门对狙第一人",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 775133,
-  "duration": "2:40",
-  "cover": "https://i1.hdslb.com/bfs/archive/0358a9cf35f19882047d22f901b32ae4a34bbd9f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ピノキオピー",
-   "日语",
-   "中文字幕",
-   "初音未来",
-   "VOCALOID",
-   "虚拟歌手",
-   "MV",
-   "VOCALOID·UTAU"
-  ],
-  "desc": "-自制中文字幕- Music, Lyrics, Video, Illustration / ピノキオピー Vocal /",
-  "tier": "hall"
- },
- {
   "bvid": "BV1Fw411w7BQ",
   "aid": 277232863,
   "title": "【Q画质4K】劣等上等 魔法未来2019",
@@ -8463,7 +8510,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 773163,
+  "play": 773374,
   "duration": "4:6",
   "cover": "https://i0.hdslb.com/bfs/archive/0781f08d26116a0ce82899bce15d935ea4864558.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8539,7 +8586,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 762911,
+  "play": 763191,
   "duration": "3:38",
   "cover": "https://i2.hdslb.com/bfs/archive/4382c5c1758f67d1fd47c18a7d851c4a21a33ac2.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8751,7 +8798,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 741927,
+  "play": 742256,
   "duration": "4:55",
   "cover": "https://i2.hdslb.com/bfs/archive/4b8660e7cc4feb0675eca7e013ec0deefbbe8add.jpg@480w_270h_1c.webp",
   "tags": [
@@ -8950,6 +8997,31 @@ window.SONGS = [
   "nico": "sm22542108"
  },
  {
+  "bvid": "BV1fCnW6XExH",
+  "aid": 117485676334048,
+  "title": "【GUMI】コンパクトミラ（便携化妆镜）",
+  "artist": "Kopherly",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 716915,
+  "duration": "3:11",
+  "cover": "https://i1.hdslb.com/bfs/archive/23a047ce922c1757ce64037fd2dd16bf9d9e77a2.jpg@480w_270h_1c.webp",
+  "tags": [
+   "全能音乐挑战赛",
+   "日语歌",
+   "虚拟歌手",
+   "虚拟歌姬",
+   "GUMI",
+   "翻唱",
+   "VOCALOID"
+  ],
+  "desc": "这次真的是大工程了，大家多多支持哦！ 原曲：《コンパクトミラー（便携化妆镜）》 原唱：kiwano 翻唱：GUMI 调教",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1fj421m7to",
   "aid": 1651329778,
   "title": "【宝可梦 × 初音未来联动曲第十七首】メロメロイド／かいりきベア feat.初音ミク",
@@ -9002,31 +9074,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1fCnW6XExH",
-  "aid": 117485676334048,
-  "title": "【GUMI】コンパクトミラ（便携化妆镜）",
-  "artist": "Kopherly",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 714213,
-  "duration": "3:11",
-  "cover": "https://i1.hdslb.com/bfs/archive/23a047ce922c1757ce64037fd2dd16bf9d9e77a2.jpg@480w_270h_1c.webp",
-  "tags": [
-   "全能音乐挑战赛",
-   "日语歌",
-   "虚拟歌手",
-   "虚拟歌姬",
-   "GUMI",
-   "翻唱",
-   "VOCALOID"
-  ],
-  "desc": "这次真的是大工程了，大家多多支持哦！ 原曲：《コンパクトミラー（便携化妆镜）》 原唱：kiwano 翻唱：GUMI 调教",
-  "tier": "hall"
- },
- {
   "bvid": "BV1A34y1B7Ec",
   "aid": 808053378,
   "title": "【かいりきベア】 -「猛毒」- MARETU Remix feat. 初音ミク",
@@ -9036,7 +9083,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 703525,
+  "play": 704188,
   "duration": "3:20",
   "cover": "https://i2.hdslb.com/bfs/archive/ae6f98ddbaa491cd77c6f5059c6756a1cae982d3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9176,6 +9223,31 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1vJbs6qEDg",
+  "aid": 117223683268071,
+  "title": "驯服了teto的阳气（鬼ごっこ）",
+  "artist": "柚鸟_",
+  "singers": [
+   "洛天依",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 687610,
+  "duration": "3:14",
+  "cover": "https://i2.hdslb.com/bfs/archive/756431426b2448f06e4573c95f18e3d5566425d9.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Mai2",
+   "SynthesizerV",
+   "翻调",
+   "鬼ごっこ",
+   "COVER",
+   "重音テト"
+  ],
+  "desc": "已换源，修掉了二分五十秒后的神秘噪音 捉迷藏（鬼ごっこ）重音テト、Mai2 cover 本家：春野 洛天依 vsqx、s",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1hb421J7is",
   "aid": 1806373709,
   "title": "【足立レイ,重音テトSV】只能进行肛门日光浴了【はたち】",
@@ -9201,31 +9273,6 @@ window.SONGS = [
   "nico": "sm43989005"
  },
  {
-  "bvid": "BV1vJbs6qEDg",
-  "aid": 117223683268071,
-  "title": "驯服了teto的阳气（鬼ごっこ）",
-  "artist": "柚鸟_",
-  "singers": [
-   "洛天依",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 686330,
-  "duration": "3:14",
-  "cover": "https://i2.hdslb.com/bfs/archive/756431426b2448f06e4573c95f18e3d5566425d9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Mai2",
-   "SynthesizerV",
-   "翻调",
-   "鬼ごっこ",
-   "COVER",
-   "重音テト"
-  ],
-  "desc": "已换源，修掉了二分五十秒后的神秘噪音 捉迷藏（鬼ごっこ）重音テト、Mai2 cover 本家：春野 洛天依 vsqx、s",
-  "tier": "hall"
- },
- {
   "bvid": "BV1464y1e7VT",
   "aid": 762418242,
   "title": "【MAGICAL MIRAI 2021】初音天地开辟神话 / cosMo@暴走P feat. 初音未来",
@@ -9235,7 +9282,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 681004,
+  "play": 681109,
   "duration": "4:16",
   "cover": "https://i0.hdslb.com/bfs/archive/8a6775004baeb1ed914ede443b4db400a57b6db1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9310,7 +9357,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 673661,
+  "play": 673791,
   "duration": "2:37",
   "cover": "https://i0.hdslb.com/bfs/archive/1fd55cb8e04174ddacc253be21961e6cc0548dc9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9440,7 +9487,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 662018,
+  "play": 662057,
   "duration": "3:35",
   "cover": "https://i2.hdslb.com/bfs/archive/123d8542f1a4c276c4e67c386cc465cf63be088b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9466,7 +9513,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2015,
-  "play": 661321,
+  "play": 661355,
   "duration": "5:7",
   "cover": "https://i2.hdslb.com/bfs/archive/c48f5bcaf66d01e1fa7c47ffc1e4f7869b0badc9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9724,7 +9771,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 633820,
+  "play": 633863,
   "duration": "4:11",
   "cover": "https://i2.hdslb.com/bfs/archive/ed3cbead1aa49b569f0d5c786701c3977258d770.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9960,7 +10007,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 615033,
+  "play": 615090,
   "duration": "4:1",
   "cover": "https://i0.hdslb.com/bfs/archive/5d53e64e038230238565c3891805b7bc9fcec247.jpg@480w_270h_1c.webp",
   "tags": [
@@ -9987,7 +10034,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 614633,
+  "play": 614656,
   "duration": "4:37",
   "cover": "https://i0.hdslb.com/bfs/archive/70c3080e7749ddad01463bec442b0ed13cfa7913.jpg@480w_270h_1c.webp",
   "tags": [
@@ -10029,6 +10076,35 @@ window.SONGS = [
   "yt": "LUch7N9Gw28"
  },
  {
+  "bvid": "BV161421S7xg",
+  "aid": 1552201675,
+  "title": "⚠️不要外放⚠️十年前的小h歌",
+  "artist": "大沼凛音Rinne",
+  "singers": [
+   "初音未来",
+   "镜音铃",
+   "巡音ルカ",
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 609606,
+  "duration": "3:47",
+  "cover": "https://i2.hdslb.com/bfs/archive/454bee3936316b0d75369b268d1546ec18f064ba.jpg@480w_270h_1c.webp",
+  "tags": [
+   "虚拟最强音·2024第二期",
+   "梅とら",
+   "IA",
+   "虚拟最强音",
+   "巡音ルカ",
+   "镜音铃",
+   "GUMI",
+   "虚拟UP主"
+  ],
+  "desc": "【特别鸣谢】 曲绘：凪の天空 +——+——+——+——+ 前作： 2.3万粉纪念《真理之口》：BV1zm411d7yU ",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Us411q7Lk",
   "aid": 4497808,
   "title": "【星尘】海棠仙4.0【原创曲PV付】",
@@ -10051,35 +10127,6 @@ window.SONGS = [
    "星尘"
   ],
   "desc": "自制 『心中是 爱你的 海棠仙』 第一首星尘原创，讲的是穿越的故事。曲：纯白，词：薇采之依，调：花儿不哭，人声混音：Ir",
-  "tier": "hall"
- },
- {
-  "bvid": "BV161421S7xg",
-  "aid": 1552201675,
-  "title": "⚠️不要外放⚠️十年前的小h歌",
-  "artist": "大沼凛音Rinne",
-  "singers": [
-   "初音未来",
-   "镜音铃",
-   "巡音ルカ",
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 606715,
-  "duration": "3:47",
-  "cover": "https://i2.hdslb.com/bfs/archive/454bee3936316b0d75369b268d1546ec18f064ba.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟最强音·2024第二期",
-   "梅とら",
-   "IA",
-   "虚拟最强音",
-   "巡音ルカ",
-   "镜音铃",
-   "GUMI",
-   "虚拟UP主"
-  ],
-  "desc": "【特别鸣谢】 曲绘：凪の天空 +——+——+——+——+ 前作： 2.3万粉纪念《真理之口》：BV1zm411d7yU ",
   "tier": "hall"
  },
  {
@@ -10120,7 +10167,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 595817,
+  "play": 595993,
   "duration": "3:39",
   "cover": "https://i2.hdslb.com/bfs/archive/fd3b83d42e7d58a2641a69d51cc4de38314cba1c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -10214,6 +10261,32 @@ window.SONGS = [
   "nico": "sm31015274"
  },
  {
+  "bvid": "BV1Jy4y157tN",
+  "aid": 805040084,
+  "title": "【MAGICAL MIRAI 2021】レイニースノードロップ / Re:nG feat. KAITO",
+  "artist": "初音未来_Crypton",
+  "singers": [
+   "初音未来",
+   "KAITO"
+  ],
+  "lang": "ja",
+  "year": 2021,
+  "play": 587648,
+  "duration": "4:6",
+  "cover": "https://i1.hdslb.com/bfs/archive/8eb4ed25744cf6a14aab2d851b0c0f40d8fed549.jpg@480w_270h_1c.webp",
+  "tags": [
+   "魔法未来",
+   "MAGICAL MIRAI 2021",
+   "VOCALOID·UTAU",
+   "初音未来",
+   "音乐",
+   "VOCALOID",
+   "KAITO"
+  ],
+  "desc": "初音未来 “MAGICAL MIRAI 2021” KAITO 15周年纪念曲 ▶https://magicalmira",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1y7bg6kEhY",
   "aid": 117233162457579,
   "title": "【少女A】ITONANJI Remix 【重音テト】",
@@ -10233,32 +10306,6 @@ window.SONGS = [
   "desc": "streaming: https://linkco.re/338PQ32C 原曲:少女A/椎名もた 様 https://",
   "tier": "hall",
   "yt": "AqI97zHMoQw"
- },
- {
-  "bvid": "BV1Jy4y157tN",
-  "aid": 805040084,
-  "title": "【MAGICAL MIRAI 2021】レイニースノードロップ / Re:nG feat. KAITO",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "初音未来",
-   "KAITO"
-  ],
-  "lang": "ja",
-  "year": 2021,
-  "play": 587482,
-  "duration": "4:6",
-  "cover": "https://i1.hdslb.com/bfs/archive/8eb4ed25744cf6a14aab2d851b0c0f40d8fed549.jpg@480w_270h_1c.webp",
-  "tags": [
-   "魔法未来",
-   "MAGICAL MIRAI 2021",
-   "VOCALOID·UTAU",
-   "初音未来",
-   "音乐",
-   "VOCALOID",
-   "KAITO"
-  ],
-  "desc": "初音未来 “MAGICAL MIRAI 2021” KAITO 15周年纪念曲 ▶https://magicalmira",
-  "tier": "hall"
  },
  {
   "bvid": "BV1Ve7P67Eqa",
@@ -10358,6 +10405,29 @@ window.SONGS = [
   "nico": "sm29544351"
  },
  {
+  "bvid": "BV1Cs411U7hF",
+  "aid": 2433623,
+  "title": "【鏡音リン】孟姜女【VOCALOID原创曲】",
+  "artist": "科林_S.derC",
+  "singers": [
+   "鏡音リン"
+  ],
+  "lang": "ja",
+  "year": 2015,
+  "play": 575980,
+  "duration": "3:33",
+  "cover": "https://i2.hdslb.com/bfs/archive/287a5ae19850a941bdffd55dc4b80c722a0a4613.jpg@480w_270h_1c.webp",
+  "tags": [
+   "昔话",
+   "KYAN!",
+   "镜音RIN",
+   "VOCALOID",
+   "次世代动漫社"
+  ],
+  "desc": "自制， 次世代动漫社原创音乐CD第二期「昔話」收录曲。作曲/编曲：Kyan!，作词：小卷，演唱：鏡音リン，调声：Seli",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV12x4y1i7w7",
   "aid": 1004470682,
   "title": "【宝可梦×初音未来联动曲 第19首】アフターエポックス（ After Epochs ）【sasakure.UK feat. 初音ミク】",
@@ -10448,7 +10518,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 571841,
+  "play": 572070,
   "duration": "3:40",
   "cover": "https://i2.hdslb.com/bfs/archive/001b4de79609f971c7c57f7ef35339d703d2748e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -10635,7 +10705,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 557547,
+  "play": 557575,
   "duration": "3:1",
   "cover": "https://i1.hdslb.com/bfs/archive/a556b44e6cda1be467e25c09ccff41648073127d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -10913,6 +10983,29 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV14xst6xEZT",
+  "aid": 117640278314220,
+  "title": "〖本家投稿〗d0tc0mmie - Trending Topic feat. GUMI",
+  "artist": "d0tc0mmie",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 548531,
+  "duration": "2:40",
+  "cover": "https://i2.hdslb.com/bfs/archive/066e9c30c88c899d42ffc54d22be137975dce64e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "点点P",
+   "虚拟歌手",
+   "原创音乐",
+   "GUMI",
+   "VOCALOID"
+  ],
+  "desc": "take off from the base ⋆｡ﾟ☁︎｡✈︎⋆｡ ﾟ☾ ﾟ｡⋆ vocal: GUMI SV/V7 m",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Hs411R7Az",
   "aid": 3571019,
   "title": "【洛天依原创】饕餮【Saligia系列】【DELA&雨狸三周年纪念重置-附纯钢实录】",
@@ -10991,29 +11084,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV14xst6xEZT",
-  "aid": 117640278314220,
-  "title": "〖本家投稿〗d0tc0mmie - Trending Topic feat. GUMI",
-  "artist": "d0tc0mmie",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 547265,
-  "duration": "2:40",
-  "cover": "https://i2.hdslb.com/bfs/archive/066e9c30c88c899d42ffc54d22be137975dce64e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "点点P",
-   "虚拟歌手",
-   "原创音乐",
-   "GUMI",
-   "VOCALOID"
-  ],
-  "desc": "take off from the base ⋆｡ﾟ☁︎｡✈︎⋆｡ ﾟ☾ ﾟ｡⋆ vocal: GUMI SV/V7 m",
-  "tier": "hall"
- },
- {
   "bvid": "BV1wb421H7TJ",
   "aid": 1806143810,
   "title": "【初音ミク】命に嫌われている。【カンザキイオリ】",
@@ -11048,7 +11118,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 537843,
+  "play": 537952,
   "duration": "3:10",
   "cover": "https://i2.hdslb.com/bfs/archive/bd324cf91076e5c46d56f85cbba216bef3b70ed8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11101,7 +11171,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 536175,
+  "play": 536285,
   "duration": "3:0",
   "cover": "https://i1.hdslb.com/bfs/archive/a4ae77170bf80992a1cf97152dd510145f5fef2d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11369,7 +11439,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 522235,
+  "play": 522338,
   "duration": "2:37",
   "cover": "https://i1.hdslb.com/bfs/archive/ed3abfcc0f134fa88d66c720c7db124caaab1948.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11382,6 +11452,29 @@ window.SONGS = [
    "音乐"
   ],
   "desc": "「SNOW MIKU 2024」主题歌 ハッピーチートデー / れるりり feat. 初音未来 作词・作曲：れるりり >",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1rv4y1r7ZU",
+  "aid": 565730532,
+  "title": "プシ / r-906 feat.初音未来",
+  "artist": "初音未来_Crypton",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2023,
+  "play": 522181,
+  "duration": "4:12",
+  "cover": "https://i2.hdslb.com/bfs/archive/9658512801b19f60f0974858d9cb89e93a36f48d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "初音未来",
+   "VOCALOID·UTAU",
+   "虚拟歌手",
+   "音乐"
+  ],
+  "desc": "Music, words, arrangement：r-906 Illustration：はきゅ Movie：藍瀬まなみ",
   "tier": "hall"
  },
  {
@@ -11408,29 +11501,6 @@ window.SONGS = [
    "原创"
   ],
   "desc": "词曲编调：JUSF周存；绘：Aya；伴奏总线处理：Ghostfinal 这高音听得我简直要恋爱了 aya大天使的两只龙宝",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1rv4y1r7ZU",
-  "aid": 565730532,
-  "title": "プシ / r-906 feat.初音未来",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 521434,
-  "duration": "4:12",
-  "cover": "https://i2.hdslb.com/bfs/archive/9658512801b19f60f0974858d9cb89e93a36f48d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "初音未来",
-   "VOCALOID·UTAU",
-   "虚拟歌手",
-   "音乐"
-  ],
-  "desc": "Music, words, arrangement：r-906 Illustration：はきゅ Movie：藍瀬まなみ",
   "tier": "hall"
  },
  {
@@ -11466,7 +11536,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 518023,
+  "play": 518331,
   "duration": "3:34",
   "cover": "https://i0.hdslb.com/bfs/archive/bcff34fc200676bddd996f7099f47f2850a3bba9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11479,6 +11549,31 @@ window.SONGS = [
    "初音ミク"
   ],
   "desc": "与笨蛋的你相爱 ---------------------------------------- 原曲使用： 像个笨蛋一",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV17ckqzxEQK",
+  "aid": 117718258818477,
+  "title": "【官方投稿】哭联网坏掉了 (CRY NET こわしちゃった) feat. 重音テト",
+  "artist": "Chenomio",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 527091,
+  "duration": "2:45",
+  "cover": "https://i1.hdslb.com/bfs/archive/2bf37bd440dd7526cc76cd79443b6b57f2191901.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Chenomio",
+   "日语MV",
+   "日系",
+   "重音テト",
+   "官方",
+   "MV",
+   "VOCALOID"
+  ],
+  "desc": "🍎初次见面！我是来自日本的Chenomio！🍎 🎙️Vocal : 重音テトSV, 重音テトUTAU / Kasa",
   "tier": "hall"
  },
  {
@@ -11534,6 +11629,29 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV16ixE6DEu6",
+  "aid": 117518073075294,
+  "title": "【本家投稿】ミステリー(谜团) / MIMI feat. 重音テトSV【Official Video】",
+  "artist": "MIMI_music",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 511346,
+  "duration": "2:54",
+  "cover": "https://i2.hdslb.com/bfs/archive/36e7354a4569d9987b4ab67a19050149815df358.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "重音Teto",
+   "MIMI",
+   "MV",
+   "VOCALOID"
+  ],
+  "desc": "晚上好，我是MIMI。这是《谜团》的官方MV！请尽情欣赏吧！ MIMI X → https://x.com/mimi_3",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV14A411h7GX",
   "aid": 327648680,
   "title": "【flower】旅鼠狂热【かいりきベア×kemu】",
@@ -11585,29 +11703,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV16ixE6DEu6",
-  "aid": 117518073075294,
-  "title": "【本家投稿】ミステリー(谜团) / MIMI feat. 重音テトSV【Official Video】",
-  "artist": "MIMI_music",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 509944,
-  "duration": "2:54",
-  "cover": "https://i2.hdslb.com/bfs/archive/36e7354a4569d9987b4ab67a19050149815df358.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日语MV",
-   "重音Teto",
-   "MIMI",
-   "MV",
-   "VOCALOID"
-  ],
-  "desc": "晚上好，我是MIMI。这是《谜团》的官方MV！请尽情欣赏吧！ MIMI X → https://x.com/mimi_3",
-  "tier": "hall"
- },
- {
   "bvid": "BV117FeebEcx",
   "aid": 113928973590472,
   "title": "【4k修复/Hi-Res无损/中文字幕】蜘蛛糸モノポリー(蜘蛛丝Monopoly)-sasakure_UK (ササクレ・ユーケイ)/初音ミク（初音未来）",
@@ -11618,7 +11713,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 508097,
+  "play": 508450,
   "duration": "4:42",
   "cover": "https://i1.hdslb.com/bfs/archive/e069f0ea2c725ef753c3ea0c8fa097f64e5974f8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11670,7 +11765,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2019,
-  "play": 505088,
+  "play": 505206,
   "duration": "4:4",
   "cover": "https://i0.hdslb.com/bfs/archive/95a6eca0b5b88a6cb94cec6b5d8d7a12594052b4.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11691,7 +11786,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 504965,
+  "play": 505032,
   "duration": "2:54",
   "cover": "https://i1.hdslb.com/bfs/archive/6cbf87c792f528a35c39fded11e4c2d2d8f0eaeb.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11718,7 +11813,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 502300,
+  "play": 502679,
   "duration": "3:17",
   "cover": "https://i0.hdslb.com/bfs/archive/f12ac7798e66398739d60124ed8c2b2c313f61f5.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11768,7 +11863,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 501034,
+  "play": 501056,
   "duration": "3:54",
   "cover": "https://i1.hdslb.com/bfs/archive/0cb44faabd660fb19e0c3080de2c91fd80d60d77.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11843,7 +11938,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 496451,
+  "play": 496590,
   "duration": "2:38",
   "cover": "https://i2.hdslb.com/bfs/archive/addc29e0c5f4c5d6acec1e9a643eea83b0ce0fdc.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11910,31 +12005,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV17ckqzxEQK",
-  "aid": 117718258818477,
-  "title": "【官方投稿】哭联网坏掉了 (CRY NET こわしちゃった) feat. 重音テト",
-  "artist": "Chenomio",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 517735,
-  "duration": "2:45",
-  "cover": "https://i1.hdslb.com/bfs/archive/2bf37bd440dd7526cc76cd79443b6b57f2191901.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Chenomio",
-   "日语MV",
-   "日系",
-   "重音テト",
-   "官方",
-   "MV",
-   "VOCALOID"
-  ],
-  "desc": "🍎初次见面！我是来自日本的Chenomio！🍎 🎙️Vocal : 重音テトSV, 重音テトUTAU / Kasa",
-  "tier": "hall"
- },
- {
   "bvid": "BV1wR4y1z7Bn",
   "aid": 351318149,
   "title": "【4K超高清】FREELY TOMORROW",
@@ -11970,7 +12040,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2015,
-  "play": 492918,
+  "play": 492974,
   "duration": "3:37",
   "cover": "https://i0.hdslb.com/bfs/archive/b1d10a83a11c88086ef0d7b52f0b7c431f7f0be6.jpg@480w_270h_1c.webp",
   "tags": [
@@ -11984,6 +12054,56 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1EH3k6EEzL",
+  "aid": 117000949008872,
+  "title": "【4k 120fps HDR Hi-Res】超丝滑！超高清！《Miku》补帧！",
+  "artist": "Moon明月i",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 489613,
+  "duration": "3:39",
+  "cover": "https://i0.hdslb.com/bfs/archive/94e3099f86a168df9e32f4c458a095aca56ec297.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "120fps",
+   "4k",
+   "粉丝投稿",
+   "补帧",
+   "ボカロ",
+   "MV",
+   "VOCALOID"
+  ],
+  "desc": "@说易but行难 的投稿",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1Vx411k7CK",
+  "aid": 9341069,
+  "title": "【洛天依原创曲】噗呦噗呦【表情包/PV付】(Signal-E)【Vsinger创作赛】",
+  "artist": "iKz_茶壶",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2017,
+  "play": 489396,
+  "duration": "5:5",
+  "cover": "https://i1.hdslb.com/bfs/archive/9e4f12c0b03098d21b6bc2cfd86b07be72c3d4f0.jpg@480w_270h_1c.webp",
+  "tags": [
+   "洛天依",
+   "iKz",
+   "VOCALOID",
+   "Signal-E",
+   "熊豆",
+   "VOCALOID中文曲"
+  ],
+  "desc": "Signal-E第八首洛天依原创曲。讲述天依成长中一个甜蜜的小烦恼（并不... 真人本家 av11660579 by 东",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1af421Q7c3",
   "aid": 1205798522,
   "title": "【中文字幕】像神一样呐/神っぽいな【ピノキオピー】",
@@ -11993,7 +12113,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 488388,
+  "play": 488698,
   "duration": "3:25",
   "cover": "https://i1.hdslb.com/bfs/archive/89af2907069cc068fce73fb9e68cf8117fc1dfec.png@480w_270h_1c.webp",
   "tags": [
@@ -12265,6 +12385,34 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1DUWo6uEii",
+  "aid": 117604156969270,
+  "title": "【重音テト·洛天依·言和·乐正龙牙】三是无应神【原创曲/PV付/概念神系列】",
+  "artist": "JUSF周存",
+  "singers": [
+   "洛天依",
+   "言和",
+   "乐正龙牙"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 474057,
+  "duration": "2:46",
+  "cover": "https://i2.hdslb.com/bfs/archive/e8f34bb9cb06930215231c2bc9eb9eaf2cd6a1ef.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テトSV",
+   "乐正龙牙",
+   "言和",
+   "JUSF周存",
+   "原创音乐",
+   "洛天依",
+   "重音テト",
+   "虚拟之声创作计划"
+  ],
+  "desc": "本曲纯属虚构，且含有创作夸张成分，请勿代入现实 —————— 作词/作曲/编曲/调音/混音/视频：JUSF周存 曲绘：S",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1254y1D7rf",
   "aid": 840816734,
   "title": "【乐正龙牙原创/凹凸世界同人曲】神执玫瑰【嘉德罗斯印象曲】",
@@ -12415,34 +12563,6 @@ window.SONGS = [
   "yt": "_mrGnp16NDc"
  },
  {
-  "bvid": "BV1DUWo6uEii",
-  "aid": 117604156969270,
-  "title": "【重音テト·洛天依·言和·乐正龙牙】三是无应神【原创曲/PV付/概念神系列】",
-  "artist": "JUSF周存",
-  "singers": [
-   "洛天依",
-   "言和",
-   "乐正龙牙"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 471123,
-  "duration": "2:46",
-  "cover": "https://i2.hdslb.com/bfs/archive/e8f34bb9cb06930215231c2bc9eb9eaf2cd6a1ef.jpg@480w_270h_1c.webp",
-  "tags": [
-   "重音テトSV",
-   "乐正龙牙",
-   "言和",
-   "JUSF周存",
-   "原创音乐",
-   "洛天依",
-   "重音テト",
-   "虚拟之声创作计划"
-  ],
-  "desc": "本曲纯属虚构，且含有创作夸张成分，请勿代入现实 —————— 作词/作曲/编曲/调音/混音/视频：JUSF周存 曲绘：S",
-  "tier": "hall"
- },
- {
   "bvid": "BV1dnSfB2E39",
   "aid": 116357693707625,
   "title": "【高质量嵌入字幕】急性恋爱中毒【ぴーなた】",
@@ -12452,7 +12572,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 464495,
+  "play": 464579,
   "duration": "3:10",
   "cover": "https://i2.hdslb.com/bfs/archive/bc8bfcfa1331ebd5d15c096bf2b1fcd2379a915e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -12677,7 +12797,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 455165,
+  "play": 455232,
   "duration": "2:34",
   "cover": "https://i0.hdslb.com/bfs/archive/b1d629b48cc11a11ee52c5b50588db9f86b17032.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13088,7 +13208,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 443276,
+  "play": 443601,
   "duration": "3:36",
   "cover": "https://i0.hdslb.com/bfs/archive/cff522e9594a3188fbe9f4cf9d32c497fb397750.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13156,6 +13276,31 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1W7CAz6Eg1",
+  "aid": 117733878472687,
+  "title": "【解析】《幽灵列车》",
+  "artist": "博士生soq",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 443361,
+  "duration": "3:25",
+  "cover": "https://i0.hdslb.com/bfs/archive/c2e0b64a84f1a708a4b5a292b3f85bfe4135730e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "音乐分享官",
+   "miku",
+   "解析",
+   "术力口",
+   "teto",
+   "幽灵列车"
+  ],
+  "desc": "【【中文字幕】幽灵列车 (Ghost Train) / 初音ミク・重音テト【TRAP CHICK】-哔哩哔哩】 http",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1is411o72w",
   "aid": 830435,
   "title": "【初音ミク】連平凡地老去也做不到【椎名もた(ぽわぽわP)】",
@@ -13190,7 +13335,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 437507,
+  "play": 437783,
   "duration": "3:12",
   "cover": "https://i2.hdslb.com/bfs/archive/a8853123a2bf69ef17565fc5590060aabd834bf6.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13207,6 +13352,29 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1CtyfzPEmS",
+  "aid": 117670997399279,
+  "title": "〖本家投稿〗ぽっぷらいふ！ / ki-you feat. 初音ミク【歌声合成原创曲】",
+  "artist": "ki-you_official",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "source": "bokacore",
+  "year": 2026,
+  "play": 441150,
+  "duration": "2:38",
+  "cover": "https://i1.hdslb.com/bfs/archive/b76766aa673df88ce1b69fa0e2548360980282a8.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ぽっぷらいふ！",
+   "ki-you",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "「ぽっぷらいふ！」 Vocal : 初音ミク Music,Lyrics & Arrangement : ki-you M",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1RjsE66E1a",
   "aid": 117618300164792,
   "title": "【cos】爱属性-ピノキオピー - 愛属性 feat. 初音ミク【bilibilionly同人扶持计划】",
@@ -13216,7 +13384,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 436103,
+  "play": 437089,
   "duration": "2:58",
   "cover": "https://i0.hdslb.com/bfs/archive/a1575c7bd5f20a408674507d47d93b27874224e6.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13266,7 +13434,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 432720,
+  "play": 432756,
   "duration": "4:5",
   "cover": "https://i2.hdslb.com/bfs/archive/2ec72313d7475d64634fb38ceaf78d6170022463.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13309,6 +13477,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1uDrSBoE3x",
+  "aid": 115909691775704,
+  "title": "ミクテトダンス (MikuTeto Dance) / 初音ミク & 重音テト",
+  "artist": "otone-music",
+  "singers": [
+   "初音ミク",
+   "重音テト",
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 431323,
+  "duration": "2:3",
+  "cover": "https://i0.hdslb.com/bfs/archive/f63369206f3851e933a0e6db822f4e3b5b3fa4ac.jpg@480w_270h_1c.webp",
+  "tags": [
+   "原创音乐",
+   "JPOP",
+   "重音テト",
+   "VOCALOID",
+   "重音テトSV",
+   "ボカロ"
+  ],
+  "desc": "大家好，我是otone。 https://linktr.ee/otone1009 音乐流媒体 https://linkc",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1yt836mE72",
   "aid": 117116812400456,
   "title": "【洛天依原创曲】缄花未没",
@@ -13332,32 +13526,6 @@ window.SONGS = [
    "PV"
   ],
   "desc": "夏随着不再循环的旋律就此逝去了 于是风便萦绕着落花流转而下 所谓情绪也从「因变量」化作了「自变量」 他们所无法抛下的 「",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1uDrSBoE3x",
-  "aid": 115909691775704,
-  "title": "ミクテトダンス (MikuTeto Dance) / 初音ミク & 重音テト",
-  "artist": "otone-music",
-  "singers": [
-   "初音ミク",
-   "重音テト",
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 430978,
-  "duration": "2:3",
-  "cover": "https://i0.hdslb.com/bfs/archive/f63369206f3851e933a0e6db822f4e3b5b3fa4ac.jpg@480w_270h_1c.webp",
-  "tags": [
-   "原创音乐",
-   "JPOP",
-   "重音テト",
-   "VOCALOID",
-   "重音テトSV",
-   "ボカロ"
-  ],
-  "desc": "大家好，我是otone。 https://linktr.ee/otone1009 音乐流媒体 https://linkc",
   "tier": "hall"
  },
  {
@@ -13526,7 +13694,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 425949,
+  "play": 426245,
   "duration": "3:8",
   "cover": "https://i0.hdslb.com/bfs/archive/22ac6c21165eba0a7161d68d0a6c567b38a07966.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13536,29 +13704,6 @@ window.SONGS = [
    "vocaloid"
   ],
   "desc": "先把库存清空(≧︎▽︎≦︎)",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1CtyfzPEmS",
-  "aid": 117670997399279,
-  "title": "〖本家投稿〗ぽっぷらいふ！ / ki-you feat. 初音ミク【歌声合成原创曲】",
-  "artist": "ki-you_official",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "source": "bokacore",
-  "year": 2026,
-  "play": 436256,
-  "duration": "2:38",
-  "cover": "https://i1.hdslb.com/bfs/archive/b76766aa673df88ce1b69fa0e2548360980282a8.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ぽっぷらいふ！",
-   "ki-you",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "「ぽっぷらいふ！」 Vocal : 初音ミク Music,Lyrics & Arrangement : ki-you M",
   "tier": "hall"
  },
  {
@@ -13627,7 +13772,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 421378,
+  "play": 421441,
   "duration": "3:41",
   "cover": "https://i0.hdslb.com/bfs/archive/085c6ab3164e6151e54ae553f2ba3a54955cf734.jpg@480w_270h_1c.webp",
   "tags": [
@@ -13641,31 +13786,6 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "Purple: Darling Syndrome Ver. Red: -Niru Kajitsu Remix- Whit",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1W7CAz6Eg1",
-  "aid": 117733878472687,
-  "title": "【解析】《幽灵列车》",
-  "artist": "博士生soq",
-  "singers": [
-   "初音ミク",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 438989,
-  "duration": "3:25",
-  "cover": "https://i0.hdslb.com/bfs/archive/c2e0b64a84f1a708a4b5a292b3f85bfe4135730e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "音乐分享官",
-   "miku",
-   "解析",
-   "术力口",
-   "teto",
-   "幽灵列车"
-  ],
-  "desc": "【【中文字幕】幽灵列车 (Ghost Train) / 初音ミク・重音テト【TRAP CHICK】-哔哩哔哩】 http",
   "tier": "hall"
  },
  {
@@ -13825,6 +13945,33 @@ window.SONGS = [
   "yt": "njQxmSQTx1U"
  },
  {
+  "bvid": "BV119aS6wETs",
+  "aid": 117372799227509,
+  "title": "【高质量嵌入字幕】 えねみぃ / 敌人 / ENEMy 【ピノキオピー】",
+  "artist": "FC5806",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 409344,
+  "duration": "3:2",
+  "cover": "https://i2.hdslb.com/bfs/archive/d1f0483e305500a870eaf6b6915eb55b598681f8.jpg@480w_270h_1c.webp",
+  "tags": [
+   "えねみぃ",
+   "FC5806NB",
+   "全能音乐挑战赛",
+   "ピノキオピー",
+   "敌人",
+   "高质量",
+   "重音テト",
+   "VOCALOID"
+  ],
+  "desc": "【高质量嵌入字幕】 えねみぃ / 敌人 / ENEMy 【ピノキオピー】 原视频：BV1UGa961Ejt 音乐：ピノキ",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV18YPQzsE5y",
   "aid": 116198562071984,
   "title": "【宝可梦×初音未来联动曲】【初音ミク】クロスロード（交叉路口）【kz × TAKU INOUE】",
@@ -13852,30 +13999,25 @@ window.SONGS = [
   "yt": "YU9uGldSfSo"
  },
  {
-  "bvid": "BV119aS6wETs",
-  "aid": 117372799227509,
-  "title": "【高质量嵌入字幕】 えねみぃ / 敌人 / ENEMy 【ピノキオピー】",
-  "artist": "FC5806",
+  "bvid": "BV1TjYj6GE5J",
+  "aid": 117250979797824,
+  "title": "knot/R Sound Design feat. 初音ミク",
+  "artist": "R_SoundDesign",
   "singers": [
-   "初音ミク",
-   "重音テト"
+   "初音ミク"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 408542,
-  "duration": "3:2",
-  "cover": "https://i2.hdslb.com/bfs/archive/d1f0483e305500a870eaf6b6915eb55b598681f8.jpg@480w_270h_1c.webp",
+  "play": 404188,
+  "duration": "3:3",
+  "cover": "https://i1.hdslb.com/bfs/archive/76cdf7f081d427b949a9c0a2807f4727223e3974.jpg@480w_270h_1c.webp",
   "tags": [
-   "えねみぃ",
-   "FC5806NB",
-   "全能音乐挑战赛",
-   "ピノキオピー",
-   "敌人",
-   "高质量",
-   "重音テト",
-   "VOCALOID"
+   "日本",
+   "VOCALOID",
+   "初音ミク"
   ],
-  "desc": "【高质量嵌入字幕】 えねみぃ / 敌人 / ENEMy 【ピノキオピー】 原视频：BV1UGa961Ejt 音乐：ピノキ",
+  "desc": "不小心写出来了…情歌！ ©Pierre Bideau, Lighting Designer, for the golde",
+  "source": "bokacore",
   "tier": "hall"
  },
  {
@@ -13902,28 +14044,6 @@ window.SONGS = [
    "洛天依"
   ],
   "desc": "本曲纯属虚构，且含有创作夸张成分，请勿代入现实 —————— 曲绘：Rella 作词/作曲/编曲/调音/混音/视频：JU",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1TjYj6GE5J",
-  "aid": 117250979797824,
-  "title": "knot/R Sound Design feat. 初音ミク",
-  "artist": "R_SoundDesign",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 403601,
-  "duration": "3:3",
-  "cover": "https://i1.hdslb.com/bfs/archive/76cdf7f081d427b949a9c0a2807f4727223e3974.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日本",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "不小心写出来了…情歌！ ©Pierre Bideau, Lighting Designer, for the golde",
-  "source": "bokacore",
   "tier": "hall"
  },
  {
@@ -14086,6 +14206,33 @@ window.SONGS = [
   "yt": "CgRmvHdNbM8"
  },
  {
+  "bvid": "BV1vE411D7ra",
+  "aid": 70164836,
+  "title": "アンクローズ・ヒューマン/初音ミク",
+  "artist": "歌惹カジャ",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2019,
+  "play": 392880,
+  "duration": "4:49",
+  "cover": "https://i1.hdslb.com/bfs/archive/33c082cb9e4fd2a73aabe15e58d4589c9ec97896.jpg@480w_270h_1c.webp",
+  "tags": [
+   "wowaka",
+   "初音未来",
+   "カジャ",
+   "日本",
+   "傘村トータ",
+   "VOCAROCK",
+   "VOCALOID",
+   "アンクローズ・ヒューマン"
+  ],
+  "desc": "QQID：1597284818",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Cu4y1R71Y",
   "aid": 829536739,
   "title": "【赤羽原创·辛弃疾】郁孤水【忘川风华录同人】“我自倚剑西北望，望不尽归路长。”",
@@ -14110,33 +14257,6 @@ window.SONGS = [
    "Synthesizer V"
   ],
   "desc": "策划：心相Yae | 作词：萧暮雨 | 曲编：心相Yae 演唱：赤羽 | 调教：跨海星尘 吉他：梓文Sola | 曲绘：",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1vE411D7ra",
-  "aid": 70164836,
-  "title": "アンクローズ・ヒューマン/初音ミク",
-  "artist": "歌惹カジャ",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2019,
-  "play": 392829,
-  "duration": "4:49",
-  "cover": "https://i1.hdslb.com/bfs/archive/33c082cb9e4fd2a73aabe15e58d4589c9ec97896.jpg@480w_270h_1c.webp",
-  "tags": [
-   "wowaka",
-   "初音未来",
-   "カジャ",
-   "日本",
-   "傘村トータ",
-   "VOCAROCK",
-   "VOCALOID",
-   "アンクローズ・ヒューマン"
-  ],
-  "desc": "QQID：1597284818",
   "tier": "hall"
  },
  {
@@ -14226,7 +14346,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 389439,
+  "play": 389745,
   "duration": "3:16",
   "cover": "https://i0.hdslb.com/bfs/archive/3f77268c8b5d4baec3be5885364933ce08d293ce.jpg@480w_270h_1c.webp",
   "tags": [
@@ -14280,7 +14400,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 386698,
+  "play": 386828,
   "duration": "3:22",
   "cover": "https://i2.hdslb.com/bfs/archive/22e0caa1f980ca3204e1eee0169c82fb9fa95362.jpg@480w_270h_1c.webp",
   "tags": [
@@ -14329,7 +14449,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 383788,
+  "play": 383887,
   "duration": "2:38",
   "cover": "https://i1.hdslb.com/bfs/archive/ff1b2cfa27cee81029a06c09403c1d91ab253680.jpg@480w_270h_1c.webp",
   "tags": [
@@ -14426,6 +14546,27 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1xA4x6nEay",
+  "aid": 117578588487806,
+  "title": "花腐诞生（中文字幕）",
+  "artist": "优香大倭瓜",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 383192,
+  "duration": "2:30",
+  "cover": "https://i2.hdslb.com/bfs/archive/a4362572ef7bcbb2df06ff487043aa8ab8ae66b6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "花腐诞生",
+   "必剪创作",
+   "术力口"
+  ],
+  "desc": "【花腐誕生－初音ミク【ＰＶ重制】-哔哩哔哩】 https://b23.tv/wGRgo6T @小鷹CORE 本家：BV1",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Wd4y1M7qJ",
   "aid": 345841836,
   "title": "Vsinger全员新专《喧闹世界》试听PV",
@@ -14454,27 +14595,6 @@ window.SONGS = [
    "墨清弦"
   ],
   "desc": "人的视野常被无尽的日常遮蔽 ，一切都显得单调而无趣。 但只要稍稍改变自己的视点，你也许会发现这世界原本有着太多声音和色彩",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1xA4x6nEay",
-  "aid": 117578588487806,
-  "title": "花腐诞生（中文字幕）",
-  "artist": "优香大倭瓜",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 381162,
-  "duration": "2:30",
-  "cover": "https://i2.hdslb.com/bfs/archive/a4362572ef7bcbb2df06ff487043aa8ab8ae66b6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "花腐诞生",
-   "必剪创作",
-   "术力口"
-  ],
-  "desc": "【花腐誕生－初音ミク【ＰＶ重制】-哔哩哔哩】 https://b23.tv/wGRgo6T @小鷹CORE 本家：BV1",
   "tier": "hall"
  },
  {
@@ -14743,7 +14863,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 361069,
+  "play": 361176,
   "duration": "3:37",
   "cover": "https://i2.hdslb.com/bfs/archive/f0788bbf85f8f1a5b0b39e7ea2e0299064cd9f1b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -14840,7 +14960,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 357973,
+  "play": 358196,
   "duration": "3:3",
   "cover": "https://i1.hdslb.com/bfs/archive/43f676b10add4488bdd2e643d284a6d80ed2a528.jpg@480w_270h_1c.webp",
   "tags": [
@@ -14862,7 +14982,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 357681,
+  "play": 358238,
   "duration": "5:12",
   "cover": "https://i1.hdslb.com/bfs/archive/666f1f48cf267c5713d62bf298cb90e14df2ea3c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15106,7 +15226,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 348725,
+  "play": 348877,
   "duration": "2:35",
   "cover": "https://i0.hdslb.com/bfs/archive/23286ea1ae9da37126545238c3ef5523fbe80eb3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15361,7 +15481,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 341472,
+  "play": 341593,
   "duration": "2:20",
   "cover": "https://i0.hdslb.com/bfs/archive/981a7bcec81698a412d01ef836eb5038f5020d4e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15411,7 +15531,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 338871,
+  "play": 338881,
   "duration": "3:26",
   "cover": "https://i0.hdslb.com/bfs/archive/0da031835d1cbedf7929eb618f2ae152d765ed24.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15489,7 +15609,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 336150,
+  "play": 336430,
   "duration": "3:8",
   "cover": "https://i1.hdslb.com/bfs/archive/c127d3784a7459ab43037fcbf1ecd9d1030d9b2c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15515,7 +15635,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 335429,
+  "play": 335577,
   "duration": "4:4",
   "cover": "https://i0.hdslb.com/bfs/archive/0747ff3cc74409e615bd0529c43f4fd479cd051d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15694,7 +15814,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 323437,
+  "play": 323472,
   "duration": "2:40",
   "cover": "https://i1.hdslb.com/bfs/archive/ea111928e9900388d873e5642e5dc5d7f409d72e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15771,7 +15891,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 317040,
+  "play": 317058,
   "duration": "3:31",
   "cover": "https://i2.hdslb.com/bfs/archive/78de5e384a5d32f018acda977227b5ba3e60b301.jpg@480w_270h_1c.webp",
   "tags": [
@@ -15837,6 +15957,32 @@ window.SONGS = [
   "desc": "原视频：https://www.youtube.com/watch?v=GODXMGAMpVc&t=36s 原视频于20",
   "tier": "hall",
   "yt": "GODXMGAMpVc"
+ },
+ {
+  "bvid": "BV1hqK1zjEjM",
+  "aid": 114758304925819,
+  "title": "[全损音质+全损画质]T氏の話を信じるな【ピノキオピー】",
+  "artist": "炸房笑传之次次爆",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 312737,
+  "duration": "2:59",
+  "cover": "https://i0.hdslb.com/bfs/archive/f950376f4641d2e8e0a86c5ca9e5fa16b9b54e2d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テト",
+   "初音ミク",
+   "全损音质",
+   "必剪创作",
+   "全损画质",
+   "VOCALOID",
+   "ピノキオピー"
+  ],
+  "desc": "原曲：https://b23.tv/q5cojJR",
+  "tier": "hall"
  },
  {
   "bvid": "BV1PPbBzKELz",
@@ -15917,6 +16063,31 @@ window.SONGS = [
   "yt": "rkaNKAvksDE"
  },
  {
+  "bvid": "BV1MUtP6PEgj",
+  "aid": 117173905262623,
+  "title": "少女A，但怒音",
+  "artist": "离音梅",
+  "singers": [
+   "镜音铃"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 308912,
+  "duration": "4:1",
+  "cover": "https://i0.hdslb.com/bfs/archive/e87e9fbc9b3419191f697e215362113de6a3128f.jpg@480w_270h_1c.webp",
+  "tags": [
+   "术力口",
+   "椎名もた",
+   "虚拟歌姬",
+   "镜音铃",
+   "治愈",
+   "翻调",
+   "少女A",
+   "美好"
+  ],
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1td3MeoExq",
   "aid": 112681973451273,
   "title": "【俊达萌】俊达派对之夜 ずんだパーリナイ / なみぐる feat.ずんだもん【中文字幕・本人投稿】",
@@ -15926,7 +16097,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 307021,
+  "play": 307206,
   "duration": "2:46",
   "cover": "https://i1.hdslb.com/bfs/archive/80874f3229ea722b1c71307cb6aa68311bd9308b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16044,31 +16215,6 @@ window.SONGS = [
    "原创歌曲"
   ],
   "desc": "Music + Movie / 电鱼 Vocal / 海伊 你会笑我吗",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1MUtP6PEgj",
-  "aid": 117173905262623,
-  "title": "少女A，但怒音",
-  "artist": "离音梅",
-  "singers": [
-   "镜音铃"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 307509,
-  "duration": "4:1",
-  "cover": "https://i0.hdslb.com/bfs/archive/e87e9fbc9b3419191f697e215362113de6a3128f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "术力口",
-   "椎名もた",
-   "虚拟歌姬",
-   "镜音铃",
-   "治愈",
-   "翻调",
-   "少女A",
-   "美好"
-  ],
   "tier": "hall"
  },
  {
@@ -16204,7 +16350,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 301247,
+  "play": 301445,
   "duration": "3:52",
   "cover": "https://i2.hdslb.com/bfs/archive/0e0d1e1cb11c0c1dc9ea7710ed27fd571f371495.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16256,7 +16402,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 300522,
+  "play": 300590,
   "duration": "5:11",
   "cover": "https://i2.hdslb.com/bfs/archive/df7b24ea0c0670138b290b505f70328f9bd2e691.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16266,33 +16412,6 @@ window.SONGS = [
    "sasakure.UK"
   ],
   "desc": "きみときみのあいするひとをたいせつにね、オハヨーハヨー。 ▽Music & Lyric sasakure.UK http",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1UFH6zcEsV",
-  "aid": 115189814924346,
-  "title": "すりぃ(THREEE) feat.镜音连「テレキャスタービーボーイ(电吉他摇滚男孩)」MV",
-  "artist": "すりぃ_THREEE",
-  "singers": [
-   "鏡音レン",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 300028,
-  "duration": "2:45",
-  "cover": "https://i1.hdslb.com/bfs/archive/11d88ec660522b6e02b0b9db80278a71e1d0273a.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "日音便利店",
-   "镜音连",
-   "电吉他摇滚男孩",
-   "THREEE",
-   "日语MV",
-   "すりぃ",
-   "テレキャスタービーボーイ"
-  ],
-  "desc": "テレキャスタービーボーイ(long ver.) / すりぃ feat.鏡音レン 息苦しい社会だけれど好きに生きていこう",
   "tier": "hall"
  },
  {
@@ -16307,7 +16426,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 300122,
+  "play": 300359,
   "duration": "4:3",
   "cover": "https://i0.hdslb.com/bfs/archive/c2676f847ea4bdcb702134bab4e6106f0d7313c5.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16319,6 +16438,33 @@ window.SONGS = [
    "少女A"
   ],
   "desc": "纯人肉剪辑来的，共剪了约9小时，已燃尽 【【鏡音リン】少女A【椎名もた】-哔哩哔哩】 https://b23.tv/fu",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1UFH6zcEsV",
+  "aid": 115189814924346,
+  "title": "すりぃ(THREEE) feat.镜音连「テレキャスタービーボーイ(电吉他摇滚男孩)」MV",
+  "artist": "すりぃ_THREEE",
+  "singers": [
+   "鏡音レン",
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 300264,
+  "duration": "2:45",
+  "cover": "https://i1.hdslb.com/bfs/archive/11d88ec660522b6e02b0b9db80278a71e1d0273a.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "日音便利店",
+   "镜音连",
+   "电吉他摇滚男孩",
+   "THREEE",
+   "日语MV",
+   "すりぃ",
+   "テレキャスタービーボーイ"
+  ],
+  "desc": "テレキャスタービーボーイ(long ver.) / すりぃ feat.鏡音レン 息苦しい社会だけれど好きに生きていこう",
   "tier": "hall"
  },
  {
@@ -16375,6 +16521,27 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1jbp26JEA8",
+  "aid": 117438549139256,
+  "title": "【官方投稿】シャルル／flower",
+  "artist": "須田景凪_balloon",
+  "singers": [
+   "flower"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 298705,
+  "duration": "3:49",
+  "cover": "https://i0.hdslb.com/bfs/archive/4133589e87db2bb8e500ab38fac44ae7dfc354ba.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语",
+   "VOCALOID",
+   "シャルル"
+  ],
+  "desc": "流媒体收听／下载 https://balloon.lnk.to/Corridor 音乐：Balloon 影像：Avoga",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1fM4y1j7Wv",
   "aid": 913288295,
   "title": "【言和原创曲】上上签（不过寻常故事偶然擦肩 却像已经并肩千万年）【《言&叶》同人会单品】",
@@ -16397,27 +16564,6 @@ window.SONGS = [
    "中文VOCALOID"
   ],
   "desc": "上上签 ——遇见你就是我的上上签 策划：瞳荧 作词：顾念之 作曲/编曲：我 调校：郑射虎 混音：烂兔子 画师：极光 PV",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1jbp26JEA8",
-  "aid": 117438549139256,
-  "title": "【官方投稿】シャルル／flower",
-  "artist": "須田景凪_balloon",
-  "singers": [
-   "flower"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 297964,
-  "duration": "3:49",
-  "cover": "https://i0.hdslb.com/bfs/archive/4133589e87db2bb8e500ab38fac44ae7dfc354ba.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日语",
-   "VOCALOID",
-   "シャルル"
-  ],
-  "desc": "流媒体收听／下载 https://balloon.lnk.to/Corridor 音乐：Balloon 影像：Avoga",
   "tier": "hall"
  },
  {
@@ -16478,6 +16624,34 @@ window.SONGS = [
   "yt": "J2sDw0iC0Rg"
  },
  {
+  "bvid": "BV1ie411i7xE",
+  "aid": 240853483,
+  "title": "【初音未来 KAITO】神级调音现场！欢快度直接掀翻屋顶！大江户Julia-Night——魔法未来2019现场版",
+  "artist": "麒骑QIQI",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "KAITO"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 294144,
+  "duration": "3:56",
+  "cover": "https://i0.hdslb.com/bfs/archive/e0264fad6970a00030819e63926b0bb4d6868077.jpg@480w_270h_1c.webp",
+  "tags": [
+   "一起来看现场",
+   "Mitchie M",
+   "LIVE",
+   "KAITO",
+   "演唱会",
+   "初音未来",
+   "VOCALOID",
+   "一起来看live开年纪"
+  ],
+  "desc": "作词: Mitchie M 作曲: Mitchie M 编曲：Mitchie M BD原盘提取 自制字幕 调色 因为我做",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1qZ5SzoE9j",
   "aid": 114380297472347,
   "title": "【洛天依】气球",
@@ -16501,34 +16675,6 @@ window.SONGS = [
    "气球"
   ],
   "desc": "气球【我希望的是可以带上耳机听，编曲做了挺多心思的】 作曲·作词·编曲：林震Linz 演唱 ：V家 洛天依 /人本 林震",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1ie411i7xE",
-  "aid": 240853483,
-  "title": "【初音未来 KAITO】神级调音现场！欢快度直接掀翻屋顶！大江户Julia-Night——魔法未来2019现场版",
-  "artist": "麒骑QIQI",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "KAITO"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 294032,
-  "duration": "3:56",
-  "cover": "https://i0.hdslb.com/bfs/archive/e0264fad6970a00030819e63926b0bb4d6868077.jpg@480w_270h_1c.webp",
-  "tags": [
-   "一起来看现场",
-   "Mitchie M",
-   "LIVE",
-   "KAITO",
-   "演唱会",
-   "初音未来",
-   "VOCALOID",
-   "一起来看live开年纪"
-  ],
-  "desc": "作词: Mitchie M 作曲: Mitchie M 编曲：Mitchie M BD原盘提取 自制字幕 调色 因为我做",
   "tier": "hall"
  },
  {
@@ -16688,6 +16834,31 @@ window.SONGS = [
   "nico": "sm11209477"
  },
  {
+  "bvid": "BV1mBjq6fEPV",
+  "aid": 116774842401150,
+  "title": "【MAGICAL MIRAI 2026】空に免じて / 傘村トータ feat.初音未来",
+  "artist": "初音未来_Crypton",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "source": "bokacore",
+  "year": 2026,
+  "play": 283620,
+  "duration": "4:33",
+  "cover": "https://i0.hdslb.com/bfs/archive/60b0b24e6bd9664e2521b3bca67b2b701fcd0532.jpg@480w_270h_1c.webp",
+  "tags": [
+   "MAGICAL MIRAI 2026",
+   "魔法未来",
+   "MAGICAL MIRAI",
+   "虚拟歌手",
+   "初音未来",
+   "VOCALOID"
+  ],
+  "desc": "初音未来“MAGICAL MIRAI”2026主题曲公开！ https://magicalmirai.com/2026/",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1fS1tzrEVW",
   "aid": 117688546367990,
   "title": "【洛天依】江界石之歌",
@@ -16711,31 +16882,6 @@ window.SONGS = [
    "强鼠翔"
   ],
   "desc": "原曲：BV1MAxy6gEmb 引擎：ACE studio",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1mBjq6fEPV",
-  "aid": 116774842401150,
-  "title": "【MAGICAL MIRAI 2026】空に免じて / 傘村トータ feat.初音未来",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "source": "bokacore",
-  "year": 2026,
-  "play": 283454,
-  "duration": "4:33",
-  "cover": "https://i0.hdslb.com/bfs/archive/60b0b24e6bd9664e2521b3bca67b2b701fcd0532.jpg@480w_270h_1c.webp",
-  "tags": [
-   "MAGICAL MIRAI 2026",
-   "魔法未来",
-   "MAGICAL MIRAI",
-   "虚拟歌手",
-   "初音未来",
-   "VOCALOID"
-  ],
-  "desc": "初音未来“MAGICAL MIRAI”2026主题曲公开！ https://magicalmirai.com/2026/",
   "tier": "hall"
  },
  {
@@ -16847,7 +16993,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 277312,
+  "play": 277356,
   "duration": "3:6",
   "cover": "https://i2.hdslb.com/bfs/archive/0fb796f8b5be117be1be414305f21317452cc426.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16900,7 +17046,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 276467,
+  "play": 276891,
   "duration": "2:48",
   "cover": "https://i1.hdslb.com/bfs/archive/17cf3b53411e483d6014a1fe4c5691873c84a72d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -16920,7 +17066,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 273503,
+  "play": 273520,
   "duration": "5:43",
   "cover": "https://i0.hdslb.com/bfs/archive/baa96352425ac3c2cca7459f39c75b6fd6e1ee08.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17090,6 +17236,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1iosX63E1a",
+  "aid": 117518895159376,
+  "title": "【杂谈】史上最猎奇术力口：“nihil hill”到底讲了什么？",
+  "artist": "PCKCOOL",
+  "singers": [
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 269788,
+  "duration": "5:34",
+  "cover": "https://i1.hdslb.com/bfs/archive/9779f65ffe2cc0b937ed0140251b67d1aeee418b.jpg@480w_270h_1c.webp",
+  "tags": [
+   "nihil hill",
+   "术曲",
+   "杂谈",
+   "术力口",
+   "镜音连",
+   "二次元",
+   "VOCALOID",
+   "SOOOO"
+  ],
+  "desc": "-",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1js411H733",
   "aid": 26665034,
   "title": "[中文字幕] 8.32 / *Luna feat.flower",
@@ -17193,32 +17365,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1iosX63E1a",
-  "aid": 117518895159376,
-  "title": "【杂谈】史上最猎奇术力口：“nihil hill”到底讲了什么？",
-  "artist": "PCKCOOL",
-  "singers": [
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 268650,
-  "duration": "5:34",
-  "cover": "https://i1.hdslb.com/bfs/archive/9779f65ffe2cc0b937ed0140251b67d1aeee418b.jpg@480w_270h_1c.webp",
-  "tags": [
-   "nihil hill",
-   "术曲",
-   "杂谈",
-   "术力口",
-   "镜音连",
-   "二次元",
-   "VOCALOID",
-   "SOOOO"
-  ],
-  "desc": "-",
-  "tier": "hall"
- },
- {
   "bvid": "BV13s411R7wd",
   "aid": 3531045,
   "title": "【洛天依原创】少女武神【莫与人辩|雨狸|手环|ilem|阿原|Misaki|某某汉子|墨兰花语】",
@@ -17256,7 +17402,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 263908,
+  "play": 263954,
   "duration": "2:38",
   "cover": "https://i0.hdslb.com/bfs/archive/1560dea71bfce456ce95fc77eb191ed9423c05fe.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17269,6 +17415,30 @@ window.SONGS = [
    "Odochina"
   ],
   "desc": "转自Atena的踊っチャイナ 本家:BV1euAPePE1y 字幕:@ewmm32 翻译萌娘百科（https://mzh",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1JN4y1V7YZ",
+  "aid": 899593479,
+  "title": "ロストエンファウンド (Lost and Found) feat.初音未来 / sasakure.UK + 有形ランペイジ",
+  "artist": "sasakure_uk",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 263870,
+  "duration": "5:2",
+  "cover": "https://i2.hdslb.com/bfs/archive/ce0445c448836163283d15ba089fbe9285168484.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音未來",
+   "原创歌曲",
+   "初音MIKU",
+   "sasakure.UK",
+   "VOCALOID"
+  ],
+  "desc": "『ロストエンファウンド』feat.初音ミク +Music & Lyrics : sasakure.UK +Arrange",
   "tier": "hall"
  },
  {
@@ -17292,6 +17462,32 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "一看到这个模就想到了教堂，所以就配了soleil ♠借物表详见视频中前30秒 祝观看愉快",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1QJ41137T2",
+  "aid": 68357992,
+  "title": "八王子P「Sweet Devil feat.初音ミク」",
+  "artist": "八王子P_公式",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2019,
+  "play": 263810,
+  "duration": "3:54",
+  "cover": "https://i1.hdslb.com/bfs/archive/f0fc6becd54f679657d9f16d5d46209e9da4c59f.jpg@480w_270h_1c.webp",
+  "tags": [
+   "HATSUNEMIKU",
+   "VOCALOID",
+   "初音未来",
+   "MIKU",
+   "初音MIKU",
+   "八王子P",
+   "SWEETDEVIL"
+  ],
+  "desc": "歌词: 八王子P 组成: q*Left 视频: Wakamura P 模型: Lat式Miku改",
   "tier": "hall"
  },
  {
@@ -17322,53 +17518,27 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1JN4y1V7YZ",
-  "aid": 899593479,
-  "title": "ロストエンファウンド (Lost and Found) feat.初音未来 / sasakure.UK + 有形ランペイジ",
-  "artist": "sasakure_uk",
+  "bvid": "BV1wmC7zjEPU",
+  "aid": 117760604504324,
+  "title": "【SNOW MIKU 2027】メタモルヒロイン / かいりきベア feat. 初音未来",
+  "artist": "初音未来_Crypton",
   "singers": [
-   "初音ミク",
    "初音未来"
   ],
   "lang": "ja",
-  "year": 2022,
-  "play": 263772,
-  "duration": "5:2",
-  "cover": "https://i2.hdslb.com/bfs/archive/ce0445c448836163283d15ba089fbe9285168484.jpg@480w_270h_1c.webp",
+  "year": 2026,
+  "play": 270984,
+  "duration": "3:0",
+  "cover": "https://i0.hdslb.com/bfs/archive/7b0063c9b43482fffbd73b748deecf70a11adf71.jpg@480w_270h_1c.webp",
   "tags": [
-   "初音未來",
-   "原创歌曲",
-   "初音MIKU",
-   "sasakure.UK",
-   "VOCALOID"
-  ],
-  "desc": "『ロストエンファウンド』feat.初音ミク +Music & Lyrics : sasakure.UK +Arrange",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1QJ41137T2",
-  "aid": 68357992,
-  "title": "八王子P「Sweet Devil feat.初音ミク」",
-  "artist": "八王子P_公式",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2019,
-  "play": 263698,
-  "duration": "3:54",
-  "cover": "https://i1.hdslb.com/bfs/archive/f0fc6becd54f679657d9f16d5d46209e9da4c59f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "HATSUNEMIKU",
-   "VOCALOID",
+   "虚拟歌手",
    "初音未来",
-   "MIKU",
-   "初音MIKU",
-   "八王子P",
-   "SWEETDEVIL"
+   "VOCALOID",
+   "SNOWMIKU2027",
+   "雪音兔",
+   "雪未来"
   ],
-  "desc": "歌词: 八王子P 组成: q*Left 视频: Wakamura P 模型: Lat式Miku改",
+  "desc": "🪄 * ＊🩷 SNOW MIKU 2027 主题歌🩷＊ * 🪄 メタモルヒロイン / かいりきベア feat. ",
   "tier": "hall"
  },
  {
@@ -17587,7 +17757,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 258141,
+  "play": 258267,
   "duration": "3:46",
   "cover": "https://i0.hdslb.com/bfs/archive/95878e363d97a329f249e9fd858819d1ae24f23d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17665,7 +17835,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 256091,
+  "play": 256140,
   "duration": "7:12",
   "cover": "https://i0.hdslb.com/bfs/archive/8e2d291da2271457235b7013ae21cc257652e2aa.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17831,6 +18001,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1Dh6vBJEGZ",
+  "aid": 115983008138743,
+  "title": "【初音未来 X 洛天依】東南苦行山",
+  "artist": "233奥特曼",
+  "singers": [
+   "洛天依",
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 253803,
+  "duration": "1:43",
+  "cover": "https://i0.hdslb.com/bfs/archive/699f9e04f2bfd0056ad7de4c1a1bd89c6c83eaaf.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID CHINA",
+   "洛天依",
+   "VOCALOID",
+   "初音ミク",
+   "苦行东南山",
+   "中文VOCALOID"
+  ],
+  "desc": "表达了作者思乡之情",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Ps411b7gT",
   "aid": 6465888,
   "title": "【初音ミクV4X】Akari(Full ver.)【原创曲PV付】【Sodatune】",
@@ -17840,7 +18036,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2016,
-  "play": 253554,
+  "play": 253567,
   "duration": "4:33",
   "cover": "https://i0.hdslb.com/bfs/archive/51430ae683e06f08349e14499e1f5efa0a01b76a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17897,7 +18093,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 251690,
+  "play": 251780,
   "duration": "3:3",
   "cover": "https://i0.hdslb.com/bfs/archive/6a20133fe193fb8da894c8ad0fc3f9dfed5d27bb.jpg@480w_270h_1c.webp",
   "tags": [
@@ -17985,6 +18181,28 @@ window.SONGS = [
   "desc": "https://www.youtube.com/watch?v=8oiyutRI3nI",
   "tier": "hall",
   "yt": "8oiyutRI3nI"
+ },
+ {
+  "bvid": "BV1Hzsq6BE3i",
+  "aid": 117647375144550,
+  "title": "∴煮ル果実「センテナリアン」with Flower【Official】- Centenarian",
+  "artist": "煮ル果実",
+  "singers": [
+   "flower"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 249652,
+  "duration": "4:11",
+  "cover": "https://i2.hdslb.com/bfs/archive/76f1a522079283626dcc4daac181cd6371e7f929.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语",
+   "MV",
+   "VOCALOID",
+   "煮ル果実"
+  ],
+  "desc": "時を欲張れ 時を貪れ ▼在线音乐 未收获 ▼Credit ◎Vocal v flower ◎Music 煮ル果実 ◎Il",
+  "tier": "hall"
  },
  {
   "bvid": "BV1Ng411F7VC",
@@ -18089,49 +18307,26 @@ window.SONGS = [
   "yt": "VKyjLNl71tk"
  },
  {
-  "bvid": "BV1Hzsq6BE3i",
-  "aid": 117647375144550,
-  "title": "∴煮ル果実「センテナリアン」with Flower【Official】- Centenarian",
-  "artist": "煮ル果実",
+  "bvid": "BV1KSDxBkEEb",
+  "aid": 116374672250635,
+  "title": "[术力口]原版《神的随波逐流》【 120fps】神のまにまに 中文字幕れるりり（rerulili）-初音ミク、鏡音リン、GUMI",
+  "artist": "ASK_Team",
   "singers": [
-   "flower"
+   "初音ミク",
+   "鏡音リン",
+   "GUMI"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 248145,
-  "duration": "4:11",
-  "cover": "https://i2.hdslb.com/bfs/archive/76f1a522079283626dcc4daac181cd6371e7f929.jpg@480w_270h_1c.webp",
+  "play": 244445,
+  "duration": "4:15",
+  "cover": "https://i1.hdslb.com/bfs/archive/be748bc19797baea67372b2b8c76d39092d09b8c.jpg@480w_270h_1c.webp",
   "tags": [
-   "日语",
-   "MV",
+   "GUMI",
    "VOCALOID",
-   "煮ル果実"
+   "初音ミク"
   ],
-  "desc": "時を欲張れ 時を貪れ ▼在线音乐 未收获 ▼Credit ◎Vocal v flower ◎Music 煮ル果実 ◎Il",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1wmC7zjEPU",
-  "aid": 117760604504324,
-  "title": "【SNOW MIKU 2027】メタモルヒロイン / かいりきベア feat. 初音未来",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 263379,
-  "duration": "3:0",
-  "cover": "https://i0.hdslb.com/bfs/archive/7b0063c9b43482fffbd73b748deecf70a11adf71.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟歌手",
-   "初音未来",
-   "VOCALOID",
-   "SNOWMIKU2027",
-   "雪音兔",
-   "雪未来"
-  ],
-  "desc": "🪄 * ＊🩷 SNOW MIKU 2027 主题歌🩷＊ * 🪄 メタモルヒロイン / かいりきベア feat. ",
+  "desc": "-",
   "tier": "hall"
  },
  {
@@ -18188,6 +18383,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1qzyfzdE6L",
+  "aid": 117670594746878,
+  "title": "【本家投稿】アフター・フレーバー( 余味 ) / MIMI feat. GUMI【Official Video】",
+  "artist": "MIMI_music",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 245561,
+  "duration": "2:34",
+  "cover": "https://i1.hdslb.com/bfs/archive/93f5af8fb571def8b057ffb0a535f7b5ff873371.jpg@480w_270h_1c.webp",
+  "tags": [
+   "余味",
+   "MIMI",
+   "日语",
+   "GUMI",
+   "MV",
+   "VOCALOID"
+  ],
+  "desc": "大家晚上好，我是MIMI。 这是《余味》（アフター・フレーバー）的官方MV。 还请大家多多关照！ 感谢中国的朋友们一直以",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1LC4y1c7WN",
   "aid": 749224100,
   "title": "【新世代虚拟歌手曲库】《D!s!llus!on》星尘【平行四界&五维介质】",
@@ -18211,6 +18430,28 @@ window.SONGS = [
    "平行四界"
   ],
   "desc": "《D!s!llus!on》 作曲：Zeno 编曲：Zeno 作词：Zeno 调校：瑞安Ryan 混音：Zeno 视频插画",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1TL61B3EiF",
+  "aid": 115989433812361,
+  "title": "黄昏ホログラム / 初音ミク",
+  "artist": "神様うさぎ_official",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 242564,
+  "duration": "3:16",
+  "cover": "https://i2.hdslb.com/bfs/archive/a7d9f30b8d475cade58c41ec41fa24c0630b23d6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "hatsunemiku",
+   "vocaloid",
+   "MV",
+   "初音ミク"
+  ],
   "tier": "hall"
  },
  {
@@ -18251,7 +18492,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 241212,
+  "play": 241223,
   "duration": "4:12",
   "cover": "https://i0.hdslb.com/bfs/archive/0abecbab6e914332a0428bb3d899b1f2ca56068f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -18318,30 +18559,6 @@ window.SONGS = [
   "desc": "sm20423253 少年は完全を拒んだ。Artwork：hatsuko；Movie、Dir：ke-sanβ；SMC：ス",
   "tier": "hall",
   "nico": "sm20423253"
- },
- {
-  "bvid": "BV1qzyfzdE6L",
-  "aid": 117670594746878,
-  "title": "【本家投稿】アフター・フレーバー( 余味 ) / MIMI feat. GUMI【Official Video】",
-  "artist": "MIMI_music",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 243233,
-  "duration": "2:34",
-  "cover": "https://i1.hdslb.com/bfs/archive/93f5af8fb571def8b057ffb0a535f7b5ff873371.jpg@480w_270h_1c.webp",
-  "tags": [
-   "余味",
-   "MIMI",
-   "日语",
-   "GUMI",
-   "MV",
-   "VOCALOID"
-  ],
-  "desc": "大家晚上好，我是MIMI。 这是《余味》（アフター・フレーバー）的官方MV。 还请大家多多关照！ 感谢中国的朋友们一直以",
-  "tier": "hall"
  },
  {
   "bvid": "BV1iM4B6vEFv",
@@ -18431,7 +18648,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 237879,
+  "play": 237962,
   "duration": "3:31",
   "cover": "https://i0.hdslb.com/bfs/archive/d36b730fd0165542e5b7c664663c6bc78b71362a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -18445,6 +18662,35 @@ window.SONGS = [
    "匹老板"
   ],
   "desc": "本家BV1aL411n7tQ",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1Qu4m1P7WM",
+  "aid": 1300649069,
+  "title": "【4K/镜音连】「Telecaster B-boy（テレキャスタービーボーイ/电吉他说唱男孩）- すりぃ」中日字幕 魔法未来2021",
+  "artist": "小七の土豆",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "镜音铃",
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 237646,
+  "duration": "2:51",
+  "cover": "https://i2.hdslb.com/bfs/archive/609b0c27c52e104bbf18ae0071c06d3e816ed29c.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID CHINA",
+   "镜音铃",
+   "演唱会",
+   "VOCALOID",
+   "ACG音乐",
+   "初音ミク",
+   "初音未来",
+   "LIVE"
+  ],
+  "desc": "bd 自制字幕，超分4K “ 息苦しい社会だけれど好きに生きていこう。 ” “ 虽然社会很压抑，但还是随自己的心生活下去",
   "tier": "hall"
  },
  {
@@ -18470,35 +18716,6 @@ window.SONGS = [
    "Vsinger创作激励计划2025春日奏鸣"
   ],
   "desc": "词曲编调绘视：Sya 混音：JUSF周存 谢存混",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1Qu4m1P7WM",
-  "aid": 1300649069,
-  "title": "【4K/镜音连】「Telecaster B-boy（テレキャスタービーボーイ/电吉他说唱男孩）- すりぃ」中日字幕 魔法未来2021",
-  "artist": "小七の土豆",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "镜音铃",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 237556,
-  "duration": "2:51",
-  "cover": "https://i2.hdslb.com/bfs/archive/609b0c27c52e104bbf18ae0071c06d3e816ed29c.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID CHINA",
-   "镜音铃",
-   "演唱会",
-   "VOCALOID",
-   "ACG音乐",
-   "初音ミク",
-   "初音未来",
-   "LIVE"
-  ],
-  "desc": "bd 自制字幕，超分4K “ 息苦しい社会だけれど好きに生きていこう。 ” “ 虽然社会很压抑，但还是随自己的心生活下去",
   "tier": "hall"
  },
  {
@@ -18551,6 +18768,30 @@ window.SONGS = [
    "中文VOCALOID"
   ],
   "desc": "洛天依十三周年，10号公交车，正式发车！谨以此曲，向参与10首公交车的参与者和听众致意，这就是我们和天依一起谱写的正在传",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV13Z4y187ra",
+  "aid": 384099320,
+  "title": "【洛天依AI】66CCFF【修复PV付】",
+  "artist": "阿元阿元P",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2022,
+  "play": 235346,
+  "duration": "3:59",
+  "cover": "https://i1.hdslb.com/bfs/archive/395eca32864a536e248158b18cc5775794f60a96.jpg@480w_270h_1c.webp",
+  "tags": [
+   "洛天依10周年",
+   "中文VOCALOID",
+   "2022Vsinger创作激励计划第二期",
+   "洛天依",
+   "VOCALOIDCHINA",
+   "ACE虚拟歌姬"
+  ],
+  "desc": "原曲staff：Vtures/捂脸社出品 | 曲/视频: 杉田朗 绘: 历历路路 词: 皓月 调：阿元 混：杉田朗 实在",
   "tier": "hall"
  },
  {
@@ -18618,7 +18859,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 233209,
+  "play": 233241,
   "duration": "1:17",
   "cover": "https://i0.hdslb.com/bfs/archive/490dd3ad79088b99124fafc8b533f2db2924ef7d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -18797,7 +19038,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 228231,
+  "play": 228299,
   "duration": "5:8",
   "cover": "https://i1.hdslb.com/bfs/archive/2a5f748f744fda442ca88e3cce963b577d3a5ee7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -18892,7 +19133,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 226282,
+  "play": 226421,
   "duration": "4:25",
   "cover": "https://i2.hdslb.com/bfs/archive/e667e9c72a76987884e5647f7c055ddf6ae51326.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19025,7 +19266,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 224181,
+  "play": 224341,
   "duration": "2:54",
   "cover": "https://i2.hdslb.com/bfs/archive/f9d08ed98182f87ddc652d689e777418147801ef.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19045,7 +19286,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 223283,
+  "play": 223302,
   "duration": "3:30",
   "cover": "https://i1.hdslb.com/bfs/archive/e52a97e0a4bb722b2b1c98dfe99e666d93ee1ae7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19137,6 +19378,29 @@ window.SONGS = [
   "yt": "eSW2LVbPThw"
  },
  {
+  "bvid": "BV13oN168EVG",
+  "aid": 116911392232985,
+  "title": "ナユタン星人 - でぃすこみゅーたんと！ (ft.初音未来) OFFICIAL MUSIC VIDEO",
+  "artist": "ナユタン星人_官方",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 222580,
+  "duration": "3:40",
+  "cover": "https://i1.hdslb.com/bfs/archive/d05c65fd724c12e56290689d1d728f8199e8e4f9.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ナユタン星人",
+   "MV",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "是官方！！！！！！！！！！！！！！！！ 这是提供给CUTIE STREET的歌曲，由初音未来演唱的版本。 KAWAIIで",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV14VrKBAEnT",
   "aid": 115864930093156,
   "title": "【中文CC字幕】【初音ミク】ネクラチューンサーカス（阴郁调马戏）【かいりきベア】",
@@ -19172,7 +19436,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2016,
-  "play": 222208,
+  "play": 222238,
   "duration": "5:9",
   "cover": "https://i1.hdslb.com/bfs/archive/7107e06b7c16b99e7f615169deb226814a6e173b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19185,29 +19449,6 @@ window.SONGS = [
    "そうしゅうれんぼ"
   ],
   "desc": "so28288747 みきとPです。Fukaseデモソングとして作らせていただきました。 異国の地で出会った二人の恋慕で",
-  "tier": "hall"
- },
- {
-  "bvid": "BV13oN168EVG",
-  "aid": 116911392232985,
-  "title": "ナユタン星人 - でぃすこみゅーたんと！ (ft.初音未来) OFFICIAL MUSIC VIDEO",
-  "artist": "ナユタン星人_官方",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 222375,
-  "duration": "3:40",
-  "cover": "https://i1.hdslb.com/bfs/archive/d05c65fd724c12e56290689d1d728f8199e8e4f9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ナユタン星人",
-   "MV",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "是官方！！！！！！！！！！！！！！！！ 这是提供给CUTIE STREET的歌曲，由初音未来演唱的版本。 KAWAIIで",
   "tier": "hall"
  },
  {
@@ -19300,7 +19541,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 219224,
+  "play": 219236,
   "duration": "4:1",
   "cover": "https://i0.hdslb.com/bfs/archive/f654d2ec8bc39a0383b6d59c334ed8caff9e922c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19325,7 +19566,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 219133,
+  "play": 219229,
   "duration": "3:26",
   "cover": "https://i0.hdslb.com/bfs/archive/4e9c792b6f0e86a987bf6a0b08314bf3654f0242.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19393,6 +19634,32 @@ window.SONGS = [
   "tier": "hall",
   "nico": "sm43426632",
   "yt": "MyV8DhouDXY"
+ },
+ {
+  "bvid": "BV1U64q69EbH",
+  "aid": 117569075813058,
+  "title": "【中文字幕】重演/プレイバック（playback） 【初音ミク·雨衣】【うちのボカロは様子がおかしい】",
+  "artist": "Swaあああ",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 219620,
+  "duration": "2:28",
+  "cover": "https://i0.hdslb.com/bfs/archive/074c45d6d2f3e699e6acaeeb7529c88f6573ec1d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "中文",
+   "VOCALOID",
+   "初音ミク",
+   "驱魔后续",
+   "うちのボカロは様子がおかしい",
+   "プレイバック",
+   "playback",
+   "雨衣"
+  ],
+  "desc": "我的 VOCALOID 有点奇怪 -「Playback」feat. 初音ミク, 雨衣 原曲YouTube投稿日期：202",
+  "tier": "hall"
  },
  {
   "bvid": "BV1zi4y1f72u",
@@ -19601,32 +19868,6 @@ window.SONGS = [
   "nico": "sm14065801"
  },
  {
-  "bvid": "BV1U64q69EbH",
-  "aid": 117569075813058,
-  "title": "【中文字幕】重演/プレイバック（playback） 【初音ミク·雨衣】【うちのボカロは様子がおかしい】",
-  "artist": "Swaあああ",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 217686,
-  "duration": "2:28",
-  "cover": "https://i0.hdslb.com/bfs/archive/074c45d6d2f3e699e6acaeeb7529c88f6573ec1d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "中文",
-   "VOCALOID",
-   "初音ミク",
-   "驱魔后续",
-   "うちのボカロは様子がおかしい",
-   "プレイバック",
-   "playback",
-   "雨衣"
-  ],
-  "desc": "我的 VOCALOID 有点奇怪 -「Playback」feat. 初音ミク, 雨衣 原曲YouTube投稿日期：202",
-  "tier": "hall"
- },
- {
   "bvid": "BV1eqWC6gEqR",
   "aid": 117612814078346,
   "title": "【中文字幕】锈朽之心/rusty rotten heart 巡音ルカ【litmus*】",
@@ -19712,7 +19953,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2019,
-  "play": 210923,
+  "play": 210946,
   "duration": "1:10",
   "cover": "https://i1.hdslb.com/bfs/archive/61072740389d7a6d79bd2871f9d589694931a559.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19780,6 +20021,33 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1MNcqzBEqG",
+  "aid": 116058119733495,
+  "title": "【洛天依】月が綺麗ねと言われたい！丨好像听你说今晚的月色真美啊！",
+  "artist": "Kevin要变成KevinP",
+  "singers": [
+   "洛天依",
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 209749,
+  "duration": "2:27",
+  "cover": "https://i1.hdslb.com/bfs/archive/9e35c64f7a46684fb64bdd935f9872b9dfcfe482.jpg@480w_270h_1c.webp",
+  "tags": [
+   "洛天依",
+   "VOCALOID",
+   "初音ミク",
+   "对我说月色真美啊！",
+   "月が綺麗ねと言われたい！",
+   "ボ力口",
+   "Vsinger创作激励计划",
+   "ボカロ"
+  ],
+  "desc": "素材来源：BV15HFVz1EvM ust：quef",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1XW411M794",
   "aid": 21326949,
   "title": "【星尘言和原创/凹凸世界嘉德罗斯X格瑞同人】若为王（半木生出品）",
@@ -19833,30 +20101,27 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1MNcqzBEqG",
-  "aid": 116058119733495,
-  "title": "【洛天依】月が綺麗ねと言われたい！丨好像听你说今晚的月色真美啊！",
-  "artist": "Kevin要变成KevinP",
+  "bvid": "BV1cmwxzPEir",
+  "aid": 116226462321665,
+  "title": "【官方投稿/MV】探照灯/サーチライト|BY：PPP Sounds（苦解辛成）",
+  "artist": "PPP-Sounds",
   "singers": [
-   "洛天依",
-   "初音ミク"
+   "可不"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 209656,
-  "duration": "2:27",
-  "cover": "https://i1.hdslb.com/bfs/archive/9e35c64f7a46684fb64bdd935f9872b9dfcfe482.jpg@480w_270h_1c.webp",
+  "play": 209340,
+  "duration": "2:57",
+  "cover": "https://i0.hdslb.com/bfs/archive/ba08796b85239009a70a9f8399c92c6a6d113263.jpg@480w_270h_1c.webp",
   "tags": [
-   "洛天依",
-   "VOCALOID",
-   "初音ミク",
-   "对我说月色真美啊！",
-   "月が綺麗ねと言われたい！",
-   "ボ力口",
-   "Vsinger创作激励计划",
-   "ボカロ"
+   "苦解辛成",
+   "ppp sounds",
+   "MV",
+   "PV",
+   "kafu",
+   "vocaloid"
   ],
-  "desc": "素材来源：BV15HFVz1EvM ust：quef",
+  "desc": "お久しぶりです。ころりです。3作目になります。 ドヤバイ女の子の話です。 サーチライト/ころり feat. 可不 作詞・",
   "tier": "hall"
  },
  {
@@ -19887,30 +20152,6 @@ window.SONGS = [
   "nico": "sm19905283"
  },
  {
-  "bvid": "BV1cmwxzPEir",
-  "aid": 116226462321665,
-  "title": "【官方投稿/MV】探照灯/サーチライト|BY：PPP Sounds（苦解辛成）",
-  "artist": "PPP-Sounds",
-  "singers": [
-   "可不"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 209220,
-  "duration": "2:57",
-  "cover": "https://i0.hdslb.com/bfs/archive/ba08796b85239009a70a9f8399c92c6a6d113263.jpg@480w_270h_1c.webp",
-  "tags": [
-   "苦解辛成",
-   "ppp sounds",
-   "MV",
-   "PV",
-   "kafu",
-   "vocaloid"
-  ],
-  "desc": "お久しぶりです。ころりです。3作目になります。 ドヤバイ女の子の話です。 サーチライト/ころり feat. 可不 作詞・",
-  "tier": "hall"
- },
- {
   "bvid": "BV1jA4m1G7A6",
   "aid": 1100502206,
   "title": "【wowaka/ヒトリエ】ローリンガール【地表最强版本 下北沢GARDEN 】",
@@ -19921,7 +20162,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 207344,
+  "play": 207488,
   "duration": "4:3",
   "cover": "https://i1.hdslb.com/bfs/archive/bfed3434bb3c791ddab2cadf76e0daa74a8a4cf9.jpg@480w_270h_1c.webp",
   "tags": [
@@ -19948,7 +20189,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 206538,
+  "play": 206555,
   "duration": "3:5",
   "cover": "https://i1.hdslb.com/bfs/archive/13e05b589cbdbadad11243172863171260afbd26.jpg@480w_270h_1c.webp",
   "tags": [
@@ -20011,6 +20252,31 @@ window.SONGS = [
   "nico": "sm16539814"
  },
  {
+  "bvid": "BV1GQX5BbEZW",
+  "aid": 116306003106604,
+  "title": "【本家投稿】ロココ / MIMI feat. 初音ミク【Official Video】",
+  "artist": "MIMI_music",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 204653,
+  "duration": "3:42",
+  "cover": "https://i2.hdslb.com/bfs/archive/ee62b0b6d655e11bc256a4172e88e49be3570f32.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "MIMI",
+   "日本",
+   "音乐",
+   "VOCALOID",
+   "初音ミク",
+   "ロココ"
+  ],
+  "desc": "致中国的每一位朋友，感谢你们一直以来对我们音乐的支持！这是歌曲《洛可可》的官方MV，请欣赏！ X→https://x.c",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1eY4y1s763",
   "aid": 640089982,
   "title": "【徵羽摩柯原创】万众之外——你是那颗孤独而璀璨的星吗？【原创PV付】",
@@ -20034,31 +20300,6 @@ window.SONGS = [
    "Vsinger创作激励计划"
   ],
   "desc": "《万众之外》 演唱：徵羽摩柯 作词：稗子，络绎 作曲/编曲/策划/文案：空气凝 调校：FFF君 曲绘：一树羊羊stree",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1GQX5BbEZW",
-  "aid": 116306003106604,
-  "title": "【本家投稿】ロココ / MIMI feat. 初音ミク【Official Video】",
-  "artist": "MIMI_music",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 204535,
-  "duration": "3:42",
-  "cover": "https://i2.hdslb.com/bfs/archive/ee62b0b6d655e11bc256a4172e88e49be3570f32.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日语MV",
-   "MIMI",
-   "日本",
-   "音乐",
-   "VOCALOID",
-   "初音ミク",
-   "ロココ"
-  ],
-  "desc": "致中国的每一位朋友，感谢你们一直以来对我们音乐的支持！这是歌曲《洛可可》的官方MV，请欣赏！ X→https://x.c",
   "tier": "hall"
  },
  {
@@ -20298,6 +20539,26 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1aGkxzEESq",
+  "aid": 117727234629387,
+  "title": "羽生迷子 - 死んでしまったっ！ feat.flower",
+  "artist": "羽生迷子",
+  "singers": [
+   "flower"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 204091,
+  "duration": "2:34",
+  "cover": "https://i0.hdslb.com/bfs/archive/d950cb6588a04f6bafbb4fff0f9927a0c6c16cfd.jpg@480w_270h_1c.webp",
+  "tags": [
+   "羽生迷子",
+   "日语MV",
+   "VOCALOID"
+  ],
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1rW411a7mA",
   "aid": 16860300,
   "title": "【Vsinger乐正绫】官方专辑《绫》-试听PV",
@@ -20414,7 +20675,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 196267,
+  "play": 196304,
   "duration": "3:37",
   "cover": "https://i0.hdslb.com/bfs/archive/a5de7326f74075c81d125898031f5c8b0cf1c997.jpg@480w_270h_1c.webp",
   "tags": [
@@ -20535,26 +20796,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1aGkxzEESq",
-  "aid": 117727234629387,
-  "title": "羽生迷子 - 死んでしまったっ！ feat.flower",
-  "artist": "羽生迷子",
-  "singers": [
-   "flower"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 200602,
-  "duration": "2:34",
-  "cover": "https://i0.hdslb.com/bfs/archive/d950cb6588a04f6bafbb4fff0f9927a0c6c16cfd.jpg@480w_270h_1c.webp",
-  "tags": [
-   "羽生迷子",
-   "日语MV",
-   "VOCALOID"
-  ],
-  "tier": "hall"
- },
- {
   "bvid": "BV1hz421B7ZR",
   "aid": 1356329278,
   "title": "【洛天依原创】为谁而歌 【HB to COP】",
@@ -20632,6 +20873,27 @@ window.SONGS = [
   "tier": "hall",
   "nico": "sm33013085",
   "yt": "7LHkz1gs5kI"
+ },
+ {
+  "bvid": "BV1GPCtz4EJ8",
+  "aid": 117767600734480,
+  "title": "幽灵列车 (Ghost Train) / 初音ミク・重音テトx彩监小电视",
+  "artist": "渣z先生",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 200044,
+  "duration": "3:5",
+  "cover": "https://i2.hdslb.com/bfs/archive/8e22b2bd7c882a5997a1eff06c081c2fa0f42e71.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "゚重音teto"
+  ],
+  "desc": "正好刻完这张打印机就坏了。。。",
+  "tier": "hall"
  },
  {
   "bvid": "BV1Tx4y1e7aX",
@@ -20764,6 +21026,32 @@ window.SONGS = [
   "nico": "sm6816232"
  },
  {
+  "bvid": "BV19s411o7Xw",
+  "aid": 887587,
+  "title": "【洛天依原创】《妄想恋曲》在那一天 你来到我的世界【烂兔子P】",
+  "artist": "烂兔子P",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2013,
+  "play": 190334,
+  "duration": "8:5",
+  "cover": "https://i1.hdslb.com/bfs/archive/ed1c3ca418b96d32e0badfc11294321ee3df68d4.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ACTDECO",
+   "墨三",
+   "神々の本気",
+   "66CCFF",
+   "灵寰社",
+   "VOCALOID中文曲",
+   "3120",
+   "@沙"
+  ],
+  "desc": "自制 好久没新作了，小伙伴们还好吗？这个坑坑了有半年了，填坑的各位辛苦了！--过年的时候还会有一个新作，各位敬请期待！【",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Z5KtzMEtE",
   "aid": 114731327164491,
   "title": "【乐正绫】《莫愁乡》|“娃儿抬头望，姥姥在天上”【原创PV付】",
@@ -20867,6 +21155,61 @@ window.SONGS = [
   "nico": "sm7689498"
  },
  {
+  "bvid": "BV1Kt411q7f5",
+  "aid": 37793787,
+  "title": "“ACUTE”初音未来Future Tone 原版PV 1080P 60fps",
+  "artist": "河合卡琳",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2018,
+  "play": 188646,
+  "duration": "3:35",
+  "cover": "https://i1.hdslb.com/bfs/archive/57a0b151353e5c0f4c3be54139f7acce482dad49.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音未来FT",
+   "1080p",
+   "初音",
+   "高清",
+   "60帧",
+   "ACUTE",
+   "初音MIKU",
+   "初音ミク"
+  ],
+  "desc": "注意：此视频来自PS4游戏《初音未来FT》原版PV 采集设备：CAM LINK 如果遇到偶尔的掉帧、剪辑错误之类的问题，",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1CU4q6EELF",
+  "aid": 117568991923285,
+  "title": "【Fable 5.5灰测】《少女A》｜所有人都在关心少女A，没有人关心她",
+  "artist": "压抑同盟",
+  "singers": [
+   "鏡音リン",
+   "镜音铃"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 188609,
+  "duration": "4:3",
+  "cover": "https://i2.hdslb.com/bfs/archive/e1bf5608dd040b0398756dbe289af083ea27f94a.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Fable5.5",
+   "椎名もた",
+   "AI MV 大赛",
+   "镜音铃",
+   "鏡音リン",
+   "VOCALOID",
+   "claude",
+   "术力口"
+  ],
+  "desc": "所有人都在谈论代号“少女A”，没有人关心她本人。最后，她自己划掉了那个代号。 灰测中的 Fable 5.5 + Clau",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1PJ41117ZE",
   "aid": 78871993,
   "title": "【初音ミク交响乐2019】1/6 -out of the gravity- feat. 初音ミク 【オーケストラ ライブCD】",
@@ -20914,34 +21257,6 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "讲述了主角因小儿夜啼不止，遂在失序的天地间寻找太阳的故事",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1Kt411q7f5",
-  "aid": 37793787,
-  "title": "“ACUTE”初音未来Future Tone 原版PV 1080P 60fps",
-  "artist": "河合卡琳",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2018,
-  "play": 188228,
-  "duration": "3:35",
-  "cover": "https://i1.hdslb.com/bfs/archive/57a0b151353e5c0f4c3be54139f7acce482dad49.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音未来FT",
-   "1080p",
-   "初音",
-   "高清",
-   "60帧",
-   "ACUTE",
-   "初音MIKU",
-   "初音ミク"
-  ],
-  "desc": "注意：此视频来自PS4游戏《初音未来FT》原版PV 采集设备：CAM LINK 如果遇到偶尔的掉帧、剪辑错误之类的问题，",
   "tier": "hall"
  },
  {
@@ -21078,37 +21393,6 @@ window.SONGS = [
   "nico": "sm6236018"
  },
  {
-  "bvid": "BV1ABedzeEgy",
-  "aid": 115090007263112,
-  "title": "初音未来交响音乐会10周年主题曲《Play On》Mitchie M feat. 初音未来, 镜音铃, 镜音连, 巡音流歌, KAITO, MEIKO",
-  "artist": "MitchieM",
-  "singers": [
-   "初音未来",
-   "镜音铃",
-   "镜音连",
-   "巡音流歌",
-   "MEIKO",
-   "KAITO"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 185063,
-  "duration": "5:23",
-  "cover": "https://i2.hdslb.com/bfs/archive/3a24496eb762e233ba7eb3376c72a00d46f6f28e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音未来",
-   "镜音铃",
-   "KAITO",
-   "巡音流歌",
-   "镜音连",
-   "TSO",
-   "VOCALOID",
-   "Rella"
-  ],
-  "desc": "Mitchie M在此。我有幸负责了初音未来交响音乐会10周年的主题曲！希望大家能喜欢初音未来、镜音铃、镜音连、巡音流歌",
-  "tier": "hall"
- },
- {
   "bvid": "BV1bGwLz7E6c",
   "aid": 116237770229972,
   "title": "《爱属性》但全程一个音",
@@ -21118,7 +21402,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 185200,
+  "play": 185284,
   "duration": "2:58",
   "cover": "https://i2.hdslb.com/bfs/archive/b76d9206a41bbef3bccecdaaca6b69764aa349fe.jpg@480w_270h_1c.webp",
   "tags": [
@@ -21144,7 +21428,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 185076,
+  "play": 185228,
   "duration": "3:23",
   "cover": "https://i2.hdslb.com/bfs/archive/610338c2ef80bf912aeb839193b64c5246a2e4d1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -21159,30 +21443,34 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1CU4q6EELF",
-  "aid": 117568991923285,
-  "title": "【Fable 5.5灰测】《少女A》｜所有人都在关心少女A，没有人关心她",
-  "artist": "压抑同盟",
+  "bvid": "BV1ABedzeEgy",
+  "aid": 115090007263112,
+  "title": "初音未来交响音乐会10周年主题曲《Play On》Mitchie M feat. 初音未来, 镜音铃, 镜音连, 巡音流歌, KAITO, MEIKO",
+  "artist": "MitchieM",
   "singers": [
-   "鏡音リン",
-   "镜音铃"
+   "初音未来",
+   "镜音铃",
+   "镜音连",
+   "巡音流歌",
+   "MEIKO",
+   "KAITO"
   ],
   "lang": "ja",
-  "year": 2026,
-  "play": 187722,
-  "duration": "4:3",
-  "cover": "https://i2.hdslb.com/bfs/archive/e1bf5608dd040b0398756dbe289af083ea27f94a.jpg@480w_270h_1c.webp",
+  "year": 2025,
+  "play": 185093,
+  "duration": "5:23",
+  "cover": "https://i2.hdslb.com/bfs/archive/3a24496eb762e233ba7eb3376c72a00d46f6f28e.jpg@480w_270h_1c.webp",
   "tags": [
-   "Fable5.5",
-   "椎名もた",
-   "AI MV 大赛",
+   "初音未来",
    "镜音铃",
-   "鏡音リン",
+   "KAITO",
+   "巡音流歌",
+   "镜音连",
+   "TSO",
    "VOCALOID",
-   "claude",
-   "术力口"
+   "Rella"
   ],
-  "desc": "所有人都在谈论代号“少女A”，没有人关心她本人。最后，她自己划掉了那个代号。 灰测中的 Fable 5.5 + Clau",
+  "desc": "Mitchie M在此。我有幸负责了初音未来交响音乐会10周年的主题曲！希望大家能喜欢初音未来、镜音铃、镜音连、巡音流歌",
   "tier": "hall"
  },
  {
@@ -21332,7 +21620,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 180954,
+  "play": 181067,
   "duration": "4:11",
   "cover": "https://i1.hdslb.com/bfs/archive/f5995a5cc0009837e53d4fea2974ef60d9b96303.jpg@480w_270h_1c.webp",
   "tags": [
@@ -21815,27 +22103,6 @@ window.SONGS = [
   "yt": "jSpr-fkSg7k"
  },
  {
-  "bvid": "BV1GPCtz4EJ8",
-  "aid": 117767600734480,
-  "title": "幽灵列车 (Ghost Train) / 初音ミク・重音テトx彩监小电视",
-  "artist": "渣z先生",
-  "singers": [
-   "初音ミク",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 193838,
-  "duration": "3:5",
-  "cover": "https://i2.hdslb.com/bfs/archive/8e22b2bd7c882a5997a1eff06c081c2fa0f42e71.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "゚重音teto"
-  ],
-  "desc": "正好刻完这张打印机就坏了。。。",
-  "tier": "hall"
- },
- {
   "bvid": "BV1pxCXBtEPV",
   "aid": 115559131781742,
   "title": "【4K/中字/KAITO】恶贯满盈的审判/悪徳のジャッジメント【Fanmade PV】",
@@ -21948,7 +22215,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 170073,
+  "play": 170129,
   "duration": "3:30",
   "cover": "https://i2.hdslb.com/bfs/archive/d64e1f6c8681a2ece1f2cd17feb0eae23c0ff564.jpg@480w_270h_1c.webp",
   "tags": [
@@ -22180,7 +22447,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 164970,
+  "play": 165012,
   "duration": "5:29",
   "cover": "https://i1.hdslb.com/bfs/archive/c069f567a790ed84c046b47b347c0d3e09c0860f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -22285,7 +22552,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 163517,
+  "play": 163587,
   "duration": "4:33",
   "cover": "https://i2.hdslb.com/bfs/archive/2442a2cd720c7a4a6ba3416281b04fb831eb5673.jpg@480w_270h_1c.webp",
   "tags": [
@@ -22356,7 +22623,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 161966,
+  "play": 162011,
   "duration": "3:3",
   "cover": "https://i0.hdslb.com/bfs/archive/1151842df660ec1d75f1ec5004baff43cfdd0af0.jpg@480w_270h_1c.webp",
   "tags": [
@@ -22370,6 +22637,33 @@ window.SONGS = [
    "初音"
   ],
   "desc": "提取自演唱会BD原盘 自制字幕 后期AE调教锐化+AI 4K渲染 エイリアンエイリアン(Alien Alien)是由VO",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1E5yAziETL",
+  "aid": 117772885494782,
+  "title": "【官方投稿】重新选择！（リトライ！） / 初音ミク・重音テト【中文版】",
+  "artist": "hiroki_official",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 167731,
+  "duration": "1:14",
+  "cover": "https://i1.hdslb.com/bfs/archive/d971ad251eadfb56360c116d930374a07f82be5e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "官方",
+   "中文",
+   "VOCALOID",
+   "初音ミク",
+   "中国語版",
+   "正式",
+   "ボーカロイド",
+   "テト"
+  ],
+  "desc": "▶︎Credit◀︎ vocal / 初音ミク・重音テト music,lyrics,movie / hiroki. il",
   "tier": "hall"
  },
  {
@@ -22533,6 +22827,31 @@ window.SONGS = [
   "nico": "sm17377638"
  },
  {
+  "bvid": "BV1w94y177gP",
+  "aid": 366841603,
+  "title": "【PDAFT每日色色葱】在飘雪的金色圣诞夜中消亡",
+  "artist": "ミク通",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2023,
+  "play": 160034,
+  "duration": "3:13",
+  "cover": "https://i1.hdslb.com/bfs/archive/7fd4665dfb5e52feb12c0ff0e1d6bebc64f4e6ce.jpg@480w_270h_1c.webp",
+  "tags": [
+   "PDAFT",
+   "万物皆可游戏",
+   "初音未来歌姬计划",
+   "MIKU",
+   "音乐游戏",
+   "初音ミク"
+  ],
+  "desc": "下雪穿泳装 好",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1d4411H72Q",
   "aid": 54152511,
   "title": "【鳴花ヒメ・ミコト】特别女孩【れるりり】(nicokara on vocal)",
@@ -22559,31 +22878,6 @@ window.SONGS = [
   "nico": "sm35199579"
  },
  {
-  "bvid": "BV1w94y177gP",
-  "aid": 366841603,
-  "title": "【PDAFT每日色色葱】在飘雪的金色圣诞夜中消亡",
-  "artist": "ミク通",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 160026,
-  "duration": "3:13",
-  "cover": "https://i1.hdslb.com/bfs/archive/7fd4665dfb5e52feb12c0ff0e1d6bebc64f4e6ce.jpg@480w_270h_1c.webp",
-  "tags": [
-   "PDAFT",
-   "万物皆可游戏",
-   "初音未来歌姬计划",
-   "MIKU",
-   "音乐游戏",
-   "初音ミク"
-  ],
-  "desc": "下雪穿泳装 好",
-  "tier": "hall"
- },
- {
   "bvid": "BV15q4y1B7gk",
   "aid": 592402198,
   "title": "鏡音リン 「スイートマジック」4K60帧 中日双字",
@@ -22594,7 +22888,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 159656,
+  "play": 159689,
   "duration": "3:31",
   "cover": "https://i1.hdslb.com/bfs/archive/1aef748412c3e55a67c85a8f380287fe9b3c791a.jpg@480w_270h_1c.webp",
   "tags": [
@@ -22635,6 +22929,25 @@ window.SONGS = [
   "desc": "sm22122720 作曲：shito (HoneyWorks)、作詞：shito &amp;amp;amp;amp; ",
   "tier": "hall",
   "nico": "sm22122720"
+ },
+ {
+  "bvid": "BV1dQCizWEU5",
+  "aid": 117755118624703,
+  "title": "Miku Miku oo~ee~oo~",
+  "artist": "永夜巡回_",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 162125,
+  "duration": "6:55",
+  "cover": "https://i0.hdslb.com/bfs/archive/a0dbd4a117040321814ac9cf15617497164619b9.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク"
+  ],
+  "desc": "没想到真的会有人需要这种视频，水视频方式+1 做了竖版和横版两种，竖版是微延迟跟踪镜头，横版是完全固定的镜头。 以后这种",
+  "tier": "hall"
  },
  {
   "bvid": "BV1ix411A7gj",
@@ -22689,6 +23002,33 @@ window.SONGS = [
   "desc": "https://youtu.be/8_9RBGxmkLs Vocal : 鏡音レン V4X Tuning : @Lenm",
   "tier": "hall",
   "yt": "8_9RBGxmkLs"
+ },
+ {
+  "bvid": "BV1vRr5BTEK2",
+  "aid": 115886874756642,
+  "title": "【中文字幕】ねぇねぇねぇ。呐呐呐。鏡音リン・初音初音ミク【ピノキオピー】",
+  "artist": "拉面酱飞了",
+  "singers": [
+   "初音ミク",
+   "鏡音リン"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 158383,
+  "duration": "3:31",
+  "cover": "https://i1.hdslb.com/bfs/archive/297052a85d40880704af0a0d70c43a0913e0fe18.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ねぇねぇねぇ。",
+   "术力口",
+   "ピノキオピー",
+   "鏡音リン",
+   "歌曲推荐",
+   "中文",
+   "VOCALOID",
+   "字幕"
+  ],
+  "desc": "本家 https://b23.tv/VDsSjQN 搬运可以 但要把视频链接放标题上或放评论区 不得不说这个曲子真的好听",
+  "tier": "hall"
  },
  {
   "bvid": "BV1Ta4y1k7nq",
@@ -22766,33 +23106,6 @@ window.SONGS = [
    "原创音乐"
   ],
   "desc": "编曲/PV/作曲：しょりん 调教：@霄林_official 作词：@KAzemi_ /しょりん 绘图：@呆泠泠泠 混音：",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1vRr5BTEK2",
-  "aid": 115886874756642,
-  "title": "【中文字幕】ねぇねぇねぇ。呐呐呐。鏡音リン・初音初音ミク【ピノキオピー】",
-  "artist": "拉面酱飞了",
-  "singers": [
-   "初音ミク",
-   "鏡音リン"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 158222,
-  "duration": "3:31",
-  "cover": "https://i1.hdslb.com/bfs/archive/297052a85d40880704af0a0d70c43a0913e0fe18.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ねぇねぇねぇ。",
-   "术力口",
-   "ピノキオピー",
-   "鏡音リン",
-   "歌曲推荐",
-   "中文",
-   "VOCALOID",
-   "字幕"
-  ],
-  "desc": "本家 https://b23.tv/VDsSjQN 搬运可以 但要把视频链接放标题上或放评论区 不得不说这个曲子真的好听",
   "tier": "hall"
  },
  {
@@ -22936,6 +23249,27 @@ window.SONGS = [
   "nico": "sm13671735"
  },
  {
+  "bvid": "BV1pqAKeXEBY",
+  "aid": 114008094939657,
+  "title": "【中文字幕】ワールズエンド・ダンスホール（世末舞厅）【wowaka】",
+  "artist": "账号已注销",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 155664,
+  "duration": "3:32",
+  "cover": "https://i1.hdslb.com/bfs/archive/b25a1e3e8d662548cda58f5cb1aa78369d544910.jpg@480w_270h_1c.webp",
+  "tags": [
+   "wowaka",
+   "世末舞厅",
+   "初音ミク"
+  ],
+  "desc": "niconico",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1bz4y1b7GN",
   "aid": 571354646,
   "title": "[六年级小学生ボカロP]ガチ萎えたfeat.初音ミク",
@@ -22962,27 +23296,6 @@ window.SONGS = [
   "yt": "qB4NSxY1bbc"
  },
  {
-  "bvid": "BV1pqAKeXEBY",
-  "aid": 114008094939657,
-  "title": "【中文字幕】ワールズエンド・ダンスホール（世末舞厅）【wowaka】",
-  "artist": "账号已注销",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 155499,
-  "duration": "3:32",
-  "cover": "https://i1.hdslb.com/bfs/archive/b25a1e3e8d662548cda58f5cb1aa78369d544910.jpg@480w_270h_1c.webp",
-  "tags": [
-   "wowaka",
-   "世末舞厅",
-   "初音ミク"
-  ],
-  "desc": "niconico",
-  "tier": "hall"
- },
- {
   "bvid": "BV1PHag6DEtN",
   "aid": 117329161623792,
   "title": "中秋节！【C社6子 × Vsinger全员】想听你说月色真美！月が綺麗ねと言われたい！ / カササギ【12人合唱 / 半原创PV】【bilibili次元干杯】",
@@ -22997,7 +23310,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 155458,
+  "play": 155688,
   "duration": "2:35",
   "cover": "https://i2.hdslb.com/bfs/archive/680a46e1251b173ce40377d846d85f0616e9315b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23046,7 +23359,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 154643,
+  "play": 154688,
   "duration": "2:22",
   "cover": "https://i2.hdslb.com/bfs/archive/aecd47c76c703d4188c9c0995c4f290d32856a54.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23115,6 +23428,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1sS4y1j7w7",
+  "aid": 680622110,
+  "title": "【かいりきベア】 -「天使」- 煮ル果実 Remix feat. flower",
+  "artist": "最爱年糕awa",
+  "singers": [
+   "flower"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 153502,
+  "duration": "4:2",
+  "cover": "https://i0.hdslb.com/bfs/archive/4812d8c4c0637cc4899f7b0b64e33d701d5ded79.jpg@480w_270h_1c.webp",
+  "tags": [
+   "天使",
+   "煮儿果实",
+   "アンヘル",
+   "鳴花ミコト",
+   "煮ル果実",
+   "かいりきベア",
+   "音乐综合",
+   "Remix"
+  ],
+  "desc": "かいりきベア / Kairiki Bear Channel https://www.youtube.com/channe",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Uo8szLEEb",
   "aid": 114917839473935,
   "title": "[R18G/二次补档/自用]nihil hill/SOOOO feat.镜音连",
@@ -23142,32 +23481,6 @@ window.SONGS = [
   "yt": "ZhmiAIt-Gt4"
  },
  {
-  "bvid": "BV1sS4y1j7w7",
-  "aid": 680622110,
-  "title": "【かいりきベア】 -「天使」- 煮ル果実 Remix feat. flower",
-  "artist": "最爱年糕awa",
-  "singers": [
-   "flower"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 153473,
-  "duration": "4:2",
-  "cover": "https://i0.hdslb.com/bfs/archive/4812d8c4c0637cc4899f7b0b64e33d701d5ded79.jpg@480w_270h_1c.webp",
-  "tags": [
-   "天使",
-   "煮儿果实",
-   "アンヘル",
-   "鳴花ミコト",
-   "煮ル果実",
-   "かいりきベア",
-   "音乐综合",
-   "Remix"
-  ],
-  "desc": "かいりきベア / Kairiki Bear Channel https://www.youtube.com/channe",
-  "tier": "hall"
- },
- {
   "bvid": "BV16W411e7Pj",
   "aid": 18787031,
   "title": "【原创】初音未来 V4C 中文版《雨》（《初梦 Deluxe》专辑收录曲）【初音ミク】",
@@ -23178,7 +23491,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 153095,
+  "play": 153113,
   "duration": "4:40",
   "cover": "https://i1.hdslb.com/bfs/archive/cb08b226000d79ce669f5d5d5e0dd8193396e00b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23192,6 +23505,26 @@ window.SONGS = [
    "音乐"
   ],
   "desc": "『初梦』专辑9首歌曲低质量版本现已在网易云，QQ音乐，酷狗和酷我免费收听。『初梦Deluxe』QQ音乐，酷狗和酷我独家三",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1mzFUe6ENf",
+  "aid": 113921759380464,
+  "title": "デロデロデロデ - cosMo＠暴走P feat.初音ミク",
+  "artist": "cosmobsp",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 153083,
+  "duration": "2:8",
+  "cover": "https://i0.hdslb.com/bfs/archive/7ed9fb39847f52c13900f61c43a4cc689151bf1b.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "MV"
+  ],
+  "desc": "music and artworks by cosMo@Bousou-P 第3回プロセカULTIMATE応募楽曲",
   "tier": "hall"
  },
  {
@@ -23220,45 +23553,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1mzFUe6ENf",
-  "aid": 113921759380464,
-  "title": "デロデロデロデ - cosMo＠暴走P feat.初音ミク",
-  "artist": "cosmobsp",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 153071,
-  "duration": "2:8",
-  "cover": "https://i0.hdslb.com/bfs/archive/7ed9fb39847f52c13900f61c43a4cc689151bf1b.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "MV"
-  ],
-  "desc": "music and artworks by cosMo@Bousou-P 第3回プロセカULTIMATE応募楽曲",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1dQCizWEU5",
-  "aid": 117755118624703,
-  "title": "Miku Miku oo~ee~oo~",
-  "artist": "永夜巡回_",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 159050,
-  "duration": "6:55",
-  "cover": "https://i0.hdslb.com/bfs/archive/a0dbd4a117040321814ac9cf15617497164619b9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク"
-  ],
-  "desc": "没想到真的会有人需要这种视频，水视频方式+1 做了竖版和横版两种，竖版是微延迟跟踪镜头，横版是完全固定的镜头。 以后这种",
-  "tier": "hall"
- },
- {
   "bvid": "BV19B4y1w7cj",
   "aid": 587582017,
   "title": "【樱花未来】春を待つ人 / PolyphonicBranch feat.初音未来",
@@ -23268,7 +23562,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 150828,
+  "play": 150832,
   "duration": "4:32",
   "cover": "https://i1.hdslb.com/bfs/archive/adb59afa2f5d639059fa2f696981884a6b1c7b4c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23385,6 +23679,35 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV11EXpYCEwe",
+  "aid": 114204539361326,
+  "title": "【鏡音リン・レン原创】雨明け【EoB】",
+  "artist": "EoB_",
+  "singers": [
+   "鏡音リン",
+   "鏡音レン",
+   "镜音铃",
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 149318,
+  "duration": "3:7",
+  "cover": "https://i0.hdslb.com/bfs/archive/2d3b11a3accf024d740d954606935ac1177bcfa7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "镜音铃",
+   "VOCALOID",
+   "虚拟之声创作计划·2025第一期",
+   "镜音连",
+   "让虚拟歌手为你唱",
+   "原创音乐",
+   "原创歌曲",
+   "鏡音レン"
+  ],
+  "desc": "「连曾经渴望过的日光也不再需要」 -------------------------------------------",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1ux411F7VB",
   "aid": 275504,
   "title": "【初音未来】恋愛哲学【黑兔子】",
@@ -23411,35 +23734,6 @@ window.SONGS = [
   "desc": "sm17945847 千本樱阵容重出江湖 音楽 黒うさ 絵 一斗まる 動画 三重の人 ギター hajime 6/30に黒",
   "tier": "hall",
   "nico": "sm17945847"
- },
- {
-  "bvid": "BV11EXpYCEwe",
-  "aid": 114204539361326,
-  "title": "【鏡音リン・レン原创】雨明け【EoB】",
-  "artist": "EoB_",
-  "singers": [
-   "鏡音リン",
-   "鏡音レン",
-   "镜音铃",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 149278,
-  "duration": "3:7",
-  "cover": "https://i0.hdslb.com/bfs/archive/2d3b11a3accf024d740d954606935ac1177bcfa7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "镜音铃",
-   "VOCALOID",
-   "虚拟之声创作计划·2025第一期",
-   "镜音连",
-   "让虚拟歌手为你唱",
-   "原创音乐",
-   "原创歌曲",
-   "鏡音レン"
-  ],
-  "desc": "「连曾经渴望过的日光也不再需要」 -------------------------------------------",
-  "tier": "hall"
  },
  {
   "bvid": "BV1Yu411m7Z9",
@@ -23510,7 +23804,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2012,
-  "play": 148807,
+  "play": 148854,
   "duration": "6:45",
   "cover": "https://i2.hdslb.com/bfs/archive/d471002f1f398568a4c0dabd6715fa2cd4e723c0.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23524,6 +23818,32 @@ window.SONGS = [
    "晚安"
   ],
   "desc": "转载 算是老物了 音质和画质都经过了UP主处理过后的高质量版本",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1PnypzPEX5",
+  "aid": 117648616659799,
+  "title": "【本家投稿】夜行性パラドックス (夜行性悖论) / Shun feat. 重音テト",
+  "artist": "Shunシュン",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 149043,
+  "duration": "2:42",
+  "cover": "https://i0.hdslb.com/bfs/archive/8e615f32afae818670c06d47f200f4681f9524f3.jpg@480w_270h_1c.webp",
+  "tags": [
+   "全能音乐挑战赛",
+   "虚拟歌手",
+   "原创曲",
+   "原创歌曲",
+   "重音テト",
+   "VOCALOID",
+   "sv原创",
+   "术力口"
+  ],
+  "desc": "插画为ai生成 影片使用jizura工具制作 夜行性パラドックス（夜行性悖论） 作曲：Shun 作词：Shun 编曲：S",
   "tier": "hall"
  },
  {
@@ -23603,6 +23923,32 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV19AfzYnE5i",
+  "aid": 113875940872244,
+  "title": "〖心做し〗（双语）中日+罗马音【GUMI/蝶々P】，4K60帧，心理作用/原唱，沉浸立体声",
+  "artist": "木槿凉夏如初",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 148368,
+  "duration": "4:30",
+  "cover": "https://i1.hdslb.com/bfs/archive/6e982d90c855d754e5b245b4664d1f56e4f4ec23.jpg@480w_270h_1c.webp",
+  "tags": [
+   "GUMI",
+   "音乐现场",
+   "心理作用",
+   "VOCALOID",
+   "虚拟",
+   "原唱",
+   "蝶々P",
+   "心做し"
+  ],
+  "desc": "请戴上双耳机沉浸享受 （最底部罗马音可以用来学歌） 本次配了中字+日字+罗马音3语字幕，翻译优化 画质4K60FPS修复",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1E4411j7am",
   "aid": 53022215,
   "title": "【墨清弦】关于你【2019官方生贺曲】",
@@ -23652,32 +23998,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV19AfzYnE5i",
-  "aid": 113875940872244,
-  "title": "〖心做し〗（双语）中日+罗马音【GUMI/蝶々P】，4K60帧，心理作用/原唱，沉浸立体声",
-  "artist": "木槿凉夏如初",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 148212,
-  "duration": "4:30",
-  "cover": "https://i1.hdslb.com/bfs/archive/6e982d90c855d754e5b245b4664d1f56e4f4ec23.jpg@480w_270h_1c.webp",
-  "tags": [
-   "GUMI",
-   "音乐现场",
-   "心理作用",
-   "VOCALOID",
-   "虚拟",
-   "原唱",
-   "蝶々P",
-   "心做し"
-  ],
-  "desc": "请戴上双耳机沉浸享受 （最底部罗马音可以用来学歌） 本次配了中字+日字+罗马音3语字幕，翻译优化 画质4K60FPS修复",
-  "tier": "hall"
- },
- {
   "bvid": "BV1N8YNeeExc",
   "aid": 112913431924012,
   "title": "channel大大的Miku！",
@@ -23687,7 +24007,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 147726,
+  "play": 147859,
   "duration": "1:26",
   "cover": "https://i2.hdslb.com/bfs/archive/2a4edd09f9d6d3c548451d36dc93b6d1e9e2e3df.jpg@480w_270h_1c.webp",
   "tags": [
@@ -23701,32 +24021,6 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "-",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1PnypzPEX5",
-  "aid": 117648616659799,
-  "title": "【本家投稿】夜行性パラドックス (夜行性悖论) / Shun feat. 重音テト",
-  "artist": "Shunシュン",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 148472,
-  "duration": "2:42",
-  "cover": "https://i0.hdslb.com/bfs/archive/8e615f32afae818670c06d47f200f4681f9524f3.jpg@480w_270h_1c.webp",
-  "tags": [
-   "全能音乐挑战赛",
-   "虚拟歌手",
-   "原创曲",
-   "原创歌曲",
-   "重音テト",
-   "VOCALOID",
-   "sv原创",
-   "术力口"
-  ],
-  "desc": "插画为ai生成 影片使用jizura工具制作 夜行性パラドックス（夜行性悖论） 作曲：Shun 作词：Shun 编曲：S",
   "tier": "hall"
  },
  {
@@ -23793,7 +24087,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 144879,
+  "play": 144902,
   "duration": "3:32",
   "cover": "https://i1.hdslb.com/bfs/archive/21150f5935d0d3d5aa25186d505afb9a2cb68b3b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24035,33 +24329,6 @@ window.SONGS = [
   "yt": "piJKB--8Rs8"
  },
  {
-  "bvid": "BV1E5yAziETL",
-  "aid": 117772885494782,
-  "title": "【官方投稿】重新选择！（リトライ！） / 初音ミク・重音テト【中文版】",
-  "artist": "hiroki_official",
-  "singers": [
-   "初音ミク",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 161827,
-  "duration": "1:14",
-  "cover": "https://i1.hdslb.com/bfs/archive/d971ad251eadfb56360c116d930374a07f82be5e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "官方",
-   "中文",
-   "VOCALOID",
-   "初音ミク",
-   "中国語版",
-   "正式",
-   "ボーカロイド",
-   "テト"
-  ],
-  "desc": "▶︎Credit◀︎ vocal / 初音ミク・重音テト music,lyrics,movie / hiroki. il",
-  "tier": "hall"
- },
- {
   "bvid": "BV12s411W7MT",
   "aid": 7229848,
   "title": "【乐正绫原创】类人猫【潜移默化】『TSUKAMOTiON收录曲』",
@@ -24096,7 +24363,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 141165,
+  "play": 141190,
   "duration": "4:50",
   "cover": "https://i0.hdslb.com/bfs/archive/a9166e855da0b740181322cae1a135cf69712505.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24160,6 +24427,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1rLdAYRE7h",
+  "aid": 114306913933547,
+  "title": "アンドロメダアンドロメダ/Andromeda Andromeda - ナユタン星人 ft.初音未来【OFFICIAL MUSIC VIDEO】",
+  "artist": "ナユタン星人_官方",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 140838,
+  "duration": "3:4",
+  "cover": "https://i1.hdslb.com/bfs/archive/4852719b8b5a1d06d9a68af2e8ff6b2978648fa7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "アンドロメダアンドロメダ",
+   "ナユタン星人",
+   "MV",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "我是官方！！！！！！！！！！！！！！！！ Vocaloid:初音未来 Music&Words:ナユタン星人 Illust",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Nw411W7yr",
   "aid": 323318921,
   "title": "【mothy_悪ノＰ】Atelier Horloge（时钟工坊）【重音テトSV】",
@@ -24211,30 +24502,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1rLdAYRE7h",
-  "aid": 114306913933547,
-  "title": "アンドロメダアンドロメダ/Andromeda Andromeda - ナユタン星人 ft.初音未来【OFFICIAL MUSIC VIDEO】",
-  "artist": "ナユタン星人_官方",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 140815,
-  "duration": "3:4",
-  "cover": "https://i1.hdslb.com/bfs/archive/4852719b8b5a1d06d9a68af2e8ff6b2978648fa7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "アンドロメダアンドロメダ",
-   "ナユタン星人",
-   "MV",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "我是官方！！！！！！！！！！！！！！！！ Vocaloid:初音未来 Music&Words:ナユタン星人 Illust",
-  "tier": "hall"
- },
- {
   "bvid": "BV19caWzQECx",
   "aid": 115128913698102,
   "title": "【WEB/4K调色】こちら、幸福安心委員会です。 2025魔法未来",
@@ -24245,7 +24512,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 140046,
+  "play": 140119,
   "duration": "4:48",
   "cover": "https://i2.hdslb.com/bfs/archive/5af5b1c280fb269771f84e7816784b8a7a517aec.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24421,7 +24688,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 138158,
+  "play": 138217,
   "duration": "3:21",
   "cover": "https://i1.hdslb.com/bfs/archive/964e31a952847e2bf2dea2cd659b9ff1dc63c168.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24485,6 +24752,32 @@ window.SONGS = [
   "yt": "YHbr4iWvdSc"
  },
  {
+  "bvid": "BV15xxJ67Ee6",
+  "aid": 117536863553962,
+  "title": "【本家投稿】輪廻転星 / -Red- feat. 初音ミク・カゼヒキβ（轮回转星）",
+  "artist": "-Red-official",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 138774,
+  "duration": "3:2",
+  "cover": "https://i2.hdslb.com/bfs/archive/8eae1a8a8a1d12773334628b354e38262068627e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "-Red-",
+   "术力口",
+   "原创曲",
+   "オリジナル曲",
+   "日本",
+   "初音未来",
+   "VOCALOID"
+  ],
+  "desc": "-Red- 本人投稿（官方账号）/ 本人によるアップロードです 曲名：輪廻転星（中文：轮回转星） 初次发布：2023-1",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1xx411c7HB",
   "aid": 3064,
   "title": "『初音ミク』紅一葉",
@@ -24520,7 +24813,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 135688,
+  "play": 135781,
   "duration": "3:26",
   "cover": "https://i0.hdslb.com/bfs/archive/1aeaa0ab8b09b8aa073a3328f31d97ba531b4870.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24534,32 +24827,6 @@ window.SONGS = [
    "虚拟歌手"
   ],
   "desc": "BV1Zt41187Nn",
-  "tier": "hall"
- },
- {
-  "bvid": "BV15xxJ67Ee6",
-  "aid": 117536863553962,
-  "title": "【本家投稿】輪廻転星 / -Red- feat. 初音ミク・カゼヒキβ（轮回转星）",
-  "artist": "-Red-official",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 137660,
-  "duration": "3:2",
-  "cover": "https://i2.hdslb.com/bfs/archive/8eae1a8a8a1d12773334628b354e38262068627e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "-Red-",
-   "术力口",
-   "原创曲",
-   "オリジナル曲",
-   "日本",
-   "初音未来",
-   "VOCALOID"
-  ],
-  "desc": "-Red- 本人投稿（官方账号）/ 本人によるアップロードです 曲名：輪廻転星（中文：轮回转星） 初次发布：2023-1",
   "tier": "hall"
  },
  {
@@ -24598,7 +24865,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 134868,
+  "play": 134927,
   "duration": "3:38",
   "cover": "https://i2.hdslb.com/bfs/archive/15e10fdf4dce3e6f06cceeeb0902b28a6d76a46b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -24691,6 +24958,31 @@ window.SONGS = [
   "nico": "sm6609407"
  },
  {
+  "bvid": "BV115ExzCEZM",
+  "aid": 114516327142051,
+  "title": "彗星ハネムーン/彗星蜜月 - ナユタン星人 ft.初音未来 OFFICIAL MUSIC VIDEO",
+  "artist": "ナユタン星人_官方",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 133931,
+  "duration": "3:30",
+  "cover": "https://i0.hdslb.com/bfs/archive/c5985186d1b867ed081d060f19a9dd4489f679a7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ナユタン星人",
+   "VOCALOID",
+   "MV",
+   "初音未来",
+   "初音ミク"
+  ],
+  "desc": "我是官方！！！！！！！！！！！！！！！！ ナユタン星人 - “彗星蜜月” ft. 初音未来 NayutalieN - “",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1fC4y1o7AZ",
   "aid": 789231705,
   "title": "【乐正龙牙六周年】《问情》|“当爱恨 如潮生 多残忍？”【原创PV付】",
@@ -24714,6 +25006,33 @@ window.SONGS = [
    "翻唱"
   ],
   "desc": "原唱：陈亦洺/尚辰. 作词 : 唐思淼 作曲 : 徐轶凡 编曲 : 徐轶凡 演唱：乐正龙牙 制作人 : 徐轶凡 调/混/",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1RMVGzkEd1",
+  "aid": 114438313156447,
+  "title": "收藏级【𝟖𝐊/𝟔𝟎𝐅𝐏𝐒】『像神一样呐』特效字幕【初音ミク/ピノキオピー】，神っぽいな ，2023极致版",
+  "artist": "木槿凉夏如初",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 133435,
+  "duration": "3:27",
+  "cover": "https://i0.hdslb.com/bfs/archive/97edaa33c297983438eea22935035bbf314b2156.jpg@480w_270h_1c.webp",
+  "tags": [
+   "神っぽいな",
+   "演唱会",
+   "神话曲",
+   "2023",
+   "ピノキオピー",
+   "VOCALOID",
+   "初音ミク",
+   "魔法未来"
+  ],
+  "desc": "自制特效字幕（旧版本），补超分辨率8K，60帧，蜜汁人工调色 全b站最佳8K画质 轴：木槿凉夏如初 特效字幕：木槿凉夏如",
   "tier": "hall"
  },
  {
@@ -24743,55 +25062,28 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV115ExzCEZM",
-  "aid": 114516327142051,
-  "title": "彗星ハネムーン/彗星蜜月 - ナユタン星人 ft.初音未来 OFFICIAL MUSIC VIDEO",
-  "artist": "ナユタン星人_官方",
+  "bvid": "BV16X5LzAE1D",
+  "aid": 114477185899766,
+  "title": "把那个春天还给我 / 鏡音Rin あの春を返して",
+  "artist": "IoriKanzaki",
   "singers": [
-   "初音ミク",
-   "初音未来",
-   "ONE"
+   "鏡音リン"
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 133735,
-  "duration": "3:30",
-  "cover": "https://i0.hdslb.com/bfs/archive/c5985186d1b867ed081d060f19a9dd4489f679a7.jpg@480w_270h_1c.webp",
+  "play": 133365,
+  "duration": "4:46",
+  "cover": "https://i2.hdslb.com/bfs/archive/26f92d2df05a2aeaba3cfbc07416da1bfa01b0c9.jpg@480w_270h_1c.webp",
   "tags": [
-   "ナユタン星人",
-   "VOCALOID",
-   "MV",
-   "初音未来",
-   "初音ミク"
+   "鏡音Rin",
+   "神绮一织",
+   "把那个春天还给我",
+   "あの春を返して",
+   "カンザキイオリ",
+   "鏡音リン",
+   "VOCALOID"
   ],
-  "desc": "我是官方！！！！！！！！！！！！！！！！ ナユタン星人 - “彗星蜜月” ft. 初音未来 NayutalieN - “",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1RMVGzkEd1",
-  "aid": 114438313156447,
-  "title": "收藏级【𝟖𝐊/𝟔𝟎𝐅𝐏𝐒】『像神一样呐』特效字幕【初音ミク/ピノキオピー】，神っぽいな ，2023极致版",
-  "artist": "木槿凉夏如初",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 133405,
-  "duration": "3:27",
-  "cover": "https://i0.hdslb.com/bfs/archive/97edaa33c297983438eea22935035bbf314b2156.jpg@480w_270h_1c.webp",
-  "tags": [
-   "神っぽいな",
-   "演唱会",
-   "神话曲",
-   "2023",
-   "ピノキオピー",
-   "VOCALOID",
-   "初音ミク",
-   "魔法未来"
-  ],
-  "desc": "自制特效字幕（旧版本），补超分辨率8K，60帧，蜜汁人工调色 全b站最佳8K画质 轴：木槿凉夏如初 特效字幕：木槿凉夏如",
+  "desc": "神绮一织。/ カンザキイオリです。 我还有没完成的事。/やりたいことがあったんだ。 「把那个春天还给我 / あの春を返し",
   "tier": "hall"
  },
  {
@@ -24819,31 +25111,6 @@ window.SONGS = [
    "洛天依"
   ],
   "desc": "这是EP《Indie Hospital》的第四首歌 作曲 停电前夜 作词 停电前夜 混音 @啪pia君 曲绘 任单 PV",
-  "tier": "hall"
- },
- {
-  "bvid": "BV16X5LzAE1D",
-  "aid": 114477185899766,
-  "title": "把那个春天还给我 / 鏡音Rin あの春を返して",
-  "artist": "IoriKanzaki",
-  "singers": [
-   "鏡音リン"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 133279,
-  "duration": "4:46",
-  "cover": "https://i2.hdslb.com/bfs/archive/26f92d2df05a2aeaba3cfbc07416da1bfa01b0c9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "鏡音Rin",
-   "神绮一织",
-   "把那个春天还给我",
-   "あの春を返して",
-   "カンザキイオリ",
-   "鏡音リン",
-   "VOCALOID"
-  ],
-  "desc": "神绮一织。/ カンザキイオリです。 我还有没完成的事。/やりたいことがあったんだ。 「把那个春天还给我 / あの春を返し",
   "tier": "hall"
  },
  {
@@ -25034,7 +25301,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 130454,
+  "play": 130494,
   "duration": "1:6",
   "cover": "https://i1.hdslb.com/bfs/archive/6250fd2033c1e47e0fcf4e885e2d5ac53e0fe7f7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25130,7 +25397,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 129429,
+  "play": 129430,
   "duration": "3:24",
   "cover": "https://i2.hdslb.com/bfs/archive/d9749f63d70b2ab0a8efbde1ae2571507d172f94.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25241,7 +25508,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 128068,
+  "play": 128112,
   "duration": "3:27",
   "cover": "https://i0.hdslb.com/bfs/archive/c903812910b6a1dfa3523b8b842b8726e763a1d2.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25342,7 +25609,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 126298,
+  "play": 126335,
   "duration": "3:15",
   "cover": "https://i1.hdslb.com/bfs/archive/8b12afa0aa32f2f022f9af05f7489d94c2a6e91f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25465,6 +25732,30 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1EFW766ENA",
+  "aid": 117579897247870,
+  "title": "全曲描改/重演feat.重音teto、初音未来",
+  "artist": "hsbwuejnnf",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 126007,
+  "duration": "2:30",
+  "cover": "https://i0.hdslb.com/bfs/archive/3578f0b9a86b2774659d771f51f5d12138989450.jpg@480w_270h_1c.webp",
+  "tags": [
+   "手书",
+   "动画",
+   "VOCALOID",
+   "驱魔后续",
+   "重演",
+   "重音"
+  ],
+  "desc": "音频来源：スーパークP_official",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1Mx411N7ZG",
   "aid": 1774831,
   "title": "【Vocaloid 6人合唱】Connecting【halyosy】",
@@ -25577,27 +25868,29 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1EFW766ENA",
-  "aid": 117579897247870,
-  "title": "全曲描改/重演feat.重音teto、初音未来",
-  "artist": "hsbwuejnnf",
+  "bvid": "BV1BcGV6AEs3",
+  "aid": 117019873647116,
+  "title": "【本家投稿】Summering / じん feat. 初音ミク",
+  "artist": "じんofficial",
   "singers": [
+   "初音ミク",
    "初音未来"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 125543,
-  "duration": "2:30",
-  "cover": "https://i0.hdslb.com/bfs/archive/3578f0b9a86b2774659d771f51f5d12138989450.jpg@480w_270h_1c.webp",
+  "play": 123864,
+  "duration": "3:27",
+  "cover": "https://i0.hdslb.com/bfs/archive/534daa5f86c89e40322d52d103224edc4b1e25ff.jpg@480w_270h_1c.webp",
   "tags": [
-   "手书",
-   "动画",
+   "术力口",
+   "日语MV",
+   "虚拟歌手",
+   "MV",
+   "初音未来",
    "VOCALOID",
-   "驱魔后续",
-   "重演",
-   "重音"
+   "初音ミク"
   ],
-  "desc": "音频来源：スーパークP_official",
+  "desc": "「拝啓、My Dxxr」 Music：じん Guitar：じん Bass：白神真志朗 Drum：ゆーまお（ヒトリエ） V",
   "tier": "hall"
  },
  {
@@ -25625,29 +25918,28 @@ window.SONGS = [
   "nico": "sm22430704"
  },
  {
-  "bvid": "BV1BcGV6AEs3",
-  "aid": 117019873647116,
-  "title": "【本家投稿】Summering / じん feat. 初音ミク",
-  "artist": "じんofficial",
+  "bvid": "BV1Ns411f7V9",
+  "aid": 591513,
+  "title": "【GUMI】縫補伊甸園【sasakure.UK】",
+  "artist": "BILI君的音樂工房",
   "singers": [
-   "初音ミク",
-   "初音未来"
+   "GUMI"
   ],
   "lang": "ja",
-  "year": 2026,
-  "play": 123751,
-  "duration": "3:27",
-  "cover": "https://i0.hdslb.com/bfs/archive/534daa5f86c89e40322d52d103224edc4b1e25ff.jpg@480w_270h_1c.webp",
+  "year": 2013,
+  "play": 123393,
+  "duration": "4:10",
+  "cover": "https://i2.hdslb.com/bfs/archive/37f0c366f9d0648ad183ce98316836fcb7184788.jpg@480w_270h_1c.webp",
   "tags": [
-   "术力口",
-   "日语MV",
-   "虚拟歌手",
-   "MV",
-   "初音未来",
+   "SASAKURE.UK",
    "VOCALOID",
-   "初音ミク"
+   "ギハギエデン",
+   "YUMASAITO",
+   "ツギハギエデン",
+   "GUMI",
+   "MIRTO"
   ],
-  "desc": "「拝啓、My Dxxr」 Music：じん Guitar：じん Bass：白神真志朗 Drum：ゆーまお（ヒトリエ） V",
+  "desc": "so20994568 Music, Lyrics & Arrangement：sasakure.UK、Movie Dir",
   "tier": "hall"
  },
  {
@@ -25679,31 +25971,6 @@ window.SONGS = [
   "yt": "Uyq8DM-dIFc"
  },
  {
-  "bvid": "BV1Ns411f7V9",
-  "aid": 591513,
-  "title": "【GUMI】縫補伊甸園【sasakure.UK】",
-  "artist": "BILI君的音樂工房",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2013,
-  "play": 123353,
-  "duration": "4:10",
-  "cover": "https://i2.hdslb.com/bfs/archive/37f0c366f9d0648ad183ce98316836fcb7184788.jpg@480w_270h_1c.webp",
-  "tags": [
-   "SASAKURE.UK",
-   "VOCALOID",
-   "ギハギエデン",
-   "YUMASAITO",
-   "ツギハギエデン",
-   "GUMI",
-   "MIRTO"
-  ],
-  "desc": "so20994568 Music, Lyrics & Arrangement：sasakure.UK、Movie Dir",
-  "tier": "hall"
- },
- {
   "bvid": "BV11eek6UELV",
   "aid": 117288309104304,
   "title": "胡蝶が如く / 雄之助 feat. 初音ミク",
@@ -25713,7 +25980,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 123298,
+  "play": 123451,
   "duration": "2:55",
   "cover": "https://i0.hdslb.com/bfs/archive/56b5debe61a3b119434c6bedaa00808b44090902.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25785,7 +26052,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 122327,
+  "play": 122335,
   "duration": "3:11",
   "cover": "https://i1.hdslb.com/bfs/archive/528c78a5dabc33023658d0868afe6a2ca71a97dc.jpg@480w_270h_1c.webp",
   "tags": [
@@ -25851,6 +26118,33 @@ window.SONGS = [
    "新世纪"
   ],
   "desc": "请别放弃我 制作人/作词：瞳荧 作曲/编曲：CFMing 调校：纳兰寻风 演唱/和声：言和 和声编写：暮里 吉他：烂兔子",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1RkywztEhb",
+  "aid": 117773170777855,
+  "title": "驱魔描改（全曲）",
+  "artist": "爱玩本玩",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 125177,
+  "duration": "2:26",
+  "cover": "https://i2.hdslb.com/bfs/archive/05b4a2e7479cdcc421ef291e95ef9aeda558595c.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テト",
+   "手书",
+   "处刑拍手",
+   "初音ミク",
+   "求与影",
+   "不要相信T氏的话",
+   "术力口",
+   "描改"
+  ],
+  "desc": "-",
   "tier": "hall"
  },
  {
@@ -26176,7 +26470,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2011,
-  "play": 119312,
+  "play": 119340,
   "duration": "7:17",
   "cover": "https://i1.hdslb.com/bfs/archive/208208b1bb9cadb1f36a01658d8e9f65e55f91a7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -26243,6 +26537,31 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1EhkHzSEEC",
+  "aid": 117725355576157,
+  "title": "【原创音乐】DIE SUKI SIMULATION/ HATSUNE MIKU♡flower",
+  "artist": "hya_music",
+  "singers": [
+   "flower",
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 120695,
+  "duration": "2:37",
+  "cover": "https://i1.hdslb.com/bfs/archive/c1f15ffb6a3eaa6c826ced3b2339177110125149.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "VOCALOID原创曲",
+   "原创音乐",
+   "MV",
+   "日本",
+   "VOCALOID"
+  ],
+  "desc": "▶ 可游玩的MV — PLAYABLE MUSIC VIDEO ※ 推荐使用手机游玩。 — Smartphone rec",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV12brsYsE9S",
   "aid": 113769590035223,
   "title": "第46话 小黄文(二)",
@@ -26252,7 +26571,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 118973,
+  "play": 119156,
   "duration": "3:5",
   "cover": "https://i2.hdslb.com/bfs/archive/058852ffb9a9552aaaaf27608159b6424a394275.jpg@480w_270h_1c.webp",
   "tags": [
@@ -26301,7 +26620,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 118599,
+  "play": 118624,
   "duration": "2:8",
   "cover": "https://i2.hdslb.com/bfs/archive/cc24d7f37e6139149dcfdccd5255e71a421b44e6.jpg@480w_270h_1c.webp",
   "tags": [
@@ -26342,6 +26661,33 @@ window.SONGS = [
   "desc": "由B站up神のリンゴ（https://space.bilibili.com/20045721）的视频（https://w",
   "tier": "hall",
   "nico": "sm32628642"
+ },
+ {
+  "bvid": "BV16xkkzCEjK",
+  "aid": 117720876057081,
+  "title": "🎶呐呐呐~🎶",
+  "artist": "水花_official",
+  "singers": [
+   "初音ミク",
+   "鏡音リン"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 119438,
+  "duration": "3:27",
+  "cover": "https://i0.hdslb.com/bfs/archive/44c0fa77d8a31ae54043d2d7f20c0f10055ff9fa.jpg@480w_270h_1c.webp",
+  "tags": [
+   "调教",
+   "葱卡贝拉",
+   "ねぇねぇねぇ。",
+   "pjsk",
+   "鬼畜星探企划",
+   "MAD",
+   "鬼畜",
+   "初音ミク"
+  ],
+  "desc": "原曲：【鏡音リン・初音ミク】ねぇねぇねぇ。 (呐呐呐。)【ピノキオピー】 二创：水花_official ————————",
+  "tier": "hall"
  },
  {
   "bvid": "BV1px41177Rt",
@@ -26468,6 +26814,29 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1hx411c7Mz",
+  "aid": 51517,
+  "title": "【初音ミク】ストロボラスト",
+  "artist": "Arpeggio",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2011,
+  "play": 116304,
+  "duration": "5:16",
+  "cover": "https://i1.hdslb.com/bfs/archive/5d7ad9352c21420c800a2833539b1246e347c391.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "椎名もた",
+   "ストロボラスト",
+   "初音MIKU",
+   "ぽわぽわP"
+  ],
+  "desc": "nm13359285 ぽわぽわP（古河のろ）新曲,是对他自己的「成長日記」补完= =ストロボハローav20483ハロース",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1rEMc6tETs",
   "aid": 116859919663901,
   "title": "【洛天依 徵羽摩柯原创摇滚】所有失去之后",
@@ -26492,29 +26861,6 @@ window.SONGS = [
    "摇滚"
   ],
   "desc": "我好难受 说不出来 好想逃走 所以我写成了歌 一直在兜圈子呢 没有长进呢 好差劲啊 神经病吧 （本作为四季系列《冬》的延",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1hx411c7Mz",
-  "aid": 51517,
-  "title": "【初音ミク】ストロボラスト",
-  "artist": "Arpeggio",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2011,
-  "play": 116279,
-  "duration": "5:16",
-  "cover": "https://i1.hdslb.com/bfs/archive/5d7ad9352c21420c800a2833539b1246e347c391.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "椎名もた",
-   "ストロボラスト",
-   "初音MIKU",
-   "ぽわぽわP"
-  ],
-  "desc": "nm13359285 ぽわぽわP（古河のろ）新曲,是对他自己的「成長日記」补完= =ストロボハローav20483ハロース",
   "tier": "hall"
  },
  {
@@ -26604,7 +26950,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2015,
-  "play": 115478,
+  "play": 115495,
   "duration": "3:25",
   "cover": "https://i0.hdslb.com/bfs/archive/a9e9b4b84f8b360a8960c033f63d84e93a291b1f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -26859,58 +27205,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV16xkkzCEjK",
-  "aid": 117720876057081,
-  "title": "🎶呐呐呐~🎶",
-  "artist": "水花_official",
-  "singers": [
-   "初音ミク",
-   "鏡音リン"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 117713,
-  "duration": "3:27",
-  "cover": "https://i0.hdslb.com/bfs/archive/44c0fa77d8a31ae54043d2d7f20c0f10055ff9fa.jpg@480w_270h_1c.webp",
-  "tags": [
-   "调教",
-   "葱卡贝拉",
-   "ねぇねぇねぇ。",
-   "pjsk",
-   "鬼畜星探企划",
-   "MAD",
-   "鬼畜",
-   "初音ミク"
-  ],
-  "desc": "原曲：【鏡音リン・初音ミク】ねぇねぇねぇ。 (呐呐呐。)【ピノキオピー】 二创：水花_official ————————",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1EhkHzSEEC",
-  "aid": 117725355576157,
-  "title": "【原创音乐】DIE SUKI SIMULATION/ HATSUNE MIKU♡flower",
-  "artist": "hya_music",
-  "singers": [
-   "flower",
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 119020,
-  "duration": "2:37",
-  "cover": "https://i1.hdslb.com/bfs/archive/c1f15ffb6a3eaa6c826ced3b2339177110125149.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日语MV",
-   "VOCALOID原创曲",
-   "原创音乐",
-   "MV",
-   "日本",
-   "VOCALOID"
-  ],
-  "desc": "▶ 可游玩的MV — PLAYABLE MUSIC VIDEO ※ 推荐使用手机游玩。 — Smartphone rec",
-  "tier": "hall"
- },
- {
   "bvid": "BV1FWWR6UEH5",
   "aid": 117603251003171,
   "title": "【乐正绫】《崩坏：星穹铁道》星神★阿哈 EP：「无中生有 Ex Nihilo」",
@@ -26947,7 +27241,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 111951,
+  "play": 111988,
   "duration": "3:17",
   "cover": "https://i2.hdslb.com/bfs/archive/e7fc48258f7e2956d4f6256f5804f15f86ae8189.jpg@480w_270h_1c.webp",
   "tags": [
@@ -26957,6 +27251,53 @@ window.SONGS = [
    "vocaloid"
   ],
   "desc": "原pv：BV1sQwXzLEr1 music：煮ル果実 vocal：flower 重音テト 翻译来自网易云 目前仍在学习",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1a3sZ67EK9",
+  "aid": 117522888133919,
+  "title": "【初音ミク】分かっちゃいないね【MARETU Style Cover】",
+  "artist": "O怪_oou",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 112196,
+  "duration": "7:54",
+  "cover": "https://i0.hdslb.com/bfs/archive/843521bf9a4e042c9f972d03232f606ebc68ba11.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "初音ミク",
+   "分かっちゃいないね",
+   "MARETU Style",
+   "Cover"
+  ],
+  "desc": "本家：BV1JrgA6MEMG - ﾏﾅﾑｼﾞｬﾊﾟﾝ ust：真未 2026.10.30 From Oguai MAR",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1wk846sEP1",
+  "aid": 117143588967799,
+  "title": "『恐怖术曲』我们的纪念日『如有不适 请立即退出』#VOCALOID#初音未来#术立口#恐怖",
+  "artist": "XiaoBaiYang013",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 112017,
+  "duration": "7:7",
+  "cover": "https://i1.hdslb.com/bfs/archive/8dad77fb73ecaabe20b98abacc3d406f9365fae7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "必剪创作",
+   "VOCALOIDCHINA",
+   "初音未来",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "-",
   "tier": "hall"
  },
  {
@@ -27007,29 +27348,6 @@ window.SONGS = [
    "中文VOCALOID"
   ],
   "desc": "【乐正绫AI原创曲】对症下药 策划：陆柒柒 演唱：乐正绫AI 作曲/编曲/混音：海鲜面 作词：邪叫教主、游刃 调教：墨墨",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1a3sZ67EK9",
-  "aid": 117522888133919,
-  "title": "【初音ミク】分かっちゃいないね【MARETU Style Cover】",
-  "artist": "O怪_oou",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 111886,
-  "duration": "7:54",
-  "cover": "https://i0.hdslb.com/bfs/archive/843521bf9a4e042c9f972d03232f606ebc68ba11.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "初音ミク",
-   "分かっちゃいないね",
-   "MARETU Style",
-   "Cover"
-  ],
-  "desc": "本家：BV1JrgA6MEMG - ﾏﾅﾑｼﾞｬﾊﾟﾝ ust：真未 2026.10.30 From Oguai MAR",
   "tier": "hall"
  },
  {
@@ -27135,30 +27453,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1wk846sEP1",
-  "aid": 117143588967799,
-  "title": "『恐怖术曲』我们的纪念日『如有不适 请立即退出』#VOCALOID#初音未来#术立口#恐怖",
-  "artist": "XiaoBaiYang013",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 111594,
-  "duration": "7:7",
-  "cover": "https://i1.hdslb.com/bfs/archive/8dad77fb73ecaabe20b98abacc3d406f9365fae7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "必剪创作",
-   "VOCALOIDCHINA",
-   "初音未来",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "-",
-  "tier": "hall"
- },
- {
   "bvid": "BV1Xz411e7PZ",
   "aid": 201190159,
   "title": "【40mP】ドレミファロンド DO RE MI FA Rondo【初音ミク】",
@@ -27169,7 +27463,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2020,
-  "play": 110390,
+  "play": 110436,
   "duration": "3:21",
   "cover": "https://i1.hdslb.com/bfs/archive/3fc6226240a9fd6537ce497850c53d291b0b93aa.jpg@480w_270h_1c.webp",
   "tags": [
@@ -27180,6 +27474,30 @@ window.SONGS = [
    "ドレミファロンド"
   ],
   "desc": "主唱：初音ミク 作词、作曲：40mP 插画、动画：たま 母带后期处理：xxmadamxx",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1fxkQzvEUn",
+  "aid": 117745035386565,
+  "title": "神の一分零二秒",
+  "artist": "永夜巡回_",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 112828,
+  "duration": "1:2",
+  "cover": "https://i1.hdslb.com/bfs/archive/f3ba75e2ad29065a5465855d236fe0eff51f9034.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音Miku",
+   "YYB",
+   "初音未来",
+   "VOCALOID",
+   "MMD"
+  ],
+  "desc": "懒得输出封面了让系统随便截一张。 Model:YYB Motion: Nabix / Durles / Rellis S",
   "tier": "hall"
  },
  {
@@ -27218,7 +27536,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 109515,
+  "play": 109537,
   "duration": "4:6",
   "cover": "https://i0.hdslb.com/bfs/archive/0b68dbe5ea24c122d04b57762f4bc41617508908.jpg@480w_270h_1c.webp",
   "tags": [
@@ -27379,33 +27697,6 @@ window.SONGS = [
    "初音未来"
   ],
   "desc": "《LEMON》 原唱 | 米津玄师 翻唱 | 初音未来 镜音铃 镜音连 巡音流歌 MEIKO KAITO 洛天依 言和 ",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1RkywztEhb",
-  "aid": 117773170777855,
-  "title": "驱魔描改（全曲）",
-  "artist": "爱玩本玩",
-  "singers": [
-   "初音ミク",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 121022,
-  "duration": "2:26",
-  "cover": "https://i2.hdslb.com/bfs/archive/05b4a2e7479cdcc421ef291e95ef9aeda558595c.jpg@480w_270h_1c.webp",
-  "tags": [
-   "重音テト",
-   "手书",
-   "处刑拍手",
-   "初音ミク",
-   "求与影",
-   "不要相信T氏的话",
-   "术力口",
-   "描改"
-  ],
-  "desc": "-",
   "tier": "hall"
  },
  {
@@ -27603,7 +27894,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 106641,
+  "play": 106674,
   "duration": "2:16",
   "cover": "https://i0.hdslb.com/bfs/archive/19ce76ded0564d0f9a0b7f38c6aa7ba4a2f633d2.jpg@480w_270h_1c.webp",
   "tags": [
@@ -27615,6 +27906,30 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "🍎初次见面！我是来自日本的Chenomio！🍎 📢 Chenomio X https://twitter.com/",
+  "tier": "hall"
+ },
+ {
+  "bvid": "BV1wdj86NEog",
+  "aid": 116788113178955,
+  "title": "处刑鼓掌 Miku版本 - MARETU风格 补帧加4k（作者：Benja el pendejo）如果有侵权，立马删 不是奔着利益而来",
+  "artist": "墨汐VOCAL",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 106603,
+  "duration": "3:22",
+  "cover": "https://i1.hdslb.com/bfs/archive/f9a81c32494d68af9a80e670186dac4da7d595d4.jpg@480w_270h_1c.webp",
+  "tags": [
+   "术力口",
+   "作者",
+   "MARETU",
+   "音乐",
+   "VOCALOID",
+   "初音"
+  ],
+  "desc": "原版：【【本家投稿】处刑鼓掌 / Kasane teto-哔哩哔哩】 https://b23.tv/slaq1Gc 初音",
   "tier": "hall"
  },
  {
@@ -27666,27 +27981,28 @@ window.SONGS = [
   "nico": "sm6529016"
  },
  {
-  "bvid": "BV1wdj86NEog",
-  "aid": 116788113178955,
-  "title": "处刑鼓掌 Miku版本 - MARETU风格 补帧加4k（作者：Benja el pendejo）如果有侵权，立马删 不是奔着利益而来",
-  "artist": "墨汐VOCAL",
+  "bvid": "BV1SHyYBpEwy",
+  "aid": 115462780292228,
+  "title": "いきが詰まる / 初音ミク、重音テトSV",
+  "artist": "佐藤ちなみに",
   "singers": [
-   "初音ミク"
+   "初音ミク",
+   "重音テト"
   ],
   "lang": "ja",
-  "year": 2026,
-  "play": 106461,
-  "duration": "3:22",
-  "cover": "https://i1.hdslb.com/bfs/archive/f9a81c32494d68af9a80e670186dac4da7d595d4.jpg@480w_270h_1c.webp",
+  "source": "bokacore",
+  "year": 2025,
+  "play": 106048,
+  "duration": "2:44",
+  "cover": "https://i2.hdslb.com/bfs/archive/b6849d7b2ea44cabf4bc1ac3585c1efc6fe7ac36.jpg@480w_270h_1c.webp",
   "tags": [
-   "术力口",
-   "作者",
-   "MARETU",
-   "音乐",
-   "VOCALOID",
-   "初音"
+   "娱乐",
+   "情感",
+   "初音ミク",
+   "重音テトSV",
+   "VOCALOID"
   ],
-  "desc": "原版：【【本家投稿】处刑鼓掌 / Kasane teto-哔哩哔哩】 https://b23.tv/slaq1Gc 初音",
+  "desc": "●曲 / 佐藤ちなみに ●歌唱 / 初音ミク、重音テトSV ●動画 / 獅子姫ろみお ・Youtube ⇒@獅子姫ろみお",
   "tier": "hall"
  },
  {
@@ -27711,55 +28027,6 @@ window.SONGS = [
    "赤羽"
   ],
   "desc": "⚠️光敏性癫痫注意⚠️ 我是童话书里的反派，是为真爱铺路的傀儡；是划伤他人的尖刀，是刺向自我的锋锐。感知与痛苦酿出最夺目",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1SHyYBpEwy",
-  "aid": 115462780292228,
-  "title": "いきが詰まる / 初音ミク、重音テトSV",
-  "artist": "佐藤ちなみに",
-  "singers": [
-   "初音ミク",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "source": "bokacore",
-  "year": 2025,
-  "play": 105964,
-  "duration": "2:44",
-  "cover": "https://i2.hdslb.com/bfs/archive/b6849d7b2ea44cabf4bc1ac3585c1efc6fe7ac36.jpg@480w_270h_1c.webp",
-  "tags": [
-   "娱乐",
-   "情感",
-   "初音ミク",
-   "重音テトSV",
-   "VOCALOID"
-  ],
-  "desc": "●曲 / 佐藤ちなみに ●歌唱 / 初音ミク、重音テトSV ●動画 / 獅子姫ろみお ・Youtube ⇒@獅子姫ろみお",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1fxkQzvEUn",
-  "aid": 117745035386565,
-  "title": "神の一分零二秒",
-  "artist": "永夜巡回_",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 110250,
-  "duration": "1:2",
-  "cover": "https://i1.hdslb.com/bfs/archive/f3ba75e2ad29065a5465855d236fe0eff51f9034.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音Miku",
-   "YYB",
-   "初音未来",
-   "VOCALOID",
-   "MMD"
-  ],
-  "desc": "懒得输出封面了让系统随便截一张。 Model:YYB Motion: Nabix / Durles / Rellis S",
   "tier": "hall"
  },
  {
@@ -27911,6 +28178,25 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1UiKz6kEYM",
+  "aid": 116945869348327,
+  "title": "[术力口]（4k/60fps）【重音テト】Oguri Fat(小栗胖）“蛋糕女孩第2关”",
+  "artist": "ASK_Team",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 104348,
+  "duration": "1:33",
+  "cover": "https://i2.hdslb.com/bfs/archive/e3a8c161d787c8a0c690e8a0d148e342ce43babe.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID"
+  ],
+  "desc": "-",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1q72JBvEQG",
   "aid": 115668217236139,
   "title": "【永夜Minus原创曲】《永夜》曾拼命寻找属于自己的天空，未来的自己还好吗？【2025永夜Minus庆祝日24h】",
@@ -27933,25 +28219,6 @@ window.SONGS = [
    "原创音乐"
   ],
   "desc": "夜也曾想成为光，它鼓起勇气，却发现光从未成全。于是夜想追寻光，可满身泥泞的夜，又怎能做到光带来的温暖与希望？于是夜在黎明",
-  "tier": "hall"
- },
- {
-  "bvid": "BV1UiKz6kEYM",
-  "aid": 116945869348327,
-  "title": "[术力口]（4k/60fps）【重音テト】Oguri Fat(小栗胖）“蛋糕女孩第2关”",
-  "artist": "ASK_Team",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 104288,
-  "duration": "1:33",
-  "cover": "https://i2.hdslb.com/bfs/archive/e3a8c161d787c8a0c690e8a0d148e342ce43babe.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID"
-  ],
-  "desc": "-",
   "tier": "hall"
  },
  {
@@ -28156,6 +28423,28 @@ window.SONGS = [
   "tier": "hall"
  },
  {
+  "bvid": "BV1N8Ye64E5E",
+  "aid": 117263227226153,
+  "title": "就黑受着😂😂😂乐子初音未来",
+  "artist": "我推是--初音ミ-Miku",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 102828,
+  "duration": "5:17",
+  "cover": "https://i1.hdslb.com/bfs/archive/e41af975890fbe085f2128ae7ede461276a71ad3.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "啥子初音",
+   "必剪创作"
+  ],
+  "desc": "-",
+  "tier": "hall"
+ },
+ {
   "bvid": "BV1HP411N7mX",
   "aid": 304185920,
   "title": "【洛天依原创】洛天依的小卖部",
@@ -28208,28 +28497,6 @@ window.SONGS = [
   "tier": "hall"
  },
  {
-  "bvid": "BV1N8Ye64E5E",
-  "aid": 117263227226153,
-  "title": "就黑受着😂😂😂乐子初音未来",
-  "artist": "我推是--初音ミ-Miku",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 102530,
-  "duration": "5:17",
-  "cover": "https://i1.hdslb.com/bfs/archive/e41af975890fbe085f2128ae7ede461276a71ad3.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "啥子初音",
-   "必剪创作"
-  ],
-  "desc": "-",
-  "tier": "hall"
- },
- {
   "bvid": "BV139bD6gEny",
   "aid": 117104095268084,
   "title": "年轮蛋糕，但是teto说话漏电，miku说话带电，neru说话没电，合唱时三个音效叠一起",
@@ -28241,7 +28508,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 101661,
+  "play": 101768,
   "duration": "2:21",
   "cover": "https://i2.hdslb.com/bfs/archive/cd6a978172d170935a283afc5d71dde49ebbc23e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -28375,7 +28642,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 99946,
+  "play": 99957,
   "duration": "2:44",
   "cover": "https://i0.hdslb.com/bfs/archive/51b9f10a60022f865a74594014dfcb8612910498.jpg@480w_270h_1c.webp",
   "tags": [
@@ -28427,7 +28694,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 99557,
+  "play": 99604,
   "duration": "3:54",
   "cover": "https://i0.hdslb.com/bfs/archive/1dd31f925f4735486b0076474c2f86268d49fd0e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -28674,6 +28941,32 @@ window.SONGS = [
   "nico": "sm11468381"
  },
  {
+  "bvid": "BV1GEyHz1ECB",
+  "aid": 117664588499426,
+  "title": "【GUMI】我愛メイデン(淑女好逑) - 羽生迷子",
+  "artist": "Heating",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 98006,
+  "duration": "1:23",
+  "cover": "https://i0.hdslb.com/bfs/archive/eb3a1f2095b2d73b6bcf93821972a649ff680325.jpg@480w_270h_1c.webp",
+  "tags": [
+   "淑女好逑",
+   "我愛メイデン",
+   "术立口",
+   "Synthesizer V",
+   "羽生まゐご",
+   "日语歌",
+   "COVER",
+   "GUMI"
+  ],
+  "desc": "本家：BV12q4Zz4E6c PV：BV14D4y1A7mf 翻唱歌姬：GUMI 调校&混音：我 校对：你",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1Nx411479S",
   "aid": 14285207,
   "title": "【巡音ルカ】秋風恋歌【かぐらP】",
@@ -28843,6 +29136,30 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1FDGZzmE1x",
+  "aid": 114446768801930,
+  "title": "【初音ミク】恋色病棟【OSTER project】【中文字幕】",
+  "artist": "你不是说你在沈阳吗",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 94421,
+  "duration": "4:7",
+  "cover": "https://i2.hdslb.com/bfs/archive/4b0180cb46f41db7b127178eeb1d4ad7ba79e5b6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "恋色病棟",
+   "中文字幕",
+   "初音ミク",
+   "VOCALOID",
+   "MIKU",
+   "OSTERproject"
+  ],
+  "desc": "https://www.bilibili.com/video/BV1kb4y1z7fv/?spm_id_from=333",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1rp411o75W",
   "aid": 23825152,
   "title": "【言和心华】偶像Priority2.0【原创曲PV付】",
@@ -28896,30 +29213,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1FDGZzmE1x",
-  "aid": 114446768801930,
-  "title": "【初音ミク】恋色病棟【OSTER project】【中文字幕】",
-  "artist": "你不是说你在沈阳吗",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 94334,
-  "duration": "4:7",
-  "cover": "https://i2.hdslb.com/bfs/archive/4b0180cb46f41db7b127178eeb1d4ad7ba79e5b6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "恋色病棟",
-   "中文字幕",
-   "初音ミク",
-   "VOCALOID",
-   "MIKU",
-   "OSTERproject"
-  ],
-  "desc": "https://www.bilibili.com/video/BV1kb4y1z7fv/?spm_id_from=333",
-  "tier": "novice"
- },
- {
   "bvid": "BV1tLV6zrEJa",
   "aid": 114454872200146,
   "title": "【4K/中文字幕】超级主角/超主人公 ピノキオピー/初音ミク",
@@ -28929,7 +29222,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 93510,
+  "play": 93537,
   "duration": "3:1",
   "cover": "https://i1.hdslb.com/bfs/archive/2b00d6ef36910dd6779cb3f7a0096df54348ed42.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29042,32 +29335,6 @@ window.SONGS = [
   "yt": "YsVmtXmpGEI"
  },
  {
-  "bvid": "BV1GEyHz1ECB",
-  "aid": 117664588499426,
-  "title": "【GUMI】我愛メイデン(淑女好逑) - 羽生迷子",
-  "artist": "Heating",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 96217,
-  "duration": "1:23",
-  "cover": "https://i0.hdslb.com/bfs/archive/eb3a1f2095b2d73b6bcf93821972a649ff680325.jpg@480w_270h_1c.webp",
-  "tags": [
-   "淑女好逑",
-   "我愛メイデン",
-   "术立口",
-   "Synthesizer V",
-   "羽生まゐご",
-   "日语歌",
-   "COVER",
-   "GUMI"
-  ],
-  "desc": "本家：BV12q4Zz4E6c PV：BV14D4y1A7mf 翻唱歌姬：GUMI 调校&混音：我 校对：你",
-  "tier": "novice"
- },
- {
   "bvid": "BV1C44y1e7ig",
   "aid": 976595667,
   "title": "【GUMI】瓦砾之塔【kemu】【中文CC字幕】",
@@ -29100,7 +29367,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2021,
-  "play": 92498,
+  "play": 92504,
   "duration": "4:3",
   "cover": "https://i0.hdslb.com/bfs/archive/04338611bfc3d08471226573ca3a74ccb38dddbc.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29179,7 +29446,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 91860,
+  "play": 91913,
   "duration": "3:10",
   "cover": "https://i2.hdslb.com/bfs/archive/92ecbf7806990cb64a9ee7730ef79a0dc355016f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29255,7 +29522,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 90766,
+  "play": 90791,
   "duration": "4:11",
   "cover": "https://i2.hdslb.com/bfs/archive/dd2179136842820f46757121f62cc35d583f2bb2.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29462,6 +29729,29 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1rpWe6ZEbD",
+  "aid": 117607864737266,
+  "title": "【本家】よるつむぎ (编织夜色) - 初音ミク【MIMI】",
+  "artist": "MIMI_music",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 89927,
+  "duration": "3:14",
+  "cover": "https://i0.hdslb.com/bfs/archive/a132870e203f1f8c0dd0efc9ae812f4d118e3165.jpg@480w_270h_1c.webp",
+  "tags": [
+   "MIMI",
+   "日语",
+   "初音未来",
+   "VOCALOID"
+  ],
+  "desc": "よるつむぎ🌙 寄り添えますように。 Music / MIMI Vocal / 初音ミク illustration / ",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1eQ8i6uEVt",
   "aid": 117132952210946,
   "title": "一首关于强迫症的歌【洛天依原创】",
@@ -29511,29 +29801,6 @@ window.SONGS = [
   "desc": "【初音ミク アニメ】バレちゃった重音テト【アニメ】【コント】 https://youtu.be/TvIyem87FCE?",
   "tier": "novice",
   "yt": "TvIyem87FCE"
- },
- {
-  "bvid": "BV1rpWe6ZEbD",
-  "aid": 117607864737266,
-  "title": "【本家】よるつむぎ (编织夜色) - 初音ミク【MIMI】",
-  "artist": "MIMI_music",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 89564,
-  "duration": "3:14",
-  "cover": "https://i0.hdslb.com/bfs/archive/a132870e203f1f8c0dd0efc9ae812f4d118e3165.jpg@480w_270h_1c.webp",
-  "tags": [
-   "MIMI",
-   "日语",
-   "初音未来",
-   "VOCALOID"
-  ],
-  "desc": "よるつむぎ🌙 寄り添えますように。 Music / MIMI Vocal / 初音ミク illustration / ",
-  "tier": "novice"
  },
  {
   "bvid": "BV1aGyhBDEoE",
@@ -29615,6 +29882,33 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1jokazkEM9",
+  "aid": 117731663814247,
+  "title": "下一个就是你了，T氏",
+  "artist": "明晨awa",
+  "singers": [
+   "初音未来",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 91513,
+  "duration": "1:39",
+  "cover": "https://i1.hdslb.com/bfs/archive/4a91de93392b87b187826750db4c45aca6837362.jpg@480w_270h_1c.webp",
+  "tags": [
+   "不要相信t氏的话",
+   "术力口",
+   "抽象",
+   "空条承太郎",
+   "JOJO的奇妙冒险",
+   "重音テト",
+   "手书",
+   "初音未来"
+  ],
+  "desc": "下一个就是你了",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1kD421W7Wc",
   "aid": 1502758040,
   "title": "the WALL / buzzG feat.初音未來",
@@ -29624,7 +29918,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 88300,
+  "play": 88317,
   "duration": "4:3",
   "cover": "https://i1.hdslb.com/bfs/archive/f6f879ff68a6595b698e59929aa278882a002b10.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29638,6 +29932,30 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1xXyAYgEDF",
+  "aid": 113321084718629,
+  "title": "げんてん/大漠波新 feat. MEIKO",
+  "artist": "初音未来_Crypton",
+  "singers": [
+   "MEIKO"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 88322,
+  "duration": "3:14",
+  "cover": "https://i1.hdslb.com/bfs/archive/356833f438d2869f4b653c5881d4af862254ccf6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "MEIKO",
+   "虚拟歌手",
+   "VOCALOID·UTAU",
+   "MV",
+   "音乐"
+  ],
+  "desc": "MEIKO 20th Anniversary 为了纪念将在11月5日到来的MEIKO20周年 先一步为大家带来由大漠波新",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1UfpAezEcJ",
   "aid": 113080432330642,
   "title": "被自由所困。／初音未来Ver Official MV",
@@ -29648,7 +29966,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 88233,
+  "play": 88268,
   "duration": "6:1",
   "cover": "https://i0.hdslb.com/bfs/archive/27372231a748c6ae44972e938d5237922239b846.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29662,30 +29980,6 @@ window.SONGS = [
    "自由に捕らわれる"
   ],
   "desc": "神绮一织/ カンザキイオリです。 「自由に捕らわれる。」 作詞・作曲・編曲：カンザキイオリ mylist/4526040",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1xXyAYgEDF",
-  "aid": 113321084718629,
-  "title": "げんてん/大漠波新 feat. MEIKO",
-  "artist": "初音未来_Crypton",
-  "singers": [
-   "MEIKO"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 88269,
-  "duration": "3:14",
-  "cover": "https://i1.hdslb.com/bfs/archive/356833f438d2869f4b653c5881d4af862254ccf6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "MEIKO",
-   "虚拟歌手",
-   "VOCALOID·UTAU",
-   "MV",
-   "音乐"
-  ],
-  "desc": "MEIKO 20th Anniversary 为了纪念将在11月5日到来的MEIKO20周年 先一步为大家带来由大漠波新",
   "tier": "novice"
  },
  {
@@ -29712,6 +30006,31 @@ window.SONGS = [
   "nico": "sm43410780"
  },
  {
+  "bvid": "BV1XJ41137iu",
+  "aid": 68361168,
+  "title": "八王子P「Baby Maniacs feat.初音ミク」",
+  "artist": "八王子P_公式",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2019,
+  "play": 88200,
+  "duration": "3:41",
+  "cover": "https://i0.hdslb.com/bfs/archive/f06fa7a35be57df7b91bcb90e32afa2dca53569c.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "MIKU",
+   "初音MIKU",
+   "八王子P",
+   "HATSUNEMIKU",
+   "初音未来"
+  ],
+  "desc": "歌词: 八王子P 组成: q*Left 视频: Wakamura P 模型: Lat式Miku改",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV14s411x7kf",
   "aid": 7033672,
   "title": "【星尘原创】喜欢你的心情【secret mail】(PV付)",
@@ -29732,31 +30051,6 @@ window.SONGS = [
    "星尘"
   ],
   "desc": "人声本家：凯玟桑 av7033714 曲|词|调|PV：黒白君 绘师：包子鲨&amp;洛可&amp;Kuuus 这首歌送",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1XJ41137iu",
-  "aid": 68361168,
-  "title": "八王子P「Baby Maniacs feat.初音ミク」",
-  "artist": "八王子P_公式",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2019,
-  "play": 88150,
-  "duration": "3:41",
-  "cover": "https://i0.hdslb.com/bfs/archive/f06fa7a35be57df7b91bcb90e32afa2dca53569c.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "MIKU",
-   "初音MIKU",
-   "八王子P",
-   "HATSUNEMIKU",
-   "初音未来"
-  ],
-  "desc": "歌词: 八王子P 组成: q*Left 视频: Wakamura P 模型: Lat式Miku改",
   "tier": "novice"
  },
  {
@@ -29823,7 +30117,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 87215,
+  "play": 87227,
   "duration": "2:38",
   "cover": "https://i2.hdslb.com/bfs/archive/6e2654dda3bf43dc6f9071c804cf93e66ef025f7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29849,7 +30143,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 86917,
+  "play": 86956,
   "duration": "6:42",
   "cover": "https://i0.hdslb.com/bfs/archive/190d4f6c23185050a627fd1c355fa4165a8ffc86.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29899,7 +30193,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 86470,
+  "play": 86486,
   "duration": "5:43",
   "cover": "https://i0.hdslb.com/bfs/archive/334c0c0432c088cab2541c80185284ac9051c510.jpg@480w_270h_1c.webp",
   "tags": [
@@ -29938,6 +30232,32 @@ window.SONGS = [
    "Vsinger创作激励计划"
   ],
   "desc": "最近工作太多了。不过也终于把三部曲调完了。之前就是太懒了。突然太多工作。发现可能会没时间做这些。哦。时间来不及了。刚刚才",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1hW421R79G",
+  "aid": 1856075711,
+  "title": "【中文字幕】谎言迷因/嘘ミーム【ピノキオピー】",
+  "artist": "Ryukiva2233-电弧",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 85723,
+  "duration": "3:13",
+  "cover": "https://i0.hdslb.com/bfs/archive/3b79fcf76c1e45cb4785dac58095afb406069d0f.png@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "匹老板",
+   "虚拟歌姬",
+   "中文字幕",
+   "VOCALOID",
+   "谎言迷因",
+   "嘘ミーム",
+   "ピノキオピー"
+  ],
+  "desc": "BV1gt421g7iy/字幕自制 尝试了一下新的风格",
   "tier": "novice"
  },
  {
@@ -29993,32 +30313,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1hW421R79G",
-  "aid": 1856075711,
-  "title": "【中文字幕】谎言迷因/嘘ミーム【ピノキオピー】",
-  "artist": "Ryukiva2233-电弧",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 85714,
-  "duration": "3:13",
-  "cover": "https://i0.hdslb.com/bfs/archive/3b79fcf76c1e45cb4785dac58095afb406069d0f.png@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "匹老板",
-   "虚拟歌姬",
-   "中文字幕",
-   "VOCALOID",
-   "谎言迷因",
-   "嘘ミーム",
-   "ピノキオピー"
-  ],
-  "desc": "BV1gt421g7iy/字幕自制 尝试了一下新的风格",
-  "tier": "novice"
- },
- {
   "bvid": "BV1Px411k77w",
   "aid": 9307327,
   "title": "【言和原创曲】弯弯【乌龟Sui】【Vsinger创作赛】",
@@ -30040,6 +30334,29 @@ window.SONGS = [
    "乌龟Sui"
   ],
   "desc": "曲/pv：乌龟 词/调：纳兰寻风 混：Alien222 绘：御剑酒萧 LOGO：空岛游。“泊了许多日子的梦就模糊地爬上了",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1K9W36uETX",
+  "aid": 117592110923954,
+  "title": "[Miku]Love Options",
+  "artist": "壹士qwq",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 85238,
+  "duration": "3:17",
+  "cover": "https://i0.hdslb.com/bfs/archive/2836f642fda76afcacd6f4eff1171d2f3f31d5f6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "虚拟之声创作计划",
+   "3D·MMD",
+   "mmd",
+   "MMD"
+  ],
+  "desc": "【模型】：在原七海 【动作/镜头】： ~NatsumiSan~ 【场景】SEGA&HarukaSakurai",
   "tier": "novice"
  },
  {
@@ -30068,29 +30385,6 @@ window.SONGS = [
   "desc": "sm22069337 作詞作曲編曲：かいりきベア ■イラスト：かーと ■動画：黒井心 ■キャラクターデザイン：市ノ瀬雪乃",
   "tier": "novice",
   "nico": "sm22069337"
- },
- {
-  "bvid": "BV1K9W36uETX",
-  "aid": 117592110923954,
-  "title": "[Miku]Love Options",
-  "artist": "壹士qwq",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 85115,
-  "duration": "3:17",
-  "cover": "https://i0.hdslb.com/bfs/archive/2836f642fda76afcacd6f4eff1171d2f3f31d5f6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "虚拟之声创作计划",
-   "3D·MMD",
-   "mmd",
-   "MMD"
-  ],
-  "desc": "【模型】：在原七海 【动作/镜头】： ~NatsumiSan~ 【场景】SEGA&HarukaSakurai",
-  "tier": "novice"
  },
  {
   "bvid": "BV1mm4y1B7gP",
@@ -30147,6 +30441,29 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1wKChzQEXA",
+  "aid": 117752450780306,
+  "title": "“100个初音未来病毒能否抵消掉熊猫烧香的勒索”",
+  "artist": "幻想艺术乡",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 85791,
+  "duration": "2:23",
+  "cover": "https://i1.hdslb.com/bfs/archive/6e7d56db182f96094d9a92e02aef3aae721e1457.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID CHINA",
+   "病毒",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "滚木",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1jqpazoEYN",
   "aid": 115223218363366,
   "title": "ロキ (Roki) — 星乃一歌 x 初音未来 | 歌词分配 | 中字",
@@ -30157,7 +30474,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 84583,
+  "play": 84732,
   "duration": "3:48",
   "cover": "https://i1.hdslb.com/bfs/archive/4a65bb6e4b225acc503fdc6ac0502d11cbbafe39.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30303,6 +30620,32 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1LTxC6mEjS",
+  "aid": 117534581851991,
+  "title": "八分钟带你看完重音テト所有26个声库!",
+  "artist": "有关U",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 83982,
+  "duration": "8:56",
+  "cover": "https://i1.hdslb.com/bfs/archive/dd385f96f8c35749f316fefb89cc58ceb603ad34.jpg@480w_270h_1c.webp",
+  "tags": [
+   "术力口",
+   "重音teto",
+   "SV",
+   "虚拟歌姬",
+   "テト",
+   "AI",
+   "小山乃舞世",
+   "科普"
+  ],
+  "desc": "视频使用deepseekv4.1flash辅助生成 总花费905Mtokens(下血本了) 所引用的视频在视频结尾已标出",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1ux411w7jN",
   "aid": 139538,
   "title": "【初音ミク】ストロボライト",
@@ -30363,7 +30706,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2013,
-  "play": 83160,
+  "play": 83181,
   "duration": "4:7",
   "cover": "https://i2.hdslb.com/bfs/archive/1c517e9a12c30c35847ba0970da203918a19eef0.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30389,7 +30732,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 82770,
+  "play": 82778,
   "duration": "6:53",
   "cover": "https://i1.hdslb.com/bfs/archive/c5ac8d0f8d105ca84fc205eb4552cf721b7b5c66.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30493,7 +30836,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 82484,
+  "play": 82504,
   "duration": "3:36",
   "cover": "https://i1.hdslb.com/bfs/archive/06b1b5bdf39a3a2cd829680d04ad51b8ab34643e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30531,32 +30874,6 @@ window.SONGS = [
   "tier": "novice",
   "nico": "sm34734606",
   "yt": "qV6q_87qx3Q"
- },
- {
-  "bvid": "BV1LTxC6mEjS",
-  "aid": 117534581851991,
-  "title": "八分钟带你看完重音テト所有26个声库!",
-  "artist": "有关U",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 83548,
-  "duration": "8:56",
-  "cover": "https://i1.hdslb.com/bfs/archive/dd385f96f8c35749f316fefb89cc58ceb603ad34.jpg@480w_270h_1c.webp",
-  "tags": [
-   "术力口",
-   "重音teto",
-   "SV",
-   "虚拟歌姬",
-   "テト",
-   "AI",
-   "小山乃舞世",
-   "科普"
-  ],
-  "desc": "视频使用deepseekv4.1flash辅助生成 总花费905Mtokens(下血本了) 所引用的视频在视频结尾已标出",
-  "tier": "novice"
  },
  {
   "bvid": "BV1X4421w7eC",
@@ -30608,29 +30925,6 @@ window.SONGS = [
    "洛天依"
   ],
   "desc": "2025成都路展专辑《初心∞》绝赞更新中~敬请期待！ 策划：@洛水返回梵蒂冈 协力：@小茗呼噜噜 作编混:@WOVOP ",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1wKChzQEXA",
-  "aid": 117752450780306,
-  "title": "“100个初音未来病毒能否抵消掉熊猫烧香的勒索”",
-  "artist": "幻想艺术乡",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 84884,
-  "duration": "2:23",
-  "cover": "https://i1.hdslb.com/bfs/archive/6e7d56db182f96094d9a92e02aef3aae721e1457.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID CHINA",
-   "病毒",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "滚木",
   "tier": "novice"
  },
  {
@@ -30699,7 +30993,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 81694,
+  "play": 81740,
   "duration": "3:51",
   "cover": "https://i0.hdslb.com/bfs/archive/e0c62207490577ecaf35c1cd0ec7f1b76766b470.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30765,6 +31059,59 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "词/曲/调/混/绘：我 唱：乐正龙牙v4 KAITO v3 和声：乐正绫/洛天依v5 与其在悬而未决的等待中渐渐腐烂，不",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1vs41167sA",
+  "aid": 6127112,
+  "title": "【初音ミク】背着葱赶来的MIKU【にとぱん】【NicoNico・MikuMiku検定】",
+  "artist": "KitanoNani",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2016,
+  "play": 80644,
+  "duration": "3:44",
+  "cover": "https://i2.hdslb.com/bfs/archive/6a341a101a5001c5073278ae0e9604fc2ab7725d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ミクがネギを背負ってやって来る",
+   "初音ミク",
+   "玩梗",
+   "神作",
+   "VOCALOID",
+   "にとぱん"
+  ],
+  "desc": "sm29554456 這曲子的neta太多了wwwwww有興趣的小夥伴們可以在彈幕/評論裏給大家解釋一下 私は好きにした",
+  "tier": "novice",
+  "nico": "sm29554456"
+ },
+ {
+  "bvid": "BV128CozcEpq",
+  "aid": 117768003263127,
+  "title": "【亚细亚盗搬全流程】裸改！抄袭？红叉？中V是否在饭圈化？！【听牢赫说#03 上】",
+  "artist": "陈年牢赫",
+  "singers": [
+   "洛天依",
+   "乐正绫",
+   "言和"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 80449,
+  "duration": "3:0",
+  "cover": "https://i0.hdslb.com/bfs/archive/4bb0fdc4e8a14591aba0df3380c66cc12282f7b0.jpg@480w_270h_1c.webp",
+  "tags": [
+   "乐正绫",
+   "言和",
+   "洛天依",
+   "洛天依演唱红叉事件",
+   "人是猫",
+   "张卡斯",
+   "恶意改编",
+   "Vsinger创作激励计划"
+  ],
+  "desc": "亚细亚老师我爱您呐！只希望您别抄袭，我真的很喜欢你的音乐风格！",
   "tier": "novice"
  },
  {
@@ -30834,7 +31181,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 79960,
+  "play": 79966,
   "duration": "4:3",
   "cover": "https://i0.hdslb.com/bfs/archive/50da89e1836c4e5d9acf5903b2bf2cf6967e8e59.jpg@480w_270h_1c.webp",
   "tags": [
@@ -30850,6 +31197,31 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV19Se7zrErg",
+  "aid": 115081954201681,
+  "title": "【内緒のピアス/可不】プロポーズ(求婚)(自制中文字幕)",
+  "artist": "MAKE_蒼",
+  "singers": [
+   "可不"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 80090,
+  "duration": "3:54",
+  "cover": "https://i1.hdslb.com/bfs/archive/91b5d885ece376d7fea0215b66e37a5b07b5859a.jpg@480w_270h_1c.webp",
+  "tags": [
+   "中文字幕",
+   "プロポーズ",
+   "VOCALOID",
+   "MV",
+   "术力口",
+   "内緒のピアス",
+   "可不"
+  ],
+  "desc": "我在鸽视频取的了114514天的好成绩(bushi) 这次工作量排第二 短期内可能停更 若有错误，欢迎指正，只是未必能改",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1CG4y1A7pB",
   "aid": 820205434,
   "title": "【洛天依AI】你先别急 feat.初音ミク",
@@ -30860,7 +31232,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 79788,
+  "play": 79792,
   "duration": "1:13",
   "cover": "https://i2.hdslb.com/bfs/archive/f22fe90ed3fcbcd28ad314c4411e7e71dfd0dfdc.png@480w_270h_1c.webp",
   "tags": [
@@ -30949,31 +31321,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV19Se7zrErg",
-  "aid": 115081954201681,
-  "title": "【内緒のピアス/可不】プロポーズ(求婚)(自制中文字幕)",
-  "artist": "MAKE_蒼",
-  "singers": [
-   "可不"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 79850,
-  "duration": "3:54",
-  "cover": "https://i1.hdslb.com/bfs/archive/91b5d885ece376d7fea0215b66e37a5b07b5859a.jpg@480w_270h_1c.webp",
-  "tags": [
-   "中文字幕",
-   "プロポーズ",
-   "VOCALOID",
-   "MV",
-   "术力口",
-   "内緒のピアス",
-   "可不"
-  ],
-  "desc": "我在鸽视频取的了114514天的好成绩(bushi) 这次工作量排第二 短期内可能停更 若有错误，欢迎指正，只是未必能改",
-  "tier": "novice"
- },
- {
   "bvid": "BV1BW411Y7Dk",
   "aid": 17012540,
   "title": "【原创】初音未来 V4C 中文歌《粒子物语》【初音ミク】",
@@ -30984,7 +31331,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 79374,
+  "play": 79384,
   "duration": "3:52",
   "cover": "https://i2.hdslb.com/bfs/archive/3a5318104ad9a009f555e2865bc2c5bb5020b24d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31096,7 +31443,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 78589,
+  "play": 78593,
   "duration": "4:12",
   "cover": "https://i1.hdslb.com/bfs/archive/d9e52ebb74723d08cdf18257b2a8834d9da9d196.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31168,7 +31515,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 78276,
+  "play": 78294,
   "duration": "4:33",
   "cover": "https://i2.hdslb.com/bfs/archive/136deee5dad57cac7afb6bc714c9f6f2a8f75de1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31177,33 +31524,6 @@ window.SONGS = [
    "Neru",
    "镜音连"
   ],
-  "tier": "novice"
- },
- {
-  "bvid": "BV1jokazkEM9",
-  "aid": 117731663814247,
-  "title": "下一个就是你了，T氏",
-  "artist": "明晨awa",
-  "singers": [
-   "初音未来",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 88311,
-  "duration": "1:39",
-  "cover": "https://i1.hdslb.com/bfs/archive/4a91de93392b87b187826750db4c45aca6837362.jpg@480w_270h_1c.webp",
-  "tags": [
-   "不要相信t氏的话",
-   "术力口",
-   "抽象",
-   "空条承太郎",
-   "JOJO的奇妙冒险",
-   "重音テト",
-   "手书",
-   "初音未来"
-  ],
-  "desc": "下一个就是你了",
   "tier": "novice"
  },
  {
@@ -31307,6 +31627,28 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1Qf421q7RA",
+  "aid": 1206316294,
+  "title": "【初音ミク】Postscript（附言）【Orangestar】",
+  "artist": "阿赫official",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 77023,
+  "duration": "3:33",
+  "cover": "https://i0.hdslb.com/bfs/archive/82f9bcdc7a8f03c2d6d5055d0216c8be64382736.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "VOCALOID",
+   "Orangestar"
+  ],
+  "desc": "https://youtu.be/gG3hOMn2zas 追伸 Music & Lyrics - Orangestar ",
+  "tier": "novice",
+  "yt": "gG3hOMn2zas"
+ },
+ {
   "bvid": "BV18s41197PD",
   "aid": 3927062,
   "title": "【乐正绫】乱舞苍穹【古风原创PV付】",
@@ -31368,7 +31710,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 76738,
+  "play": 76757,
   "duration": "3:17",
   "cover": "https://i0.hdslb.com/bfs/archive/53cc367b567de5ffc342adb3212787a99f633941.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31451,6 +31793,31 @@ window.SONGS = [
    "VOCALOID CHINA"
   ],
   "desc": "作词 : 白居易 作曲 : 徒有琴 编曲 : 徒有琴 和音 : 奇然/沈谧仁 和声编唱 : 徒有琴 琵琶 : 远坂麦芽 ",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1XhyNzaEiR",
+  "aid": 117773808180796,
+  "title": "【官方投稿】バースデイズ / 初音ミク・重音テト【MV】",
+  "artist": "hiroki_official",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 76442,
+  "duration": "3:34",
+  "cover": "https://i2.hdslb.com/bfs/archive/52a0a697a58f1c8e8b14559b80fdb8d43ba7255a.jpg@480w_270h_1c.webp",
+  "tags": [
+   "官方",
+   "VOCALOID",
+   "初音ミク",
+   "正式",
+   "ボーカロイド",
+   "テト"
+  ],
+  "desc": "▶︎ Credit ◀︎ Vocal : Hatsune Miku , Kasane Teto Music & Lyri",
   "tier": "novice"
  },
  {
@@ -31567,7 +31934,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2009,
-  "play": 75062,
+  "play": 75072,
   "duration": "4:28",
   "cover": "https://i2.hdslb.com/bfs/archive/7645359f77cb9a7067cbd782490c0b5f36757299.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31606,6 +31973,32 @@ window.SONGS = [
   "desc": "https://youtu.be/2D8ZobTkO4I?si=TdTf7IVIq2jvOzyz 可搬运 详情请看个人签",
   "tier": "novice",
   "yt": "2D8ZobTkO4I"
+ },
+ {
+  "bvid": "BV1MT4y1U7c4",
+  "aid": 937212231,
+  "title": "【かいりきベア】 -「心之谬论」- ピノキオピー Remix feat. 初音ミク",
+  "artist": "最爱年糕awa",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 74587,
+  "duration": "3:49",
+  "cover": "https://i0.hdslb.com/bfs/archive/8738e5628dafe67d622b3df8cd34b878282f28c5.jpg@480w_270h_1c.webp",
+  "tags": [
+   "心之谬论",
+   "ピノキオピー",
+   "remix",
+   "初音MIKU",
+   "かいりきベア",
+   "VOCALOID",
+   "怪力熊",
+   "打卡挑战"
+  ],
+  "desc": "かいりきベア Venomer Album 作词 作曲：かいりきベア Twitter @kairiki_bear REMI",
+  "tier": "novice"
  },
  {
   "bvid": "BV18x411K7bY",
@@ -31661,32 +32054,6 @@ window.SONGS = [
   "nico": "sm41188307"
  },
  {
-  "bvid": "BV1MT4y1U7c4",
-  "aid": 937212231,
-  "title": "【かいりきベア】 -「心之谬论」- ピノキオピー Remix feat. 初音ミク",
-  "artist": "最爱年糕awa",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 74564,
-  "duration": "3:49",
-  "cover": "https://i0.hdslb.com/bfs/archive/8738e5628dafe67d622b3df8cd34b878282f28c5.jpg@480w_270h_1c.webp",
-  "tags": [
-   "心之谬论",
-   "ピノキオピー",
-   "remix",
-   "初音MIKU",
-   "かいりきベア",
-   "VOCALOID",
-   "怪力熊",
-   "打卡挑战"
-  ],
-  "desc": "かいりきベア Venomer Album 作词 作曲：かいりきベア Twitter @kairiki_bear REMI",
-  "tier": "novice"
- },
- {
   "bvid": "BV15x41147AJ",
   "aid": 14314626,
   "title": "【初音未来V4X】初心【原创曲pv付】",
@@ -31697,7 +32064,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 74421,
+  "play": 74425,
   "duration": "4:8",
   "cover": "https://i2.hdslb.com/bfs/archive/5d641228914a971bab52ced2049b1df9d3a9c755.jpg@480w_270h_1c.webp",
   "tags": [
@@ -31814,6 +32181,30 @@ window.SONGS = [
   ],
   "desc": "一首仿八十年代的流行jazz，人声本家：BV12W41187ia 【音频/伴奏之后将发布于我的音乐主页，非商用二创授权开",
   "tier": "novice"
+ },
+ {
+  "bvid": "BV1ku411y7EA",
+  "aid": 510861048,
+  "title": "【KAITO】「つけるよ。」【すけっちP】",
+  "artist": "十分适合夏季穿",
+  "singers": [
+   "KAITO"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 73822,
+  "duration": "3:57",
+  "cover": "https://i0.hdslb.com/bfs/archive/9ab5782fac83aeea307cbbc4d5faac97be352225.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID殿堂入り",
+   "つけるよ",
+   "KAITO",
+   "KAITOオリジナル曲",
+   "すけっちP"
+  ],
+  "desc": "sm10028665 2010/3/14 21:16 投稿 ＼生はダメ！ゼッタイ！／ Remixしました→sm10584",
+  "tier": "novice",
+  "nico": "sm10028665"
  },
  {
   "bvid": "BV1RZW26pEJo",
@@ -31951,7 +32342,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 72820,
+  "play": 72822,
   "duration": "1:39",
   "cover": "https://i0.hdslb.com/bfs/archive/5af8e356a9e9068afb48c8ababe1aecbf75a51ab.jpg@480w_270h_1c.webp",
   "tags": [
@@ -32115,6 +32506,54 @@ window.SONGS = [
   "nico": "sm40386723"
  },
  {
+  "bvid": "BV1rM4W6uEnh",
+  "aid": 117577900689749,
+  "title": "【本家投稿】吸血失败！特特古拉 / 重音teto & 初音未来",
+  "artist": "shibahime_官方",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 71906,
+  "duration": "1:44",
+  "cover": "https://i2.hdslb.com/bfs/archive/31db6bbcbd0e558909a83dd8299ab7ccf6282b02.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "初音ミク",
+   "shibahime",
+   "术力口",
+   "重音teto",
+   "ボカロ"
+  ],
+  "desc": "Music.lyrics.video. shibahime 本作品部分插画及动画素材使用AI生成，并进行了后期编辑。 X",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV16Z2yB5E1c",
+  "aid": 115683971041566,
+  "title": "【HANAMUSUBI】／Flower＆重音TETOSV",
+  "artist": "栗山夕璃",
+  "singers": [
+   "flower"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 71319,
+  "duration": "2:47",
+  "cover": "https://i2.hdslb.com/bfs/archive/a0a6dea3acd0784ff1d60f7a2f3b57e8ed60cd83.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "重音teto",
+   "重音",
+   "TETO",
+   "flower"
+  ],
+  "desc": "MAIN VOCAL&CHORUS：Flower＆重音TETOSV 我創作了一首清新的歌曲。希望你們喜歡。 （爽やかな曲",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1Ux411c7hT",
   "aid": 75516,
   "title": "[Repost]【初音ミク】 白い雪のプリンセスは【のぼる↑】",
@@ -32162,54 +32601,6 @@ window.SONGS = [
   "tier": "novice",
   "nico": "sm22478953",
   "yt": "lijCE72dYRs"
- },
- {
-  "bvid": "BV16Z2yB5E1c",
-  "aid": 115683971041566,
-  "title": "【HANAMUSUBI】／Flower＆重音TETOSV",
-  "artist": "栗山夕璃",
-  "singers": [
-   "flower"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 71233,
-  "duration": "2:47",
-  "cover": "https://i2.hdslb.com/bfs/archive/a0a6dea3acd0784ff1d60f7a2f3b57e8ed60cd83.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "重音teto",
-   "重音",
-   "TETO",
-   "flower"
-  ],
-  "desc": "MAIN VOCAL&CHORUS：Flower＆重音TETOSV 我創作了一首清新的歌曲。希望你們喜歡。 （爽やかな曲",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1rM4W6uEnh",
-  "aid": 117577900689749,
-  "title": "【本家投稿】吸血失败！特特古拉 / 重音teto & 初音未来",
-  "artist": "shibahime_官方",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 71684,
-  "duration": "1:44",
-  "cover": "https://i2.hdslb.com/bfs/archive/31db6bbcbd0e558909a83dd8299ab7ccf6282b02.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "初音ミク",
-   "shibahime",
-   "术力口",
-   "重音teto",
-   "ボカロ"
-  ],
-  "desc": "Music.lyrics.video. shibahime 本作品部分插画及动画素材使用AI生成，并进行了后期编辑。 X",
-  "tier": "novice"
  },
  {
   "bvid": "BV1gx411k7qX",
@@ -32493,6 +32884,28 @@ window.SONGS = [
   "yt": "CMyEpVgm0VQ"
  },
  {
+  "bvid": "BV1iquozoEFD",
+  "aid": 114879872766798,
+  "title": "初音未来兔子洞cos",
+  "artist": "某猴烧酒环彩羽",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 68634,
+  "duration": "2:48",
+  "cover": "https://i2.hdslb.com/bfs/archive/b18ebfd6a2a7a9228c39ce290c8d94c132f0080d.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "二次元",
+   "Cosplay"
+  ],
+  "desc": "-",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1g1BuYmEk6",
   "aid": 113646294271602,
   "title": "【全弹幕】ilem洛天依，言和《普通DISCO》",
@@ -32517,6 +32930,30 @@ window.SONGS = [
    "ilem"
   ],
   "desc": "av2129461 2015/3/21→2024/12/13 播放量2133.7万 弹幕载入量25.6万 当年很火的魔性",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV17ZtCz6EH4",
+  "aid": 114990803590403,
+  "title": "哦哟哟哟！！！0707011 つみ式MIKU Helicopter 竖屏",
+  "artist": "账号已注销",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 68382,
+  "duration": "3:44",
+  "cover": "https://i1.hdslb.com/bfs/archive/5641a51b6b7be5f5db46c4fa42062b371410b2bf.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "宅舞",
+   "轻舞蹈竖屏激励计划",
+   "MMD",
+   "初音ミク",
+   "舞蹈翻跳"
+  ],
+  "desc": "つみ式MIKU モデル製作：つみだんご 音乐：CLC 'Helicopter' 动作：LadieAlien 软件：MMD",
   "tier": "novice"
  },
  {
@@ -32620,30 +33057,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV17ZtCz6EH4",
-  "aid": 114990803590403,
-  "title": "哦哟哟哟！！！0707011 つみ式MIKU Helicopter 竖屏",
-  "artist": "账号已注销",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 68084,
-  "duration": "3:44",
-  "cover": "https://i1.hdslb.com/bfs/archive/5641a51b6b7be5f5db46c4fa42062b371410b2bf.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "宅舞",
-   "轻舞蹈竖屏激励计划",
-   "MMD",
-   "初音ミク",
-   "舞蹈翻跳"
-  ],
-  "desc": "つみ式MIKU モデル製作：つみだんご 音乐：CLC 'Helicopter' 动作：LadieAlien 软件：MMD",
-  "tier": "novice"
- },
- {
   "bvid": "BV1bY411w7rm",
   "aid": 256140453,
   "title": "阿绫不要",
@@ -32665,28 +33078,6 @@ window.SONGS = [
    "乐正绫"
   ],
   "desc": "阿绫不要（×） 阿绫我要（√） 纯属整烂活 当我出远门不在家时，我也不清楚我不在家的时候我的老婆们在干神么。但是看得出来",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1iquozoEFD",
-  "aid": 114879872766798,
-  "title": "初音未来兔子洞cos",
-  "artist": "某猴烧酒环彩羽",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 68273,
-  "duration": "2:48",
-  "cover": "https://i2.hdslb.com/bfs/archive/b18ebfd6a2a7a9228c39ce290c8d94c132f0080d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "二次元",
-   "Cosplay"
-  ],
-  "desc": "-",
   "tier": "novice"
  },
  {
@@ -32743,30 +33134,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1m3GRz2Epa",
-  "aid": 114425545628848,
-  "title": "ナユタン星人 - アトミック恋心/Atomic恋心 (ft.初音未来) OFFICIAL MUSIC VIDEO【用Vocaloid记住初中化学】",
-  "artist": "ナユタン星人_官方",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 66668,
-  "duration": "3:45",
-  "cover": "https://i2.hdslb.com/bfs/archive/0ef3c941423755dd4c6116110b7ac2ee47425116.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "初音ミク",
-   "ナユタン星人",
-   "日语MV",
-   "日语"
-  ],
-  "desc": "我是官方！！！！！！！！！！！！！！！！ 用Vocaloid记住的参考书 中学理科「原子・分子和化学变化」的曲子。 音乐",
-  "tier": "novice"
- },
- {
   "bvid": "BV1dQsN6gE3w",
   "aid": 117626789627059,
   "title": "【拟声词挑战】“初音 ”",
@@ -32777,7 +33144,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 66901,
+  "play": 67175,
   "duration": "3:12",
   "cover": "https://i2.hdslb.com/bfs/archive/a5a3c7b428fc5ce024e8ffc06bede3c3a22bdf10.jpg@480w_270h_1c.webp",
   "tags": [
@@ -32790,6 +33157,30 @@ window.SONGS = [
    "初音ミク"
   ],
   "desc": "推特制作：mintosanDragon （视频已授权）",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1m3GRz2Epa",
+  "aid": 114425545628848,
+  "title": "ナユタン星人 - アトミック恋心/Atomic恋心 (ft.初音未来) OFFICIAL MUSIC VIDEO【用Vocaloid记住初中化学】",
+  "artist": "ナユタン星人_官方",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 66686,
+  "duration": "3:45",
+  "cover": "https://i2.hdslb.com/bfs/archive/0ef3c941423755dd4c6116110b7ac2ee47425116.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "初音ミク",
+   "ナユタン星人",
+   "日语MV",
+   "日语"
+  ],
+  "desc": "我是官方！！！！！！！！！！！！！！！！ 用Vocaloid记住的参考书 中学理科「原子・分子和化学变化」的曲子。 音乐",
   "tier": "novice"
  },
  {
@@ -32867,6 +33258,27 @@ window.SONGS = [
   "desc": "sm21390666 music & lyric：papiyon、illustration : Nidy-2D 《Bla",
   "tier": "novice",
   "nico": "sm21390666"
+ },
+ {
+  "bvid": "BV1uKsM6BE98",
+  "aid": 117629339634186,
+  "title": "先生这得挨不少电",
+  "artist": "メロリヤ",
+  "singers": [
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 66466,
+  "duration": "3:27",
+  "cover": "https://i0.hdslb.com/bfs/archive/fa00b88c706ed5815b7232bd9bef781137f5115f.jpg@480w_270h_1c.webp",
+  "tags": [
+   "镜音连",
+   "正太",
+   "术力口"
+  ],
+  "desc": "太激动了手一直抖orz 大概是初中的时候在b站看过shake it的视频当时超级喜欢没想到这次能亲眼看到(；ω；)",
+  "tier": "novice"
  },
  {
   "bvid": "BV1xC411a7zb",
@@ -33003,7 +33415,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 65233,
+  "play": 65236,
   "duration": "2:59",
   "cover": "https://i0.hdslb.com/bfs/archive/746947ad25e0d360974c21c2820be3c1412306b8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33017,27 +33429,6 @@ window.SONGS = [
    "音乐"
   ],
   "desc": "作品类型: 原创曲 调教: Digger 作词: 大铭 作曲: MusikM 编曲/混音: Jun Kuroda 曲绘:",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1uKsM6BE98",
-  "aid": 117629339634186,
-  "title": "先生这得挨不少电",
-  "artist": "メロリヤ",
-  "singers": [
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 65985,
-  "duration": "3:27",
-  "cover": "https://i0.hdslb.com/bfs/archive/fa00b88c706ed5815b7232bd9bef781137f5115f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "镜音连",
-   "正太",
-   "术力口"
-  ],
-  "desc": "太激动了手一直抖orz 大概是初中的时候在b站看过shake it的视频当时超级喜欢没想到这次能亲眼看到(；ω；)",
   "tier": "novice"
  },
  {
@@ -33092,6 +33483,34 @@ window.SONGS = [
   "yt": "bHRwuFLw3B8"
  },
  {
+  "bvid": "BV1HJu1zzEW1",
+  "aid": 114874067716333,
+  "title": "【p主百科022】昔日的连废头目ギガｐ 十年后的商曲之王Giga ギガｐ Giga",
+  "artist": "术力口星水怪",
+  "singers": [
+   "初音ミク",
+   "镜音铃",
+   "镜音连"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 64462,
+  "duration": "3:48",
+  "cover": "https://i0.hdslb.com/bfs/archive/f4e67c67fda368bf778cf18ee912e335049c65d8.jpg@480w_270h_1c.webp",
+  "tags": [
+   "giga",
+   "乐评盘点",
+   "初音ミク",
+   "镜音连",
+   "Giga",
+   "ギガp",
+   "镜音铃",
+   "音乐分享官"
+  ],
+  "desc": "懒得写素材了 反正就几个wiki到处转找资料：atwiki 萌百 fandom 维基百科",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1X7cUeUErk",
   "aid": 113821649735990,
   "title": "【4K60/CC中字】〔手書き〕絵本『人柱アリス（人柱爱丽丝）』のPVらしきもの（完成）",
@@ -33123,34 +33542,6 @@ window.SONGS = [
   "nico": "sm5483070"
  },
  {
-  "bvid": "BV1HJu1zzEW1",
-  "aid": 114874067716333,
-  "title": "【p主百科022】昔日的连废头目ギガｐ 十年后的商曲之王Giga ギガｐ Giga",
-  "artist": "术力口星水怪",
-  "singers": [
-   "初音ミク",
-   "镜音铃",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 64442,
-  "duration": "3:48",
-  "cover": "https://i0.hdslb.com/bfs/archive/f4e67c67fda368bf778cf18ee912e335049c65d8.jpg@480w_270h_1c.webp",
-  "tags": [
-   "giga",
-   "乐评盘点",
-   "初音ミク",
-   "镜音连",
-   "Giga",
-   "ギガp",
-   "镜音铃",
-   "音乐分享官"
-  ],
-  "desc": "懒得写素材了 反正就几个wiki到处转找资料：atwiki 萌百 fandom 维基百科",
-  "tier": "novice"
- },
- {
   "bvid": "BV1qc411X7yw",
   "aid": 280834563,
   "title": "【Q画质4K/杜比音效】Baby Maniacs -Eight Mix- 2016魔法未来",
@@ -33161,7 +33552,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 64341,
+  "play": 64368,
   "duration": "8:36",
   "cover": "https://i0.hdslb.com/bfs/archive/4a29bd1204294efcc5fdec8b876eb20a107a7152.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33188,7 +33579,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 64125,
+  "play": 64240,
   "duration": "2:43",
   "cover": "https://i1.hdslb.com/bfs/archive/04686d85e88e91883f46f9e539e35c388b6cbead.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33215,7 +33606,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 63968,
+  "play": 63983,
   "duration": "3:51",
   "cover": "https://i2.hdslb.com/bfs/archive/e07a3edafe07058748c155aa336cd17534cf04c4.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33341,7 +33732,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 63299,
+  "play": 63334,
   "duration": "6:44",
   "cover": "https://i1.hdslb.com/bfs/archive/7d18b551cd6173df6df299b6273730d4dd3b2da8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33369,7 +33760,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 63126,
+  "play": 63169,
   "duration": "4:57",
   "cover": "https://i0.hdslb.com/bfs/archive/04f132b1c305e7fb41124aafbbe6d83f7e3153c7.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33446,7 +33837,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 62657,
+  "play": 62660,
   "duration": "2:8",
   "cover": "https://i2.hdslb.com/bfs/archive/2d44139748e30fb7f32da5083eb920a7ee450e0e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -33750,6 +34141,32 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV12SkuYUEBE",
+  "aid": 113678858850779,
+  "title": "【中文字幕】転生林檎/转生苹果 feat.初音ミク 【ピノキオピー -】",
+  "artist": "枫辰114514",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 60593,
+  "duration": "3:55",
+  "cover": "https://i0.hdslb.com/bfs/archive/44a5340bc679e318046f1d020e650f955005b33e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ピノキオピー -",
+   "転生林檎",
+   "ピノキオピー",
+   "VOCALOID",
+   "中文字幕",
+   "初音ミク",
+   "转生苹果",
+   "术力口"
+  ],
+  "desc": "BV1EY4y1V71F 原作品：版权归『ピノキオピー -』及版权方所有 本翻译：由@枫辰114514 制作，采用〖CC",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1Qx411c7ue",
   "aid": 114736,
   "title": "【初音ミク】ミラクルペイント【OSTER】",
@@ -33770,32 +34187,6 @@ window.SONGS = [
   "desc": "sm1588476 因为看到猴子出曲子 那么名曲补完一下 貌似没搜到",
   "tier": "novice",
   "nico": "sm1588476"
- },
- {
-  "bvid": "BV12SkuYUEBE",
-  "aid": 113678858850779,
-  "title": "【中文字幕】転生林檎/转生苹果 feat.初音ミク 【ピノキオピー -】",
-  "artist": "枫辰114514",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 60554,
-  "duration": "3:55",
-  "cover": "https://i0.hdslb.com/bfs/archive/44a5340bc679e318046f1d020e650f955005b33e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ピノキオピー -",
-   "転生林檎",
-   "ピノキオピー",
-   "VOCALOID",
-   "中文字幕",
-   "初音ミク",
-   "转生苹果",
-   "术力口"
-  ],
-  "desc": "BV1EY4y1V71F 原作品：版权归『ピノキオピー -』及版权方所有 本翻译：由@枫辰114514 制作，采用〖CC",
-  "tier": "novice"
  },
  {
   "bvid": "BV1WN411U76r",
@@ -33904,7 +34295,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 59819,
+  "play": 59883,
   "duration": "2:31",
   "cover": "https://i1.hdslb.com/bfs/archive/e1c9efd7f49f0b2cb237993b21592f33c498aa4e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -34009,7 +34400,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2018,
-  "play": 59354,
+  "play": 59367,
   "duration": "3:55",
   "cover": "https://i2.hdslb.com/bfs/archive/c4c45b6df6ecde2ec1d5febafeb961343cfcdd5e.jpg@480w_270h_1c.webp",
   "tags": [
@@ -34023,6 +34414,29 @@ window.SONGS = [
    "初音未来"
   ],
   "desc": "作词：胧 作曲：胧 编曲：胧 调教：胧 曲绘：短联 PV：野生蓝 11周年生快！各位staff辛苦啦（PV和曲绘都超级美",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1RN836eEZi",
+  "aid": 117117265582212,
+  "title": "兵法之心 (THE HEART OF WAR) // Kasane Teto 重音テトVS Yi Xi 奕夕【SynthV Original】",
+  "artist": "worzyP",
+  "singers": [
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 59319,
+  "duration": "3:5",
+  "cover": "https://i2.hdslb.com/bfs/archive/16c956df8d40b8329ad634e7c5bb686f8f12c58e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "奕夕",
+   "Yi Xi",
+   "Synthesizer V",
+   "Kasane Teto",
+   "重音teto"
+  ],
+  "desc": "大家好，我们是音乐家的worzyP和艺术家的largeonions！因为这首歌跟孙子兵法、三国演义 （诸葛亮，司马懿）、",
   "tier": "novice"
  },
  {
@@ -34077,29 +34491,6 @@ window.SONGS = [
   "desc": "sm20377698 ミカグラ学园組曲第二幕——演剧部・赤間遊兎的曲子。Music、Words：Last Note.；G",
   "tier": "novice",
   "nico": "sm20377698"
- },
- {
-  "bvid": "BV1RN836eEZi",
-  "aid": 117117265582212,
-  "title": "兵法之心 (THE HEART OF WAR) // Kasane Teto 重音テトVS Yi Xi 奕夕【SynthV Original】",
-  "artist": "worzyP",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 59199,
-  "duration": "3:5",
-  "cover": "https://i2.hdslb.com/bfs/archive/16c956df8d40b8329ad634e7c5bb686f8f12c58e.jpg@480w_270h_1c.webp",
-  "tags": [
-   "奕夕",
-   "Yi Xi",
-   "Synthesizer V",
-   "Kasane Teto",
-   "重音teto"
-  ],
-  "desc": "大家好，我们是音乐家的worzyP和艺术家的largeonions！因为这首歌跟孙子兵法、三国演义 （诸葛亮，司马懿）、",
-  "tier": "novice"
  },
  {
   "bvid": "BV1AKUnBSEKc",
@@ -34405,6 +34796,34 @@ window.SONGS = [
   "lang": "zh"
  },
  {
+  "bvid": "BV1TSgQzTE23",
+  "aid": 114778320143818,
+  "title": "【PJD mega39's+PV】magnet【初音ミク：痴情之蝶/巡音ルカ：禁忌之花】",
+  "artist": "是幻想喵",
+  "singers": [
+   "初音ミク",
+   "初音未来",
+   "巡音ルカ",
+   "巡音流歌"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 57417,
+  "duration": "3:0",
+  "cover": "https://i2.hdslb.com/bfs/archive/6ee91797dd18508d646477bc1c08744d0db1cafb.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音未来",
+   "VOCALOID",
+   "初音ミク",
+   "巡音ルカ",
+   "鱼葱",
+   "巡音流歌",
+   "歌姬计划"
+  ],
+  "desc": "思考了半天要不要传这个pv（因为油管上有mod作者发的演示视频）最后想着自己看着方便还是发了x视频太占内存了🏳️蝴蝶耳",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1wJhszvEbT",
   "aid": 114955336554876,
   "title": "【洛天依】我愛メイデン - 羽生まゐご【しみら】",
@@ -34434,34 +34853,6 @@ window.SONGS = [
   "yt": "piJKB--8Rs8"
  },
  {
-  "bvid": "BV1TSgQzTE23",
-  "aid": 114778320143818,
-  "title": "【PJD mega39's+PV】magnet【初音ミク：痴情之蝶/巡音ルカ：禁忌之花】",
-  "artist": "是幻想喵",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "巡音ルカ",
-   "巡音流歌"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 57324,
-  "duration": "3:0",
-  "cover": "https://i2.hdslb.com/bfs/archive/6ee91797dd18508d646477bc1c08744d0db1cafb.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音未来",
-   "VOCALOID",
-   "初音ミク",
-   "巡音ルカ",
-   "鱼葱",
-   "巡音流歌",
-   "歌姬计划"
-  ],
-  "desc": "思考了半天要不要传这个pv（因为油管上有mod作者发的演示视频）最后想着自己看着方便还是发了x视频太占内存了🏳️蝴蝶耳",
-  "tier": "novice"
- },
- {
   "bvid": "BV1xx411c7H1",
   "aid": 3057,
   "title": "RIP=RELEASE【巡音ルカ】",
@@ -34486,6 +34877,32 @@ window.SONGS = [
   "desc": "sm5992615 LUKA刚发售时的良曲之一",
   "tier": "novice",
   "nico": "sm5992615"
+ },
+ {
+  "bvid": "BV1WSgp6eEZQ",
+  "aid": 117087754330077,
+  "title": "オッホ愛[四人合唱](重投)",
+  "artist": "YUI本人",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 57214,
+  "duration": "2:35",
+  "cover": "https://i2.hdslb.com/bfs/archive/0384f53cecbe3f01bcd267720c575c2b0bfa9573.jpg@480w_270h_1c.webp",
+  "tags": [
+   "亚北音留",
+   "LOL",
+   "初音未来",
+   "pppsounds",
+   "惊喜爱",
+   "苦解幸成",
+   "术力口",
+   "重音teto"
+  ],
+  "desc": "爱看不看，举报司姆",
+  "tier": "novice"
  },
  {
   "bvid": "BV1Pt411q7S2",
@@ -34524,7 +34941,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 56899,
+  "play": 56940,
   "duration": "3:49",
   "cover": "https://i1.hdslb.com/bfs/archive/b7a85551fc36807b360224ad83711c0381bf402c.jpg@480w_270h_1c.webp",
   "tags": [
@@ -34614,32 +35031,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1WSgp6eEZQ",
-  "aid": 117087754330077,
-  "title": "オッホ愛[四人合唱](重投)",
-  "artist": "YUI本人",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 57004,
-  "duration": "2:35",
-  "cover": "https://i2.hdslb.com/bfs/archive/0384f53cecbe3f01bcd267720c575c2b0bfa9573.jpg@480w_270h_1c.webp",
-  "tags": [
-   "亚北音留",
-   "LOL",
-   "初音未来",
-   "pppsounds",
-   "惊喜爱",
-   "苦解幸成",
-   "术力口",
-   "重音teto"
-  ],
-  "desc": "爱看不看，举报司姆",
-  "tier": "novice"
- },
- {
   "bvid": "BV1xyet61Eth",
   "aid": 117297654008875,
   "title": "天依全英文原创｜“爱不因语言减色 航越四海抵达彼岸”【闪耀的producer参赛作：Maritime Love Is Sailing Everywhere】",
@@ -34663,6 +35054,31 @@ window.SONGS = [
    "原创音乐"
   ],
   "desc": "原创歌曲 用于参加闪耀的producer比赛，原创首发！非搬运！ 洛天依原创《Maritime Love Is Sail",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1sqAEzDEce",
+  "aid": 116259664429176,
+  "title": "初音未来（有涩）",
+  "artist": "长一点的大地飞歌呀",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 56398,
+  "duration": "1:51",
+  "cover": "https://i2.hdslb.com/bfs/archive/ddcfc471f8bad37ad3bb0b5cd3b70cd619ce5e13.jpg@480w_270h_1c.webp",
+  "tags": [
+   "世界第一公主殿下",
+   "音乐游戏",
+   "初音未来",
+   "音乐",
+   "初音ミク",
+   "动画种草激励计划"
+  ],
+  "desc": "-",
   "tier": "novice"
  },
  {
@@ -34749,7 +35165,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 56153,
+  "play": 56194,
   "duration": "3:18",
   "cover": "https://i2.hdslb.com/bfs/archive/9efe60faebc25f19049bc9f81518647f51000dca.jpg@480w_270h_1c.webp",
   "tags": [
@@ -34763,6 +35179,32 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "2013魔法演唱会 自修，只对画面进行修复工作 Vmoe的特效字幕很神，分享给各位 Vmoe字幕组 http://vmo",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1eiMZ6VEVT",
+  "aid": 117034352510606,
+  "title": "【暂告别作/GUMI】你呀",
+  "artist": "见过夏天P",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 56223,
+  "duration": "2:38",
+  "cover": "https://i0.hdslb.com/bfs/archive/4974c5b9a500c19810e594299607b424ef049167.jpg@480w_270h_1c.webp",
+  "tags": [
+   "新世代音乐人计划手搓赛道",
+   "见过夏天P",
+   "Synthesizer V",
+   "VOCALOID CHINA",
+   "原创音乐",
+   "流行音乐",
+   "GUMI",
+   "音乐"
+  ],
+  "desc": "最后也是接近尾声，还是希望大家不要取关我。 愿我们下个夏天再见 歌曲已经上传网易云",
   "tier": "novice"
  },
  {
@@ -34790,57 +35232,6 @@ window.SONGS = [
   "desc": "sm36016631【如果羽生まゐご官号那里投稿后本稿件将会删除】 魔性のカマトト 林檎編 「世界で一番じゃない貴方を愛",
   "tier": "novice",
   "nico": "sm36016631"
- },
- {
-  "bvid": "BV1eiMZ6VEVT",
-  "aid": 117034352510606,
-  "title": "【暂告别作/GUMI】你呀",
-  "artist": "见过夏天P",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 56145,
-  "duration": "2:38",
-  "cover": "https://i0.hdslb.com/bfs/archive/4974c5b9a500c19810e594299607b424ef049167.jpg@480w_270h_1c.webp",
-  "tags": [
-   "新世代音乐人计划手搓赛道",
-   "见过夏天P",
-   "Synthesizer V",
-   "VOCALOID CHINA",
-   "原创音乐",
-   "流行音乐",
-   "GUMI",
-   "音乐"
-  ],
-  "desc": "最后也是接近尾声，还是希望大家不要取关我。 愿我们下个夏天再见 歌曲已经上传网易云",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1sqAEzDEce",
-  "aid": 116259664429176,
-  "title": "初音未来（有涩）",
-  "artist": "长一点的大地飞歌呀",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 56268,
-  "duration": "1:51",
-  "cover": "https://i2.hdslb.com/bfs/archive/ddcfc471f8bad37ad3bb0b5cd3b70cd619ce5e13.jpg@480w_270h_1c.webp",
-  "tags": [
-   "世界第一公主殿下",
-   "音乐游戏",
-   "初音未来",
-   "音乐",
-   "初音ミク",
-   "动画种草激励计划"
-  ],
-  "desc": "-",
-  "tier": "novice"
  },
  {
   "bvid": "BV1NF41167ts",
@@ -34902,7 +35293,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2022,
-  "play": 55553,
+  "play": 55572,
   "duration": "4:39",
   "cover": "https://i2.hdslb.com/bfs/archive/786f0935981278ed7d9337b752c6f0c7e19a02a3.jpg@480w_270h_1c.webp",
   "tags": [
@@ -35007,7 +35398,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 55351,
+  "play": 55390,
   "duration": "3:42",
   "cover": "https://i1.hdslb.com/bfs/archive/6d3eccca59f7b9e5de570687492771a4f16edbb4.jpg@480w_270h_1c.webp",
   "tags": [
@@ -35245,7 +35636,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 52674,
+  "play": 52694,
   "duration": "3:14",
   "cover": "https://i0.hdslb.com/bfs/archive/caad0b253d3b7d0346628af25702f73c53790b40.jpg@480w_270h_1c.webp",
   "tags": [
@@ -35492,6 +35883,55 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1JgHp6nEXb",
+  "aid": 117386355151181,
+  "title": "《敌人》但熊出没",
+  "artist": "阿布有点帅熊粉",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 51694,
+  "duration": "3:0",
+  "cover": "https://i1.hdslb.com/bfs/archive/f7c634bf67f3ee756a30c37b284b65d41bdc5ea4.jpg@480w_270h_1c.webp",
+  "tags": [
+   "术力口",
+   "重音teto",
+   "熊大熊二",
+   "熊出没",
+   "匹诺曹",
+   "MV",
+   "初音未来"
+  ],
+  "desc": "本家@ピノキオピー_official 新曲驾到，通通闪开！",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV11tLVzvEiR",
+  "aid": 114393450811624,
+  "title": "【初音ミク】でんぱ☆メイドなう！【ねむりひめP】【中文字幕】",
+  "artist": "你不是说你在沈阳吗",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 51584,
+  "duration": "3:31",
+  "cover": "https://i1.hdslb.com/bfs/archive/b14f48a20776e6d29e5899c21f5f5b46501321b6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ねむりひめP",
+   "VOCALOID",
+   "でんぱ☆メイドなう！",
+   "初音ミク",
+   "MIKU",
+   "中文字幕"
+  ],
+  "desc": "BV18F4m1j7WD 无损音质 画质修复",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1U3411F7Wz",
   "aid": 513063795,
   "title": "【中文字幕】拍鬼怪的马屁 / おばけのウケねらい 【ピノキオピー】",
@@ -35517,55 +35957,6 @@ window.SONGS = [
   "desc": "本家sm32659903 / av18900448 字幕自制练习，我也不是很懂这该投啥但还是投转载了(; ^^)",
   "tier": "novice",
   "nico": "sm32659903"
- },
- {
-  "bvid": "BV1JgHp6nEXb",
-  "aid": 117386355151181,
-  "title": "《敌人》但熊出没",
-  "artist": "阿布有点帅熊粉",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 51641,
-  "duration": "3:0",
-  "cover": "https://i1.hdslb.com/bfs/archive/f7c634bf67f3ee756a30c37b284b65d41bdc5ea4.jpg@480w_270h_1c.webp",
-  "tags": [
-   "术力口",
-   "重音teto",
-   "熊大熊二",
-   "熊出没",
-   "匹诺曹",
-   "MV",
-   "初音未来"
-  ],
-  "desc": "本家@ピノキオピー_official 新曲驾到，通通闪开！",
-  "tier": "novice"
- },
- {
-  "bvid": "BV11tLVzvEiR",
-  "aid": 114393450811624,
-  "title": "【初音ミク】でんぱ☆メイドなう！【ねむりひめP】【中文字幕】",
-  "artist": "你不是说你在沈阳吗",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 51550,
-  "duration": "3:31",
-  "cover": "https://i1.hdslb.com/bfs/archive/b14f48a20776e6d29e5899c21f5f5b46501321b6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ねむりひめP",
-   "VOCALOID",
-   "でんぱ☆メイドなう！",
-   "初音ミク",
-   "MIKU",
-   "中文字幕"
-  ],
-  "desc": "BV18F4m1j7WD 无损音质 画质修复",
-  "tier": "novice"
  },
  {
   "bvid": "BV1jpAmz9ED3",
@@ -35664,6 +36055,33 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV16g411B7Zv",
+  "aid": 517364845,
+  "title": "初音ミク/ KZ「Packaged」 4K 双语字幕 kz经典良曲",
+  "artist": "静夏海风_沐云",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 50863,
+  "duration": "4:59",
+  "cover": "https://i2.hdslb.com/bfs/archive/14fb190c8e773f17e096c94011bac25b91a03700.jpg@480w_270h_1c.webp",
+  "tags": [
+   "魔法未来",
+   "音乐现场",
+   "歌曲",
+   "初音未来",
+   "miku",
+   "听歌",
+   "初音MIKU",
+   "kz"
+  ],
+  "desc": "提取自演唱会BD原盘 自制双语字幕 AE调教锐化+4K渲染 Music:《Packaged》 VOCALOID P: k",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV18h4y1U7Ee",
   "aid": 660198714,
   "title": "【赤羽原创】不透明",
@@ -35690,33 +36108,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV16g411B7Zv",
-  "aid": 517364845,
-  "title": "初音ミク/ KZ「Packaged」 4K 双语字幕 kz经典良曲",
-  "artist": "静夏海风_沐云",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 50797,
-  "duration": "4:59",
-  "cover": "https://i2.hdslb.com/bfs/archive/14fb190c8e773f17e096c94011bac25b91a03700.jpg@480w_270h_1c.webp",
-  "tags": [
-   "魔法未来",
-   "音乐现场",
-   "歌曲",
-   "初音未来",
-   "miku",
-   "听歌",
-   "初音MIKU",
-   "kz"
-  ],
-  "desc": "提取自演唱会BD原盘 自制双语字幕 AE调教锐化+4K渲染 Music:《Packaged》 VOCALOID P: k",
-  "tier": "novice"
- },
- {
   "bvid": "BV1Cs411o76v",
   "aid": 855331,
   "title": "【女孩子看了狂笑系列】Fire◎Flower【halyosy】Vmoe字幕组",
@@ -35726,7 +36117,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2013,
-  "play": 50724,
+  "play": 50727,
   "duration": "6:16",
   "cover": "https://i1.hdslb.com/bfs/archive/a9cc1ed9d0d0458f08409e208cddaa8d064a10a1.jpg@480w_270h_1c.webp",
   "tags": [
@@ -35873,6 +36264,50 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1Zk1yzHESQ",
+  "aid": 117699669791089,
+  "title": "【官方投稿】クライオリティ / 重音テト 鏡音リン",
+  "artist": "廃原メモリ",
+  "singers": [
+   "鏡音リン",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 50461,
+  "duration": "3:58",
+  "cover": "https://i2.hdslb.com/bfs/archive/cc497c6369a66e304c85b124cfe3c9e945209510.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テト",
+   "鏡音リン",
+   "VOCALOID"
+  ],
+  "desc": "廃原メモリです。 超低温は静止の世界だ... ボカコレ2024冬ルーキー 参加楽曲です イラスト：窓辺の黄昏 様 htt",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV17D466yEct",
+  "aid": 117175884976442,
+  "title": "初音未来视奸18+同人动画-高清无码",
+  "artist": "胡桃夹子_P",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 49853,
+  "duration": "3:1",
+  "cover": "https://i2.hdslb.com/bfs/archive/68e3f1be1aeab8b16021a335edb5d09ebc8e6766.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音ミク",
+   "十八加",
+   "视奸"
+  ],
+  "desc": "-",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1ZE411r74K",
   "aid": 71634161,
   "title": "【洛天依V4j】T.A.O【日本DJ XR Festival公演】",
@@ -35894,6 +36329,29 @@ window.SONGS = [
    "T.A.O"
   ],
   "desc": "日本 DJ XR Festival",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1Pny3zeE3m",
+  "aid": 117658045389727,
+  "title": "【本家投稿】Lonely bear（孤独的熊）feat.重音teto",
+  "artist": "-茶-蘼",
+  "singers": [
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 49583,
+  "duration": "1:2",
+  "cover": "https://i0.hdslb.com/bfs/archive/129503facc48fa8c6c968ad3c35715dc7579b2d4.jpg@480w_270h_1c.webp",
+  "tags": [
+   "虚拟之声创作计划",
+   "重音teto",
+   "teto",
+   "重音",
+   "VOCALOID"
+  ],
+  "desc": "伴奏：茶蘼 调教：茶蘼 pv：茶蘼 演唱：重音teto 和声：重音teto、嵐峰レイヤ",
   "tier": "novice"
  },
  {
@@ -35922,28 +36380,6 @@ window.SONGS = [
   "desc": "あなたに共鳴して止まないの！ ナユタン星人さんのダンスロボットダンスをRemixさせて頂きました。 本家様↓ https",
   "tier": "novice",
   "yt": "g7dvpD_zlIM"
- },
- {
-  "bvid": "BV17D466yEct",
-  "aid": 117175884976442,
-  "title": "初音未来视奸18+同人动画-高清无码",
-  "artist": "胡桃夹子_P",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 49668,
-  "duration": "3:1",
-  "cover": "https://i2.hdslb.com/bfs/archive/68e3f1be1aeab8b16021a335edb5d09ebc8e6766.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音ミク",
-   "十八加",
-   "视奸"
-  ],
-  "desc": "-",
-  "tier": "novice"
  },
  {
   "bvid": "BV1ik4y1u78S",
@@ -36005,7 +36441,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 48756,
+  "play": 48770,
   "duration": "3:0",
   "cover": "https://i0.hdslb.com/bfs/archive/dd6768fbb340685dbf102fde856cda2e9ad3149b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -36080,6 +36516,54 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1ZU4Q6yEyU",
+  "aid": 117183719937902,
+  "title": "术力口mv惊喜爱",
+  "artist": "没内存玩BA",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 48794,
+  "duration": "2:35",
+  "cover": "https://i0.hdslb.com/bfs/archive/c6662f4e5624071bc548153d2beac4d3b590a035.jpg@480w_270h_1c.webp",
+  "tags": [
+   "MV",
+   "VOCALOID",
+   "初音ミク"
+  ],
+  "desc": "-",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1zk4y1W7PE",
+  "aid": 741753857,
+  "title": "【初音未来：歌姬计划】4K ACUTE（初音＆巡音 婚纱）",
+  "artist": "高画质怪兽",
+  "singers": [
+   "初音未来",
+   "巡音流歌"
+  ],
+  "lang": "ja",
+  "year": 2023,
+  "play": 48561,
+  "duration": "3:35",
+  "cover": "https://i1.hdslb.com/bfs/archive/9b3a77c5e0bbbbe513bd71f1c67eabe7c8a8e1dc.jpg@480w_270h_1c.webp",
+  "tags": [
+   "歌姬计划",
+   "VOCALOID",
+   "巡音流歌",
+   "2021虚拟歌手创作赛·音乐应援",
+   "MMD",
+   "初音MIKU",
+   "megamix",
+   "PDAFT"
+  ],
+  "desc": "Model：Sang Pham Video：高画质怪兽 喜欢这个视频的话，一键三连 点个关注吧！",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV13HyYzVEi8",
   "aid": 117655193324660,
   "title": "我小学时写的歌被做出来了 编曲纯白调校鬼面…演唱是洛天依宝宝！",
@@ -36103,33 +36587,6 @@ window.SONGS = [
    "歌曲"
   ],
   "desc": "歌曲渡铃 目前已上线wyy～",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1zk4y1W7PE",
-  "aid": 741753857,
-  "title": "【初音未来：歌姬计划】4K ACUTE（初音＆巡音 婚纱）",
-  "artist": "高画质怪兽",
-  "singers": [
-   "初音未来",
-   "巡音流歌"
-  ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 48521,
-  "duration": "3:35",
-  "cover": "https://i1.hdslb.com/bfs/archive/9b3a77c5e0bbbbe513bd71f1c67eabe7c8a8e1dc.jpg@480w_270h_1c.webp",
-  "tags": [
-   "歌姬计划",
-   "VOCALOID",
-   "巡音流歌",
-   "2021虚拟歌手创作赛·音乐应援",
-   "MMD",
-   "初音MIKU",
-   "megamix",
-   "PDAFT"
-  ],
-  "desc": "Model：Sang Pham Video：高画质怪兽 喜欢这个视频的话，一键三连 点个关注吧！",
   "tier": "novice"
  },
  {
@@ -36179,72 +36636,6 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "如果想得到更好的收听体验，建议到b站的播放设置里关闭音量均衡（响度和左右声道都被吞了wwwww） -----------",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1Pny3zeE3m",
-  "aid": 117658045389727,
-  "title": "【本家投稿】Lonely bear（孤独的熊）feat.重音teto",
-  "artist": "-茶-蘼",
-  "singers": [
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 49347,
-  "duration": "1:2",
-  "cover": "https://i0.hdslb.com/bfs/archive/129503facc48fa8c6c968ad3c35715dc7579b2d4.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟之声创作计划",
-   "重音teto",
-   "teto",
-   "重音",
-   "VOCALOID"
-  ],
-  "desc": "伴奏：茶蘼 调教：茶蘼 pv：茶蘼 演唱：重音teto 和声：重音teto、嵐峰レイヤ",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1Zk1yzHESQ",
-  "aid": 117699669791089,
-  "title": "【官方投稿】クライオリティ / 重音テト 鏡音リン",
-  "artist": "廃原メモリ",
-  "singers": [
-   "鏡音リン",
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 49857,
-  "duration": "3:58",
-  "cover": "https://i2.hdslb.com/bfs/archive/cc497c6369a66e304c85b124cfe3c9e945209510.jpg@480w_270h_1c.webp",
-  "tags": [
-   "重音テト",
-   "鏡音リン",
-   "VOCALOID"
-  ],
-  "desc": "廃原メモリです。 超低温は静止の世界だ... ボカコレ2024冬ルーキー 参加楽曲です イラスト：窓辺の黄昏 様 htt",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1ZU4Q6yEyU",
-  "aid": 117183719937902,
-  "title": "术力口mv惊喜爱",
-  "artist": "没内存玩BA",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 48582,
-  "duration": "2:35",
-  "cover": "https://i0.hdslb.com/bfs/archive/c6662f4e5624071bc548153d2beac4d3b590a035.jpg@480w_270h_1c.webp",
-  "tags": [
-   "MV",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "-",
   "tier": "novice"
  },
  {
@@ -36403,6 +36794,31 @@ window.SONGS = [
   "nico": "sm7918983"
  },
  {
+  "bvid": "BV1F6JB6FEBa",
+  "aid": 117456618325130,
+  "title": "或许只有真心喜欢deco和匹诺曹的人才看得懂这个视频吧",
+  "artist": "绿化锂",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 47508,
+  "duration": "1:7",
+  "cover": "https://i2.hdslb.com/bfs/archive/c2cd84772d60636b58fdc99210289375be3fe316.jpg@480w_270h_1c.webp",
+  "tags": [
+   "鬼畜星探企划",
+   "术力口",
+   "玉芬",
+   "deco",
+   "匹诺曹",
+   "初音未来",
+   "重音",
+   "鬼畜"
+  ],
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1Ux411C7Bn",
   "aid": 9122025,
   "title": "【洛天依原创】你看【小旭Pro/原创PV付】【Vsinger创作征集大赛】",
@@ -36426,31 +36842,6 @@ window.SONGS = [
    "言洛"
   ],
   "desc": "1.具体Staff已在视频里说明。 2.之后会有人声本家哦~ 3.渣调校渣混音技术求轻喷orz 4.还请大家多多关注小旭",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1F6JB6FEBa",
-  "aid": 117456618325130,
-  "title": "或许只有真心喜欢deco和匹诺曹的人才看得懂这个视频吧",
-  "artist": "绿化锂",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 47421,
-  "duration": "1:7",
-  "cover": "https://i2.hdslb.com/bfs/archive/c2cd84772d60636b58fdc99210289375be3fe316.jpg@480w_270h_1c.webp",
-  "tags": [
-   "鬼畜星探企划",
-   "术力口",
-   "玉芬",
-   "deco",
-   "匹诺曹",
-   "初音未来",
-   "重音",
-   "鬼畜"
-  ],
   "tier": "novice"
  },
  {
@@ -36579,6 +36970,33 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1kGyDzGE8Y",
+  "aid": 117665611908525,
+  "title": "【初音未来原创曲】对我说谎 / 神様うさぎ feat. 初音未来",
+  "artist": "神様うさぎ_official",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 47152,
+  "duration": "3:40",
+  "cover": "https://i2.hdslb.com/bfs/archive/d6c7dc3d69fdfd2a5665090062f2388f8aae88bf.jpg@480w_270h_1c.webp",
+  "tags": [
+   "日语MV",
+   "原创音乐",
+   "日语原创歌曲",
+   "虚拟歌姬",
+   "MV",
+   "初音未来",
+   "神様うさぎ",
+   "ボカロ"
+  ],
+  "desc": "【原创VOCALOID曲】对我说谎 / 嘘をついて feat. 初音未来 「嘘をついて」（Lie to Me） 神様うさ",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1Lx411c7Rm",
   "aid": 493535,
   "title": "【巡音ルカ】Afterglow【ジミーサムP】",
@@ -36615,7 +37033,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 46296,
+  "play": 46320,
   "duration": "2:53",
   "cover": "https://i2.hdslb.com/bfs/archive/1def1a9c42d96686efee1c7d45da1312fabc2556.jpg@480w_270h_1c.webp",
   "tags": [
@@ -36629,6 +37047,32 @@ window.SONGS = [
    "银狼"
   ],
   "desc": "人声版：BV1jMRMBHEoQ 《PUNCH YOU！！！》 制作人/作曲：iKz-茶壶 作词：Suya & iKz-",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1d14y1t76k",
+  "aid": 771792436,
+  "title": "【乐队】V家夏曲串烧｜春卷饭 & Orangestar【25時】",
+  "artist": "LGUMI",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2022,
+  "play": 45998,
+  "duration": "2:24",
+  "cover": "https://i2.hdslb.com/bfs/archive/c2b2218858714d63f754f2ebd987cb60487bad7e.jpg@480w_270h_1c.webp",
+  "tags": [
+   "COVER",
+   "虚拟歌手",
+   "翻唱",
+   "初音未来",
+   "2022虚拟歌手创作赛",
+   "日文翻唱",
+   "串烧",
+   "乐队"
+  ],
+  "desc": "原曲：蔚蓝色的回忆 ｜ 春卷饭 ft. 初音未来 BV1xW411Y7Yc 耳机与蝉时雨 ｜ Orangestar ft",
   "tier": "novice"
  },
  {
@@ -36665,7 +37109,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2023,
-  "play": 45663,
+  "play": 45666,
   "duration": "2:11",
   "cover": "https://i1.hdslb.com/bfs/archive/e30b89ea956793d58434b55cf43eda5d23585d93.jpg@480w_270h_1c.webp",
   "tags": [
@@ -36766,33 +37210,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1kGyDzGE8Y",
-  "aid": 117665611908525,
-  "title": "【初音未来原创曲】对我说谎 / 神様うさぎ feat. 初音未来",
-  "artist": "神様うさぎ_official",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 46551,
-  "duration": "3:40",
-  "cover": "https://i2.hdslb.com/bfs/archive/d6c7dc3d69fdfd2a5665090062f2388f8aae88bf.jpg@480w_270h_1c.webp",
-  "tags": [
-   "日语MV",
-   "原创音乐",
-   "日语原创歌曲",
-   "虚拟歌姬",
-   "MV",
-   "初音未来",
-   "神様うさぎ",
-   "ボカロ"
-  ],
-  "desc": "【原创VOCALOID曲】对我说谎 / 嘘をついて feat. 初音未来 「嘘をついて」（Lie to Me） 神様うさ",
-  "tier": "novice"
- },
- {
   "bvid": "BV19Eb16ZE1a",
   "aid": 117099229874076,
   "title": "【本家投稿】不幸せオール / flower",
@@ -36803,7 +37220,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 45295,
+  "play": 45374,
   "duration": "2:49",
   "cover": "https://i2.hdslb.com/bfs/archive/0a5f2fa3ea2b9f6e579951bbc068734f6640b03b.jpg@480w_270h_1c.webp",
   "tags": [
@@ -36867,6 +37284,29 @@ window.SONGS = [
    "短片"
   ],
   "desc": "关于海的一切 演唱：海伊 作曲、编曲、混音：燈林 作词：北山薇 曲绘：白石鹿野一号机 视频：灵鹫视觉Ghostori 吉",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1dUGP6uEnJ",
+  "aid": 117014521775184,
+  "title": "【本家投稿】ジルコニア / 歌愛ユキ",
+  "artist": "ichi_oneone",
+  "singers": [
+   "ONE"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 45139,
+  "duration": "2:24",
+  "cover": "https://i0.hdslb.com/bfs/archive/99c437c054e987036576d05aa8c368fc179cd3f7.jpg@480w_270h_1c.webp",
+  "tags": [
+   "术力口",
+   "Ichi",
+   "イチ",
+   "ボカロ",
+   "歌愛ユキ"
+  ],
+  "desc": "Bilibili 的各位朋友大家好，我是 Ichi。Zirconia 来了! Movie: アルセチカ https://",
   "tier": "novice"
  },
  {
@@ -36939,29 +37379,6 @@ window.SONGS = [
    "40mP"
   ],
   "desc": "sm35388781 「雲になったら」 歌：洛天依（ルオテンイ） 音楽と絵：40mP（mylist/7975931、@4",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1dUGP6uEnJ",
-  "aid": 117014521775184,
-  "title": "【本家投稿】ジルコニア / 歌愛ユキ",
-  "artist": "ichi_oneone",
-  "singers": [
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 45078,
-  "duration": "2:24",
-  "cover": "https://i0.hdslb.com/bfs/archive/99c437c054e987036576d05aa8c368fc179cd3f7.jpg@480w_270h_1c.webp",
-  "tags": [
-   "术力口",
-   "Ichi",
-   "イチ",
-   "ボカロ",
-   "歌愛ユキ"
-  ],
-  "desc": "Bilibili 的各位朋友大家好，我是 Ichi。Zirconia 来了! Movie: アルセチカ https://",
   "tier": "novice"
  },
  {
@@ -37095,6 +37512,32 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1oK8BzoEuR",
+  "aid": 114942334211208,
+  "title": "⚡️ ⚡️翻 唱 暗 锅⚡️ ⚡️",
+  "artist": "溟小希",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 44141,
+  "duration": "2:13",
+  "cover": "https://i1.hdslb.com/bfs/archive/b657f6e0bc95fef14a295ef90350bcd27ff34286.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音未来",
+   "cosMo@暴走P",
+   "黑暗火锅",
+   "ヤミナベ!!!!",
+   "整活",
+   "翻唱",
+   "史",
+   "术力口"
+  ],
+  "desc": "最极限并且最麻烦的一集 高音刚好到顶 bpm又来回转换 再次声明视频效果纯属剪辑 主包不会唱这个(",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1nk4y1N7G7",
   "aid": 743426954,
   "title": "パラポネピネラ - ペぽよ[中文字幕]",
@@ -37146,32 +37589,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1oK8BzoEuR",
-  "aid": 114942334211208,
-  "title": "⚡️ ⚡️翻 唱 暗 锅⚡️ ⚡️",
-  "artist": "溟小希",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 44093,
-  "duration": "2:13",
-  "cover": "https://i1.hdslb.com/bfs/archive/b657f6e0bc95fef14a295ef90350bcd27ff34286.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音未来",
-   "cosMo@暴走P",
-   "黑暗火锅",
-   "ヤミナベ!!!!",
-   "整活",
-   "翻唱",
-   "史",
-   "术力口"
-  ],
-  "desc": "最极限并且最麻烦的一集 高音刚好到顶 bpm又来回转换 再次声明视频效果纯属剪辑 主包不会唱这个(",
-  "tier": "novice"
- },
- {
   "bvid": "BV15hYLeCELX",
   "aid": 112937188461114,
   "title": "【术力口P主推荐—— 八王子P 篇】",
@@ -37182,7 +37599,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 43829,
+  "play": 43835,
   "duration": "4:41",
   "cover": "https://i1.hdslb.com/bfs/archive/5931caf4c2f1aa97de4e41e49074a83ebd978aa8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -37192,6 +37609,30 @@ window.SONGS = [
    "VOCALOID",
    "初音ミク"
   ],
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1Ge8Z6cE7e",
+  "aid": 117162647816824,
+  "title": "【补档】【洛天依工口Cover】秘密的放学后【龙门P】【PV付】",
+  "artist": "雷石东北直放站",
+  "singers": [
+   "洛天依",
+   "乐正绫"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 43816,
+  "duration": "4:29",
+  "cover": "https://i2.hdslb.com/bfs/archive/19de63345379d9a410efe99e5596f98d65fb5839.jpg@480w_270h_1c.webp",
+  "tags": [
+   "南北",
+   "乐正绫",
+   "VOCALOID CHINA",
+   "洛天依",
+   "VOCALOID"
+  ],
+  "desc": "AV788942 - 【洛天依工口Cover】秘密的放学后【龙门P】【PV付】 [VOCALOID] UP主：龙门传人（",
   "tier": "novice"
  },
  {
@@ -37301,6 +37742,58 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1EtCxzwEf1",
+  "aid": 117766577200741,
+  "title": "【星穹铁道HoYoFair】最强魔法少女 ft. GUMI 【Mitchie M / am】",
+  "artist": "MitchieM",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 43916,
+  "duration": "2:23",
+  "cover": "https://i2.hdslb.com/bfs/archive/ac118eeec624a75cf8126674cca338d4ea04c3e6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "星穹铁道",
+   "RedVelvetFriday",
+   "GUMI",
+   "魔法少女",
+   "VOCALOID",
+   "绯英",
+   "HoYoFair",
+   "Mitchie M"
+  ],
+  "desc": "中二病也要当魔法少女！ ♪ 原创曲「最強魔法少女」 作曲、作词｜Mitchie M 演唱｜GUMI © INTERNET",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1oei7eFEzY",
+  "aid": 112896872811955,
+  "title": "【术力口P主推荐—— sasakure.UK 篇】",
+  "artist": "爰翕",
+  "singers": [
+   "初音ミク",
+   "镜音铃",
+   "KAITO",
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 43422,
+  "duration": "4:4",
+  "cover": "https://i2.hdslb.com/bfs/archive/f89d5c873b55280e159ff704f1da5f57ff8c03a9.jpg@480w_270h_1c.webp",
+  "tags": [
+   "sasakure",
+   "VOCALOID",
+   "镜音铃",
+   "gumi",
+   "kaito",
+   "初音ミク"
+  ],
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1RD1WzsEPi",
   "aid": 117687137082996,
   "title": "【洛天依原创】我的妈妈是楚男",
@@ -37322,32 +37815,6 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "作词/作曲/编曲/混音/调教：羊驼奶茶 演唱：洛天依ACE --- <我的妈妈是楚男> 那天我听到妈妈说 爸爸没有牵过她",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1oei7eFEzY",
-  "aid": 112896872811955,
-  "title": "【术力口P主推荐—— sasakure.UK 篇】",
-  "artist": "爰翕",
-  "singers": [
-   "初音ミク",
-   "镜音铃",
-   "KAITO",
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 43405,
-  "duration": "4:4",
-  "cover": "https://i2.hdslb.com/bfs/archive/f89d5c873b55280e159ff704f1da5f57ff8c03a9.jpg@480w_270h_1c.webp",
-  "tags": [
-   "sasakure",
-   "VOCALOID",
-   "镜音铃",
-   "gumi",
-   "kaito",
-   "初音ミク"
-  ],
   "tier": "novice"
  },
  {
@@ -37375,6 +37842,34 @@ window.SONGS = [
   "yt": "ppLsUub4DFs"
  },
  {
+  "bvid": "BV1tbqdBhEMH",
+  "aid": 115745006552762,
+  "title": "【熟肉】(Talkloid)DECOYMAN-SHOW 第一集-生日",
+  "artist": "GOA-PLAZA",
+  "singers": [
+   "初音ミク",
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 43158,
+  "duration": "2:15",
+  "cover": "https://i1.hdslb.com/bfs/archive/8ee03642308e7583d4616a5c380e208cfde66666.jpg@480w_270h_1c.webp",
+  "tags": [
+   "DECOYMAN-SHOW",
+   "miku",
+   "短片",
+   "VOCALOID",
+   "初音ミク",
+   "decoyman1200",
+   "Talkloid",
+   "teto"
+  ],
+  "desc": "https://www.youtube.com/watch?v=F6q8MR1Iz6M 原频道：decoyman1200",
+  "tier": "novice",
+  "yt": "F6q8MR1Iz6M"
+ },
+ {
   "bvid": "BV1kC411h7cW",
   "aid": 1951835582,
   "title": "YUUREI POP / 初音ミク MV",
@@ -37384,7 +37879,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 43068,
+  "play": 43070,
   "duration": "2:49",
   "cover": "https://i2.hdslb.com/bfs/archive/4b33ff50ca28eb568c43d1a11210a359be2be701.jpg@480w_270h_1c.webp",
   "tags": [
@@ -37446,32 +37941,6 @@ window.SONGS = [
   "desc": "https://www.nicovideo.jp/watch/sm36549467 どうも、蝶々Pです。 ニコニコ動画で",
   "tier": "novice",
   "nico": "sm36549467"
- },
- {
-  "bvid": "BV1EtCxzwEf1",
-  "aid": 117766577200741,
-  "title": "【星穹铁道HoYoFair】最强魔法少女 ft. GUMI 【Mitchie M / am】",
-  "artist": "MitchieM",
-  "singers": [
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 43522,
-  "duration": "2:23",
-  "cover": "https://i2.hdslb.com/bfs/archive/ac118eeec624a75cf8126674cca338d4ea04c3e6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "星穹铁道",
-   "RedVelvetFriday",
-   "GUMI",
-   "魔法少女",
-   "VOCALOID",
-   "绯英",
-   "HoYoFair",
-   "Mitchie M"
-  ],
-  "desc": "中二病也要当魔法少女！ ♪ 原创曲「最強魔法少女」 作曲、作词｜Mitchie M 演唱｜GUMI © INTERNET",
-  "tier": "novice"
  },
  {
   "bvid": "BV154421Q7ka",
@@ -37547,6 +38016,28 @@ window.SONGS = [
   "yt": "czMUc9DM44M"
  },
  {
+  "bvid": "BV1CM1RzsEae",
+  "aid": 117706363770292,
+  "title": "【洛天依原创/专辑压轴完结曲】蒲公英啊蒲公英(未使用beat)",
+  "artist": "夜永Yorunaga",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 42272,
+  "duration": "5:43",
+  "cover": "https://i0.hdslb.com/bfs/archive/23c643cca025979311129f3558773afbd473facc.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Vsinger创作激励计划",
+   "VOCALOID CHINA",
+   "洛天依",
+   "VOCALOID"
+  ],
+  "desc": "曲名《蒲公英啊蒲公英》 弦乐和vocal来自ACE 木吉他为本人实录 其余乐器为软件音源 接下来会继续做一张风格比较多样",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1K94y1d7C3",
   "aid": 340552620,
   "title": "【星尘Infinity】谶【SYNTHESIZER V COVER】",
@@ -37606,7 +38097,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2025,
-  "play": 42113,
+  "play": 42137,
   "duration": "4:25",
   "cover": "https://i2.hdslb.com/bfs/archive/b2411a1b4357107f8145b47fcce56fb925bd7b2f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -37631,7 +38122,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2017,
-  "play": 41691,
+  "play": 41698,
   "duration": "4:44",
   "cover": "https://i0.hdslb.com/bfs/archive/0d59b4a1387d8a71c5bba61c8e204a0f55dbcae8.jpg@480w_270h_1c.webp",
   "tags": [
@@ -37658,7 +38149,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2024,
-  "play": 41686,
+  "play": 41698,
   "duration": "4:5",
   "cover": "https://i2.hdslb.com/bfs/archive/bc25af60a5a11fb102d81bae2ff0e12a473f627f.jpg@480w_270h_1c.webp",
   "tags": [
@@ -37727,60 +38218,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1Ns411f7wK",
-  "aid": 592717,
-  "title": "┗|∵|┓Raspberry * monster／HoneyWorks feat.初音ミク",
-  "artist": "等待呢歌",
-  "singers": [
-   "初音ミク",
-   "GUMI",
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2013,
-  "play": 41301,
-  "duration": "2:56",
-  "cover": "https://i0.hdslb.com/bfs/archive/8ab4e5faf5e46ff88bcff50709e9adbc9267ecf0.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音MIKU",
-   "HONEYWORKS",
-   "秋赤音",
-   "神调教",
-   "┗|∵|┓",
-   "ラズベリー＊モンスター",
-   "GUMI和声",
-   "VOCALOID"
-  ],
-  "desc": "sm21051219 树莓怪物？ ■詞：Gom&shito @shito_stereo ■編曲：HoneyWorks ■",
-  "tier": "novice",
-  "nico": "sm21051219"
- },
- {
-  "bvid": "BV1pq4y1z7Pu",
-  "aid": 592064834,
-  "title": "【黑胶试听】FREELY TOMORROW - Mitchie M / 初音ミク",
-  "artist": "N3F9",
-  "singers": [
-   "初音ミク",
-   "ONE"
-  ],
-  "lang": "ja",
-  "year": 2021,
-  "play": 41262,
-  "duration": "4:33",
-  "cover": "https://i2.hdslb.com/bfs/archive/7d133f91f0d941819cc5cae14e744f76d1592c35.jpg@480w_270h_1c.webp",
-  "tags": [
-   "怀旧",
-   "黑胶唱片",
-   "复古",
-   "ACG音乐",
-   "初音ミク",
-   "Hatsune Miku"
-  ],
-  "desc": "有什么想听的歌可以留言私信，有能力的话会录 内录无损音乐文件加群：942324575 放音设备：铁三角Audio Tec",
-  "tier": "novice"
- },
- {
   "bvid": "BV1E1AUzoEvM",
   "aid": 116142022594919,
   "title": "【初音ミク】初音狂奏曲第01番「彗惺」【よみぃ】",
@@ -37806,54 +38243,28 @@ window.SONGS = [
   "nico": "sm46000930"
  },
  {
-  "bvid": "BV1wV4y1v7up",
-  "aid": 872042035,
-  "title": "【初音未来/4K】「Alien Alien - ナユタン星人」【Vmoe特效字幕】外星人",
-  "artist": "小七の土豆",
+  "bvid": "BV11LkkznEtq",
+  "aid": 117721261933497,
+  "title": "【乐正绫】泪洒花间【South&】",
+  "artist": "Southand官方",
   "singers": [
-   "初音ミク",
-   "初音未来"
+   "乐正绫"
   ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 39731,
-  "duration": "3:5",
-  "cover": "https://i1.hdslb.com/bfs/archive/9134fe8da8f4fe2408cd0ac218fb4bfba7c8fe91.jpg@480w_270h_1c.webp",
+  "lang": "zh",
+  "year": 2026,
+  "play": 39762,
+  "duration": "2:20",
+  "cover": "https://i2.hdslb.com/bfs/archive/b9a98deb2c8e7e8fa924c24b20b285950459e3f1.jpg@480w_270h_1c.webp",
   "tags": [
-   "魔法未来",
-   "VOCALOID CHINA",
-   "CC字幕",
-   "初音ミク",
-   "4K",
-   "演唱会",
-   "中日字幕",
+   "South&",
+   "アルセチカ",
+   "虚拟歌手",
+   "乐正绫",
+   "音乐",
    "VOCALOID"
   ],
-  "desc": "BD 超分4K, 字幕来源：Vmoe字幕组 “ 「エイリアン わたしエイリアン あなたの心を惑わせる」 「Alien 我",
+  "desc": "Streaming & Download → 準備中 Instrumental → https://piapro.jp/",
   "tier": "novice"
- },
- {
-  "bvid": "BV1L54y1q7Vs",
-  "aid": 841293021,
-  "title": "【初音ミク】Digital Girl【KIRA】",
-  "artist": "PaxtonFettel",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2020,
-  "play": 39478,
-  "duration": "3:3",
-  "cover": "https://i2.hdslb.com/bfs/archive/bc0bd40cfd859cf151b20db71aafbcc68cb4cde3.jpg@480w_270h_1c.webp",
-  "tags": [
-   "KIRA",
-   "初音ミク",
-   "VOCALOID",
-   "Digital Girl"
-  ],
-  "desc": "https://youtu.be/_fC4gB841VI ?TOUGH LUCK IN A DIGITAL WORLD?",
-  "tier": "novice",
-  "yt": "_fC4gB841VI"
  },
  {
   "bvid": "BV1JtCxzwEGa",
@@ -37878,6 +38289,32 @@ window.SONGS = [
   ],
   "desc": "《后末日草地》的第一首歌，因为想发出来的欲望不是很足够，拖到现在制作完成了。感谢丘山人古老师精彩的作画，我超级爱！ 演唱",
   "tier": "novice"
+ },
+ {
+  "bvid": "BV1LYtDehEQF",
+  "aid": 113180424540379,
+  "title": "【部分规避/av456262】【鏡音レン】ACUTE【Power&Cold&Serious Cover】",
+  "artist": "Voidazure",
+  "singers": [
+   "鏡音レン"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 38344,
+  "duration": "4:41",
+  "cover": "https://i1.hdslb.com/bfs/archive/4d21d00f6bc6e772e84c7813b17def22c7091dae.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Cover",
+   "黒うさP",
+   "VOCALOID",
+   "ACUTE",
+   "鏡音レン",
+   "av456262",
+   "Power&Cold&Serious"
+  ],
+  "desc": "原视频编号:av456262 原视频来源:sm19891335 原视频上传者:兎麻呂（UID:382766） 原视频上传",
+  "tier": "novice",
+  "nico": "sm7992704"
  },
  {
   "bvid": "BV1p1AGerEUn",
@@ -37931,106 +38368,153 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1FY411P7B3",
-  "aid": 255910102,
-  "title": "【初音ミク】AGATE【かしこ。】",
-  "artist": "rotbala",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 37227,
-  "duration": "4:6",
-  "cover": "https://i0.hdslb.com/bfs/archive/edc1a163a0654d534fd8f82242d9d548f664ca30.jpg@480w_270h_1c.webp",
-  "tags": [
-   "アガット",
-   "VOCALOID",
-   "かしこ。"
-  ],
-  "desc": "https://www.nicovideo.jp/watch/sm40359298 かしこ。と申します。 「春が透けてゆ",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1h64y1V7Ka",
-  "aid": 579783760,
-  "title": "我推的中V三巨头！【洛天依AI原创】魔法少女诞生日记（feat.乐正绫、言和）【静夜社】",
-  "artist": "静夜社",
+  "bvid": "BV1H81kzQEBH",
+  "aid": 117716346212720,
+  "title": "【言和】《渡铃》|“铃兰渡过春凌过风，凝眸下的他”",
+  "artist": "鬼面P",
   "singers": [
    "洛天依",
-   "乐正绫",
    "言和"
   ],
   "lang": "zh",
-  "year": 2023,
-  "play": 36306,
-  "duration": "3:55",
-  "cover": "https://i1.hdslb.com/bfs/archive/6302d6cabf4a0f9490dc9a3d1dbabc2bf80fab04.jpg@480w_270h_1c.webp",
+  "year": 2026,
+  "play": 37099,
+  "duration": "1:50",
+  "cover": "https://i0.hdslb.com/bfs/archive/f3f55817e6723d35e129aacbef181aabce3e4298.jpg@480w_270h_1c.webp",
   "tags": [
-   "Vsinger创作激励计划",
-   "Vsinger创作激励计划第六期",
-   "乐正绫",
-   "言和",
+   "渡铃",
    "VOCALOID CHINA",
-   "静夜社",
-   "VOCALOID中文曲",
+   "Cecilia悄悄",
+   "Vsinger创作激励计划",
+   "中文VOCALOID",
+   "言和",
+   "虚拟歌姬",
+   "古风"
+  ],
+  "desc": "原唱：洛天依 BV1VqsS6tEt8 作词：Cecilia悄悄（上青） 作曲：Cecilia悄悄（上青） 编曲：纯白/",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV18x411N7op",
+  "aid": 1320739,
+  "title": "【洛天依原创】淋漓（PV付）【公兔】",
+  "artist": "鸽稀拉",
+  "singers": [
    "洛天依"
   ],
-  "desc": "“你知道吗？ 音乐和舞台是将平凡生活变得独一无二的魔法喔！” ———————————————————— ◇作词：枕绒 ◇",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1mx411W7GJ",
-  "aid": 12752048,
-  "title": "【镜音レン·リン/初音ミク】Giga remix 组曲【PDX】",
-  "artist": "井口理全肯定bot",
-  "singers": [
-   "初音ミク",
-   "初音未来",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2017,
-  "play": 35068,
-  "duration": "4:16",
-  "cover": "https://i1.hdslb.com/bfs/archive/52ee5470c7a2a38d1fbca782f1845c30c53dc7b5.jpg@480w_270h_1c.webp",
+  "lang": "zh",
+  "year": 2014,
+  "play": 36536,
+  "duration": "2:59",
+  "cover": "https://i2.hdslb.com/bfs/archive/d9f59cf78eb4d93efacd72c6dbe96d468595df20.jpg@480w_270h_1c.webp",
   "tags": [
-   "vocaloid",
-   "镜音Len",
-   "镜音リン",
-   "歌姬计划",
-   "初音未来",
-   "镜音レン",
-   "镜音リン・レン",
-   "镜音双子"
+   "中文曲",
+   "某某汉子",
+   "洛天依",
+   "VOCALOID中文曲",
+   "时空の名前",
+   "幻月音乐团",
+   "MUU",
+   "千桜"
   ],
-  "desc": "换套衣服再传一遍~之前发的：av6387684 真的很喜欢giga的歌可是竟然是组曲。。哎 希望有生之年能把孩子气的战争",
+  "desc": "自制 只剩下这首淋漓的欢歌！【厕所已炸！大音量推介！】—— 写给封锁在不快中的人 staff: 词曲编：公兔 / 调：时",
   "tier": "novice"
  },
  {
-  "bvid": "BV1jdHwzuEHV",
-  "aid": 115303749001100,
-  "title": "【乐正龙牙民族腔】《敕勒歌》|“情缘你在哪，走马敕勒川”【乐正龙牙八周年】【原创PV付】",
-  "artist": "鬼面P",
+  "bvid": "BV1hNCtzREgU",
+  "aid": 117767650937720,
+  "title": "【洛天依原创】不想起床",
+  "artist": "蓝色粉刺",
   "singers": [
-   "乐正龙牙"
+   "洛天依"
   ],
   "lang": "zh",
-  "year": 2025,
-  "play": 34808,
-  "duration": "4:33",
-  "cover": "https://i1.hdslb.com/bfs/archive/10848a73cfd13298a9613b985dd7d7652145d9f2.jpg@480w_270h_1c.webp",
+  "year": 2026,
+  "play": 36533,
+  "duration": "2:39",
+  "cover": "https://i1.hdslb.com/bfs/archive/ffd9c12498dbbd283970f061f131d8443ebc2ae9.jpg@480w_270h_1c.webp",
   "tags": [
-   "敕勒歌",
+   "洛天依原创",
    "VOCALOID CHINA",
+   "洛天依",
    "VOCALOID",
-   "中文VOCALOID",
-   "民歌",
-   "民族",
-   "乐正龙牙",
-   "原创PV付"
+   "中文术力口",
+   "Vsinger创作激励计划",
+   "蓝色粉刺",
+   "术力口"
   ],
-  "desc": "原唱：谭维维 作词：佚名、薛保勤 作曲：刘洲 编曲：刘洲 演唱：乐正龙牙 唱腔参考：颜王词秀 调/混/视：鬼面P 曲绘：",
+  "desc": "不想起床 作词/作曲/编曲/pv/混音/调校：@蓝色粉刺 曲绘：@謎肉 live2d动画：@月亮吃夜宵 像素小人绘制：@",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1Ms411X7nC",
+  "aid": 4184721,
+  "title": "【鏡音レンAppend】 SPICE! 【 Ft.初音ミク 】",
+  "artist": "传起",
+  "singers": [
+   "初音ミク",
+   "鏡音レン"
+  ],
+  "lang": "ja",
+  "year": 2016,
+  "play": 35935,
+  "duration": "3:40",
+  "cover": "https://i2.hdslb.com/bfs/archive/e94f63ff9586d4c8ea241a60a4442edce22b7705.jpg@480w_270h_1c.webp",
+  "tags": [
+   "初音MIKU",
+   "VOCALOID",
+   "镜音レン",
+   "镜音LEN"
+  ],
+  "desc": "http://v.youku.com/v_show/id_XODA3MTM1NTE2.html?from=s1.8-1-",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1Gq486CEsG",
+  "aid": 117564847950279,
+  "title": "【洛天依原创】Sweet",
+  "artist": "溪索の奈芽",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 35798,
+  "duration": "2:40",
+  "cover": "https://i0.hdslb.com/bfs/archive/eb45e0e8e13a970a10465e8618b2350cafc458e6.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Vsinger创作激励计划",
+   "Sweet",
+   "原创歌曲",
+   "洛天依"
+  ],
+  "desc": "作词：溪索の奈芽、洛雨尘风L 作曲/编曲：洛雨尘风L 调校：鬼面P 混音：蓝欣也是蓝斤欠 曲绘：泺城 PV：泺城 策划：",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1rxypzfE7Q",
+  "aid": 117648549484671,
+  "title": "【洛天依原创】《浪费时光》“我想和你去流浪，和你一人浪费时光”【原创PV付】",
+  "artist": "戳爆娅娅",
+  "singers": [
+   "洛天依"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 34702,
+  "duration": "3:35",
+  "cover": "https://i2.hdslb.com/bfs/archive/c146a2c042bdc6a6c125bdb5e5f2a0c590bf7fca.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Vsinger创作激励计划",
+   "洛天依原创",
+   "VOCALOID CHINA",
+   "中文VOCALOID",
+   "原创音乐",
+   "PV付",
+   "洛天依",
+   "VOCALOID"
+  ],
+  "desc": "作词：盛世安 作曲编曲：娅娅酱 和声编写：娅娅酱 混音/母带:娅娅酱 演唱：洛天依 调教：鬼面P 曲绘：秋瑟 视频制作：",
   "tier": "novice"
  },
  {
@@ -38043,7 +38527,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 34526,
+  "play": 35129,
   "duration": "2:59",
   "cover": "https://i1.hdslb.com/bfs/archive/21a276ff33e65fc1109ce488d19c2e5da5f321ed.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38052,6 +38536,31 @@ window.SONGS = [
    "VOCALOID"
   ],
   "desc": "My Social / 我的社交账号: https://linktr.ee/BrokenX22 Music, Lyric",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1N8zCBFEH5",
+  "aid": 115949537598799,
+  "title": "【鏡音レン】核桃☆蜜汁饮料【ギガ(Giga)】",
+  "artist": "Kuukigyo",
+  "singers": [
+   "鏡音レン"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 34375,
+  "duration": "4:1",
+  "cover": "https://i1.hdslb.com/bfs/archive/3545005b4640000bc77751387811b01649dc5a02.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ギガ",
+   "レン廃留置所",
+   "arrange",
+   "Giga",
+   "くるみ☆ぽんちお",
+   "鏡音レン",
+   "VOCALOID"
+  ],
+  "desc": "sm11421907 レン(」ﾟロﾟ)」ぶちまけて～❤ ・:*:・:┣¨キ(*ﾟДﾟ*)┣¨キ:・:*:・ レン廃10人",
   "tier": "novice"
  },
  {
@@ -38133,6 +38642,32 @@ window.SONGS = [
   "nico": "sm20238968"
  },
  {
+  "bvid": "BV1HaqTYREaB",
+  "aid": 113623812806764,
+  "title": "【徵羽摩柯原创】“我，一艘流变不朽的航船。”丨忒修斯之我【1210徵羽摩柯生贺】",
+  "artist": "金屈",
+  "singers": [
+   "徵羽摩柯"
+  ],
+  "lang": "zh",
+  "year": 2024,
+  "play": 33576,
+  "duration": "3:18",
+  "cover": "https://i0.hdslb.com/bfs/archive/f0ff776808c185e447d9c943460f882b6eaf455b.jpg@480w_270h_1c.webp",
+  "tags": [
+   "VOCALOID",
+   "#原创",
+   "虚拟歌手",
+   "中文VOCALOID",
+   "徵羽摩柯六周年",
+   "VOCALOID CHINA",
+   "原创音乐",
+   "徵羽摩柯"
+  ],
+  "desc": "《忒修斯之我》 策划&调声：金屈 编曲&作曲：115030 作词&作曲：舒南 曲绘：石舟 混音：班超@班超BanC 映像",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1RjVA6KEvw",
   "aid": 116640306038625,
   "title": "【中文CC字幕】【重音テト】マシンガンクイーン（机枪女王）【マイキP】",
@@ -38182,51 +38717,48 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1FomNBiETZ",
-  "aid": 115698701437197,
-  "title": "Miku",
-  "artist": "无能的呀嘞呀嘞",
+  "bvid": "BV1QmYYeRE9j",
+  "aid": 112930142028883,
+  "title": "【术力口P主推荐—— OrangeStar（蜜柑星） 篇】",
+  "artist": "爰翕",
   "singers": [
-   "初音ミク"
+   "初音ミク",
+   "初音未来"
   ],
   "lang": "ja",
-  "year": 2025,
-  "play": 32503,
-  "duration": "3:25",
-  "cover": "https://i1.hdslb.com/bfs/archive/4e1910288c7aee1ddf36d21dc6b9dd5fdd5b34d6.jpg@480w_270h_1c.webp",
+  "year": 2024,
+  "play": 32480,
+  "duration": "4:32",
+  "cover": "https://i2.hdslb.com/bfs/archive/333755b50587f6daf048249590e9df2638b9da12.jpg@480w_270h_1c.webp",
   "tags": [
-   "MMD",
-   "miku",
-   "VOCALOID",
    "初音ミク",
-   "音乐"
+   "VOCALOID",
+   "IA",
+   "orangestar",
+   "初音未来"
   ],
-  "desc": "角色卡is 场景卡luntiacamera 动作配布vocaloid",
   "tier": "novice"
  },
  {
-  "bvid": "BV1UXaJ6nEhE",
-  "aid": 117353253769521,
-  "title": "一个视频带你看完洛天依14年建模纪录（2012-2026）",
-  "artist": "alteo",
+  "bvid": "BV1hNU4zeEqC",
+  "aid": 117803386405081,
+  "title": "【本家投稿】信仰の作り方 / 重音テトSV",
+  "artist": "佐倉流星_official",
   "singers": [
-   "洛天依"
+   "重音テト"
   ],
-  "lang": "zh",
+  "lang": "ja",
   "year": 2026,
-  "play": 32103,
-  "duration": "3:55",
-  "cover": "https://i0.hdslb.com/bfs/archive/ce0f2c1b5a8ed59f942892f835366003f462b58c.jpg@480w_270h_1c.webp",
+  "play": 36620,
+  "duration": "2:48",
+  "cover": "https://i0.hdslb.com/bfs/archive/54ed7800f917878dcff0a6c746f5e851485d1a30.jpg@480w_270h_1c.webp",
   "tags": [
-   "洛天依建模",
-   "vsinger",
-   "虚拟歌手",
-   "VOCALOID CHINA",
-   "洛天依",
-   "全息演唱会",
-   "演唱会"
+   "信仰制作指南",
+   "Vocaloid",
+   "ボカロ",
+   "重音テト"
   ],
-  "desc": "第一次做洛天依建模考据，按全息/MMD/生日会线混剪的。我个人还是觉得2022全息那个模型最灵动，你们觉得哪年最像她？如",
+  "desc": "Vocal : 重音テトSV Music : 佐倉流星 Movie : キャラメルさん",
   "tier": "novice"
  },
  {
@@ -38240,7 +38772,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 32090,
+  "play": 47305,
   "duration": "2:34",
   "cover": "https://i1.hdslb.com/bfs/archive/4d3cb24d15a6c6f24c27d105d46a0bbc0acfbe98.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38254,27 +38786,53 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1fzYX6wEuK",
-  "aid": 117257556466431,
-  "title": "【ACE Studio】约好重逢在《下一首歌》| 心华XinHua全新单曲！听见不一样的她",
-  "artist": "心华Official",
+  "bvid": "BV1cn4E6dEmo",
+  "aid": 117574595582060,
+  "title": "【中文字幕】皮行者/スキンウォーカー(Skinwalker) 重音テト【しぜんすい】",
+  "artist": "一个无聊的念",
   "singers": [
-   "心华"
+   "重音テト"
   ],
-  "lang": "zh",
+  "lang": "ja",
   "year": 2026,
-  "play": 31113,
-  "duration": "4:48",
-  "cover": "https://i0.hdslb.com/bfs/archive/f3f2dff6d73c34591e3a55ded29f621d86e31bc7.jpg@480w_270h_1c.webp",
+  "play": 31519,
+  "duration": "1:53",
+  "cover": "https://i2.hdslb.com/bfs/archive/191fcf98714ee41c69d6f6daff112cf793f86a10.jpg@480w_270h_1c.webp",
   "tags": [
-   "奇迹歌姬心华",
-   "XINHUA",
-   "心华",
-   "虚拟歌手",
-   "原创音乐",
-   "虚拟歌姬"
+   "重音テト",
+   "VOCALOID",
+   "中文字幕",
+   "スキンウォーカー",
+   "しぜんすい",
+   "mv"
   ],
-  "desc": "\"当你听到熟悉的旋律，我又会以什么样的角色出现在你的身边呢？ 再次播放起某一首歌的时候，是否能想起曾经的自己呢？ 那就在",
+  "desc": "https://youtu.be/4gN0pnpr-Y4?si=CJEsG9MX6PfFKCp1 可搬运详情请看个人签名",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1voC4zcE4o",
+  "aid": 117767684492256,
+  "title": "[重演但催眠师亚北+全曲+mv]钻葱向",
+  "artist": "小渔S0S",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 31097,
+  "duration": "2:26",
+  "cover": "https://i0.hdslb.com/bfs/archive/899ff3ac872725db0816bef85e03d0ac10eb18ab.jpg@480w_270h_1c.webp",
+  "tags": [
+   "钻葱",
+   "描改致歉",
+   "VOCALOlD",
+   "重演",
+   "亞北ネル",
+   "重音テト",
+   "初音ミク"
+  ],
+  "desc": "原曲：重演 描改曲：催眠师",
   "tier": "novice"
  },
  {
@@ -38288,7 +38846,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 30714,
+  "play": 44727,
   "duration": "2:43",
   "cover": "https://i2.hdslb.com/bfs/archive/4bcb3abc78656fd59eb87569a3918d3c05004c6d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38311,7 +38869,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 30288,
+  "play": 30326,
   "duration": "3:0",
   "cover": "https://i0.hdslb.com/bfs/archive/3e6eafd428c7646d3fdef6d1cac86abd98628c39.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38325,33 +38883,6 @@ window.SONGS = [
    "初音ミク"
   ],
   "desc": "-",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1sW41127fs",
-  "aid": 33139201,
-  "title": "【初音未来中文原创曲】404【日系曲风】 【胧音出品】【原创PV付】",
-  "artist": "胧音_Long",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2018,
-  "play": 29883,
-  "duration": "7:40",
-  "cover": "https://i2.hdslb.com/bfs/archive/91569e21b424bfb574acffe653245453368723e1.jpg@480w_270h_1c.webp",
-  "tags": [
-   "初音MIKU",
-   "VOCALOIDCHINA",
-   "VOCALOID中文曲",
-   "MIKU",
-   "原创曲",
-   "初音未来",
-   "原创",
-   "初音ミク"
-  ],
-  "desc": "“打不开的404.....从未放弃” 词曲编混：胧 调教：digger 曲绘：短联 PV：吐槽（夕影映像） 404 链接",
   "tier": "novice"
  },
  {
@@ -38403,33 +38934,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV13a4y1p7G8",
-  "aid": 670738426,
-  "title": "アンドロイドガール (Giga Remix)",
-  "artist": "-清泉-",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2020,
-  "play": 28984,
-  "duration": "3:41",
-  "cover": "https://i0.hdslb.com/bfs/archive/1d14324605787efc436e081b1c7eb98a527ab984.jpg@480w_270h_1c.webp",
-  "tags": [
-   "ギガP",
-   "VOCALOID",
-   "アンドロイドガール",
-   "アンデッドアリス",
-   "Giga",
-   "初音ミク",
-   "remix",
-   "初音未来"
-  ],
-  "desc": "http://nbcuni-music.com/deco27/ 自购音源。《アンデッドアリス》专辑数量限定特典。 请勿转",
-  "tier": "novice"
- },
- {
   "bvid": "BV1QkqoB6EqK",
   "aid": 115744201246053,
   "title": "《◯≠囗》圆原创 落洛天依",
@@ -38456,76 +38960,57 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1SFg16KEv7",
-  "aid": 116964072624174,
-  "title": "【乐正龙牙原创】江雪寒【2026虚拟歌手夏浪派对单品/bilibilionly】",
-  "artist": "没有龟壳的乌龟",
+  "bvid": "BV1t8aT6mEJg",
+  "aid": 117326745703711,
+  "title": "【星尘原创】夏色，透明，水仙花【夏再度，于水仙花香中绽放...】(feat.洛天依，Mai)",
+  "artist": "QianSYp",
   "singers": [
-   "乐正龙牙"
+   "洛天依",
+   "星尘"
   ],
   "lang": "zh",
   "year": 2026,
-  "play": 28616,
-  "duration": "3:50",
-  "cover": "https://i1.hdslb.com/bfs/archive/e0c04a60d4209970e222bccea34e24b28cd1b275.jpg@480w_270h_1c.webp",
+  "play": 27942,
+  "duration": "4:47",
+  "cover": "https://i2.hdslb.com/bfs/archive/b87c76171b164c7e911210fa683458c45f7465bb.jpg@480w_270h_1c.webp",
   "tags": [
-   "乐正龙牙",
+   "虚拟之声创作计划",
+   "术力口",
+   "jpop",
    "虚拟歌手",
-   "VOCALOID CHINA",
-   "原创音乐",
-   "VOCALOID",
-   "ACE STUDIO",
-   "Vsinger创作激励计划",
-   "夏浪派对"
+   "中文VOCALOID",
+   "虚拟歌姬",
+   "星尘",
+   "日系"
   ],
-  "desc": "作词：St 作曲：乌龟Sui 编曲：乌龟Sui 混音&母带：乌龟Sui 调校：纳兰寻风 曲绘：雨陌 视频：寒洲 监制：灰",
+  "desc": "送给我的朋友，愿你会为了水仙花的绽放，而期待着生命，和这个世界 ----------------------------",
   "tier": "novice"
  },
  {
-  "bvid": "BV1A34y1B7d2",
-  "aid": 808051318,
-  "title": "Android Girl _ アンドロイドガール Giga Remix - feat. 初音ミク",
-  "artist": "最爱年糕awa",
+  "bvid": "BV1zu41117ph",
+  "aid": 508455225,
+  "title": "【心华墨清弦原创】前奏【心华七周年】",
+  "artist": "柳延之_泽尔莉丝Zealist",
   "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 28412,
-  "duration": "3:39",
-  "cover": "https://i1.hdslb.com/bfs/archive/759850c58f5f06e629fe38316c4762a99e86ac9f.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Vocaloid",
-   "打卡挑战",
-   "初音MIKU",
-   "初音"
-  ],
-  "desc": "▼MUSIC & LYRICS：Giga / DECO*27 【GigaOfficial Channel】 https:",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1cx411r7T3",
-  "aid": 11757646,
-  "title": "乐正绫only同人专辑『Ling聽』宣传PV【黑Nya社】",
-  "artist": "云川川川川打一个就哭",
-  "singers": [
-   "乐正绫"
+   "墨清弦",
+   "心华"
   ],
   "lang": "zh",
-  "year": 2017,
-  "play": 28210,
-  "duration": "5:55",
-  "cover": "https://i1.hdslb.com/bfs/archive/01ec626da8b7fd8cfb96d564f5b994a56d0c1949.jpg@480w_270h_1c.webp",
+  "year": 2022,
+  "play": 27417,
+  "duration": "4:51",
+  "cover": "https://i2.hdslb.com/bfs/archive/c151063c5ccc11301ad2772af2e39cfb19acf845.jpg@480w_270h_1c.webp",
   "tags": [
-   "vocaloid中文曲",
-   "同人音乐",
-   "乐正绫",
-   "Ling聽",
-   "vocaloid",
-   "乐正绫原创曲",
-   "黑Nya社"
+   "墨清弦",
+   "VOCALOID",
+   "原创歌曲",
+   "原创音乐",
+   "虚拟歌手",
+   "心华",
+   "VOCALOID中文曲",
+   "2022虚拟歌手贺岁纪"
   ],
-  "desc": "乐正绫only原创同人专辑-『Ling聽』宣传PV 出品社团：黑Nya社 7月3日微博公布图宣，请关注@云川娘_黑Nya",
+  "desc": "停下别触碰，忍到快发疯。 ==================== 柒·迹 | 心华七周年原创组曲 - jk 前奏 作曲",
   "tier": "novice"
  },
  {
@@ -38555,75 +39040,28 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV18W411B7wT",
-  "aid": 17958428,
-  "title": "【心華V4 日語】炉心融解【授權轉載】",
-  "artist": "陰雨記憶",
-  "singers": [
-   "心华"
-  ],
-  "lang": "zh",
-  "year": 2018,
-  "play": 26031,
-  "duration": "5:27",
-  "cover": "https://i2.hdslb.com/bfs/archive/64bda156b4df2e3af3a08092adb813a1fd0bc641.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "COVER",
-   "心华",
-   "心華",
-   "炉心融解"
-  ],
-  "desc": "來源: https://youtu.be/eycIcMgp77I Base VSQ: Sango312 Edited b",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1Um411m77s",
-  "aid": 1903287877,
-  "title": "「洛天依」威风堂堂(汉语版)",
-  "artist": "Maurice颜语诚_吉吉女装",
+  "bvid": "BV1gu411R7vw",
+  "aid": 509071149,
+  "title": "用网站测一下洛天依的颜值……",
+  "artist": "小烨子摘星",
   "singers": [
    "洛天依"
   ],
   "lang": "zh",
-  "year": 2024,
-  "play": 25895,
-  "duration": "3:19",
-  "cover": "https://i1.hdslb.com/bfs/archive/3ae36d14c894a8bed9a9f1999a8b8bdd2eea9e52.jpg@480w_270h_1c.webp",
+  "year": 2022,
+  "play": 26562,
+  "duration": "1:25",
+  "cover": "https://i0.hdslb.com/bfs/archive/c6d52d826b6a90f4de56a04cc515e045a957167c.jpg@480w_270h_1c.webp",
   "tags": [
-   "洛天依",
-   "威风堂堂",
-   "VOCALOID CHINA",
-   "汉语翻唱",
-   "VOCALOID"
-  ],
-  "desc": "洛天依演唱的威风堂堂中文填词版，为沈病娇填词版。至于音频来源我已经找不到了。图片来自于酷狗音乐洛天依问答区的网友分享的图",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1bKqYYBE3t",
-  "aid": 113639902155626,
-  "title": "天依这姿势…好机会！（乛v乛）嘿嘿",
-  "artist": "灰鲸Orz",
-  "singers": [
-   "洛天依",
-   "乐正绫"
-  ],
-  "lang": "zh",
-  "year": 2024,
-  "play": 25414,
-  "duration": "1:21",
-  "cover": "https://i1.hdslb.com/bfs/archive/9ca4c20550b52ddf730fd48eeda502af0ad3321d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "洛天依",
+   "二次元",
+   "整活",
    "Vsinger创作激励计划",
-   "Vsinger创作激励计划2024冬季物语",
-   "必剪创作",
-   "Vsinger",
-   "乐正绫",
+   "网站",
+   "洛天依",
+   "天依",
    "VOCALOID"
   ],
-  "desc": "-",
+  "desc": "https://www.prettyscale.com/zh/ 就单纯的整个活，天依最漂亮的 (‵▽′)/",
   "tier": "novice"
  },
  {
@@ -38636,7 +39074,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 25444,
+  "play": 25468,
   "duration": "6:24",
   "cover": "https://i1.hdslb.com/bfs/archive/740a76c1e440ce5490319b76bf4a3e0151eb7bad.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38653,84 +39091,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1AyyWziE1J",
-  "aid": 117647962282340,
-  "title": "【洛天依言和原创】“忽梦少年时，白马轻裘，与我周旋久。”",
-  "artist": "-野青-",
-  "singers": [
-   "洛天依",
-   "言和"
-  ],
-  "lang": "zh",
-  "year": 2026,
-  "play": 25151,
-  "duration": "3:40",
-  "cover": "https://i0.hdslb.com/bfs/archive/062aebb23d924755cc84ce976c845e7de22b2cdc.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID CHINA",
-   "言和",
-   "原创音乐",
-   "洛天依",
-   "Vsinger创作激励计划",
-   "中文VOCALOID"
-  ],
-  "desc": "本家信息BV1zHbh68Enx - 策划/作曲/混音：云卷 作词：野青 演唱：洛天依、言和 调声：伊芙琳、冬竹 曲绘：",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1hz4y1u7Po",
-  "aid": 574989988,
-  "title": "【初音ミクNT/中文字幕】Yellow-Kz【Gray】",
-  "artist": "写生薄",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2023,
-  "play": 24912,
-  "duration": "3:18",
-  "cover": "https://i1.hdslb.com/bfs/archive/3f70454e59d1799b2178e7cfae96cb5a365e974d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID",
-   "中文字幕",
-   "Yellow",
-   "2023虚拟歌手创作赛",
-   "COVER",
-   "虚拟歌手分享官",
-   "Movie",
-   "初音ミク"
-  ],
-  "desc": "原曲：Yellow by kz Bilibili：【【初音ミク】「Yellow」PV】 https://www.bili",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1Ff421B7u2",
-  "aid": 1206341108,
-  "title": "【洛天依原创曲】HONEYi·洛天依only【无名社】",
-  "artist": "无名社",
-  "singers": [
-   "洛天依",
-   "ONE"
-  ],
-  "lang": "zh",
-  "year": 2024,
-  "play": 24632,
-  "duration": "3:49",
-  "cover": "https://i2.hdslb.com/bfs/archive/25820a6feae2cde47c4f38327185dfd46a61a426.jpg@480w_270h_1c.webp",
-  "tags": [
-   "甜品",
-   "原创曲",
-   "洛天依",
-   "原创音乐",
-   "恋爱",
-   "2024虚拟歌手创作赛",
-   "无名社",
-   "VOCALOID CHINA"
-  ],
-  "desc": "《HONEYi》无名社四本同名宣传曲 参本画师（无特定顺序） AMAMI@麻麻麻麻麻麻米酱 、沐雪Arayuki@沐雪A",
-  "tier": "novice"
- },
- {
   "bvid": "BV1CgC9z7E3g",
   "aid": 117783136377187,
   "title": "春を、忘れる。feat. 初音ミク",
@@ -38740,7 +39100,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 24616,
+  "play": 30123,
   "duration": "3:16",
   "cover": "https://i0.hdslb.com/bfs/archive/ce6e12d3f3dc06da0bee9e37d9ae7fbd22037253.jpg@480w_270h_1c.webp",
   "tags": [
@@ -38753,28 +39113,59 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1dq4y1c7t9",
-  "aid": 550876009,
-  "title": "【上元胜景，十里华灯】不夜城【心华古风原创】【心华拜年祭•心笺单品】【专辑《心语》收录】【2022心华拜年祭首发】",
-  "artist": "星语心华",
+  "bvid": "BV1TFxk6eEhy",
+  "aid": 117533172632736,
+  "title": "【星尘诗岸摇滚】“明明说好要一起好好活下去的”《我马上就要死了》",
+  "artist": "NK_nekoP",
   "singers": [
-   "心华"
+   "星尘",
+   "诗岸"
   ],
   "lang": "zh",
-  "year": 2022,
-  "play": 24364,
-  "duration": "3:24",
-  "cover": "https://i1.hdslb.com/bfs/archive/068bff880220b0c9475bf587ccfb5928698cbdff.jpg@480w_270h_1c.webp",
+  "year": 2026,
+  "play": 24502,
+  "duration": "2:53",
+  "cover": "https://i0.hdslb.com/bfs/archive/0e2dec298d05b4435d53e5253619e1a2a79ebef2.jpg@480w_270h_1c.webp",
   "tags": [
-   "原创歌曲",
-   "2022虚拟歌手贺岁纪",
-   "VOCALOIDCHINA",
-   "心华",
-   "古风",
-   "心华拜年祭"
+   "新世代音乐人计划手搓赛道",
+   "诗岸",
+   "星尘",
+   "完整版",
+   "摇滚",
+   "原创",
+   "五维介质",
+   "Synthesizer V"
   ],
-  "desc": "策划&词作：星语 作曲&编曲&混音：是工不是口 演唱：心华 调教：Creuzer 曲绘：XU pv：琉璃猫映像-卷卷 来",
+  "desc": "那年春天摘下的一朵樱花，夏天轻抚泠泠作响的山泉，秋天附身捡起的枫叶，冬天在街边堆起的雪人。春风，夏雨，湖上的游船，璀璨的",
   "tier": "novice"
+ },
+ {
+  "bvid": "BV1s7ULzoERK",
+  "aid": 117812412679147,
+  "title": "【中文字幕】ハピバ/HBD/生日快乐 feat.亞北ネル【dada】",
+  "artist": "キャラメル布丁",
+  "singers": [
+   "初音ミク",
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 24135,
+  "duration": "2:21",
+  "cover": "https://i2.hdslb.com/bfs/archive/fd08d53e06070555c0e2106754af88af9f6bc09b.jpg@480w_270h_1c.webp",
+  "tags": [
+   "ハピバ",
+   "芝豆",
+   "术力口",
+   "dada",
+   "HBD",
+   "亞北ネル",
+   "重音テト",
+   "MV"
+  ],
+  "desc": "https://youtu.be/2xJo3n-tKmA?si=ufqYND--iYex6P1O ハピバ（HBD) ——",
+  "tier": "novice",
+  "yt": "2xJo3n-tKmA"
  },
  {
   "bvid": "BV1Wx411w7pU",
@@ -38830,165 +39221,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1qGCXYoEa5",
-  "aid": 113332308680199,
-  "title": "𝟒𝐊/𝟔𝟎𝐅𝐏𝐒『Sweet Devil（甜蜜恶魔）』八王子P，自制特效字幕，魔法未来2015",
-  "artist": "木槿凉夏如初",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 22440,
-  "duration": "3:52",
-  "cover": "https://i2.hdslb.com/bfs/archive/191667bab0673870fcf131586b6129735f9a2cfe.jpg@480w_270h_1c.webp",
-  "tags": [
-   "八王子P",
-   "Sweet Devil",
-   "特效字幕",
-   "甜蜜恶魔",
-   "魔法未来",
-   "VOCALOID",
-   "初音未来",
-   "2015"
-  ],
-  "desc": "超清画质补帧，补分辨率，自制特效字幕 曲目：甜蜜恶魔 演唱：初音未来",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1AfCZzcEZ3",
-  "aid": 117769513211268,
-  "title": "如果千本樱是一首中文歌......",
-  "artist": "芳彼芮泽安",
-  "singers": [
-   "洛天依",
-   "乐正绫",
-   "言和",
-   "乐正龙牙",
-   "徵羽摩柯",
-   "墨清弦"
-  ],
-  "lang": "zh",
-  "year": 2026,
-  "play": 22398,
-  "duration": "4:5",
-  "cover": "https://i0.hdslb.com/bfs/archive/a6836d1073884b720583c66cf1c67c7de80ffd34.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Vsinger创作激励计划",
-   "徵羽摩柯",
-   "乐正龙牙",
-   "乐正绫",
-   "言和",
-   "中文填词",
-   "洛天依",
-   "千本樱"
-  ],
-  "desc": "————原曲信息———— 歌曲名：千本桜(千本樱) 原曲：黑うち ————本次制作———— Vocal：洛天依、言和、乐",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1JtUTYmEMh",
-  "aid": 113475686761025,
-  "title": "【音楽的同位体】ナイトオウルミュージアム（小夜猫子的博物馆）/ V.I.P #6【中文CC字幕】",
-  "artist": "神椿音乐站",
-  "singers": [
-   "可不",
-   "星界"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 22161,
-  "duration": "3:3",
-  "cover": "https://i2.hdslb.com/bfs/archive/1c9eade858ce0339b335ae65de6c674a3d480e69.jpg@480w_270h_1c.webp",
-  "tags": [
-   "神椿工作室",
-   "音楽的同位体",
-   "VOCALOID",
-   "裏命",
-   "狐子",
-   "羽累",
-   "可不",
-   "星界"
-  ],
-  "desc": "https://www.youtube.com/watch?v=htsl8Su89cA V.I.Pがお届けするオリジナル",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1fmG9zAE9n",
-  "aid": 114425814064227,
-  "title": "【4K】猫粮/Cat food 2015魔法未来 DTS",
-  "artist": "青莲の伤",
-  "singers": [
-   "初音ミク",
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2025,
-  "play": 21806,
-  "duration": "5:3",
-  "cover": "https://i1.hdslb.com/bfs/archive/cdc6f5708d9bef145a2d58d667f63658fdee1d19.jpg@480w_270h_1c.webp",
-  "tags": [
-   "MAGICAL MIRAI",
-   "初音ミク",
-   "4K超清",
-   "LIVE",
-   "4K",
-   "音乐现场",
-   "初音未来",
-   "VOCALOID"
-  ],
-  "desc": "做竖屏的源，超乎想象的麻烦。索性直接发出来了。",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1rJDDBuEkz",
-  "aid": 116389520083923,
-  "title": "免费VOCALOID、编曲、曲绘、剪辑资源下载站",
-  "artist": "狐P",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 21771,
-  "duration": "2:20",
-  "cover": "https://i0.hdslb.com/bfs/archive/72ec8af2a54770412b112643af42afab4a69d8e2.jpg@480w_270h_1c.webp",
-  "tags": [
-   "资源下载",
-   "软件",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "网站：cloud.leafing.xyz",
-  "tier": "novice"
- },
- {
-  "bvid": "BV15rsJ6VEFD",
-  "aid": 117619592011722,
-  "title": "【洛天依】请你活下去吧...",
-  "artist": "蒙面白p_White",
-  "singers": [
-   "洛天依"
-  ],
-  "lang": "zh",
-  "year": 2026,
-  "play": 21768,
-  "duration": "4:11",
-  "cover": "https://i1.hdslb.com/bfs/archive/7d6d63cbdf4c31e4aa5ad24fe15f7be187daffa3.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOID CHINA",
-   "原创音乐",
-   "虚拟之声创作计划",
-   "洛天依",
-   "VOCALOID",
-   "中术",
-   "青春伤痛",
-   "术力口"
-  ],
-  "desc": "作曲\\作词\\编曲\\调教\\混音：蒙面白p 曲绘：璐羽不想说话 这首歌不是写给任何人的，也不为救某个人，只是一个饱受生命折磨",
-  "tier": "novice"
- },
- {
   "bvid": "BV1X5Coz3E97",
   "aid": 117768506573222,
   "title": "初音未来困在画框里",
@@ -38999,7 +39231,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 21046,
+  "play": 21645,
   "duration": "1:2",
   "cover": "https://i2.hdslb.com/bfs/archive/aba2e2b42d0da6b2a720f61cc2e3e37f31907f7d.jpg@480w_270h_1c.webp",
   "tags": [
@@ -39011,29 +39243,28 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1SAh16dE8L",
-  "aid": 117330352802650,
-  "title": "【星尘原创】旅人啊，为什么人们离开灯火，一生不肯停下？",
-  "artist": "哆啦慢",
+  "bvid": "BV1XwVS6wEfz",
+  "aid": 116669179562167,
+  "title": "《像神一样呐》但是DECO调的",
+  "artist": "夕阳晚君a",
   "singers": [
-   "星尘"
+   "初音ミク"
   ],
-  "lang": "zh",
+  "lang": "ja",
   "year": 2026,
-  "play": 19747,
-  "duration": "4:52",
-  "cover": "https://i1.hdslb.com/bfs/archive/af6bb07880cf6d178d01d4b63e1d48d08b1506c1.jpg@480w_270h_1c.webp",
+  "play": 19696,
+  "duration": "3:22",
+  "cover": "https://i2.hdslb.com/bfs/archive/ec9991d0493ba96499c57ed7c5ddf632485065ef.jpg@480w_270h_1c.webp",
   "tags": [
-   "新世代音乐人计划手搓赛道",
-   "Synthesizer V",
+   "像神一样呐",
+   "PINOCCHIOP",
+   "deco",
    "VOCALOID CHINA",
-   "五维介质",
-   "旅人",
-   "中文VOCALOID",
-   "原创音乐",
-   "星尘"
+   "DECO*27",
+   "VOCALOID",
+   "初音ミク"
   ],
-  "desc": "画面是用ai做的，虽然我的手绘十分精美，但奈何太过高雅，还是让ai出马吧 《旅人旅人》 词曲调编混：哆啦慢 vocal：",
+  "desc": "素材无大部分内容修改，素材音频来源DECO网易云音乐所发，非本人所做，请注意分辨！",
   "tier": "novice"
  },
  {
@@ -39057,109 +39288,6 @@ window.SONGS = [
    "星尘原创"
   ],
   "desc": "《命运的咏叹调》 词曲编调混：长安 曲绘：asa证 演唱：星尘 和声/意大利语：sv合唱团 （意大利语的歌词来自《为艺术",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1Q4411P7oG",
-  "aid": 55541265,
-  "title": "【乐正龙牙×墨清弦原创】奥利奥与葡萄酒【同人合志同名曲】",
-  "artist": "阿原Adam",
-  "singers": [
-   "乐正龙牙",
-   "墨清弦"
-  ],
-  "lang": "zh",
-  "year": 2019,
-  "play": 19217,
-  "duration": "3:7",
-  "cover": "https://i0.hdslb.com/bfs/archive/ea57337c4bd4ca5514bbba59208b24eddf0c5897.jpg@480w_270h_1c.webp",
-  "tags": [
-   "VOCALOIDCHINA",
-   "归芜",
-   "乐正龙牙",
-   "自制",
-   "小清新",
-   "龙墨",
-   "VOCALOID",
-   "原创曲"
-  ],
-  "desc": "同名同人合志《奥利奥与葡萄酒》TB通贩中 可搜索店铺 ： 皮皮工坊 链接：https://m.tb.cn/h.eUYg7",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1hNU4zeEqC",
-  "aid": 117803386405081,
-  "title": "【本家投稿】信仰の作り方 / 重音テトSV",
-  "artist": "佐倉流星_official",
-  "singers": [
-   "重音テト"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 32425,
-  "duration": "2:48",
-  "cover": "https://i0.hdslb.com/bfs/archive/54ed7800f917878dcff0a6c746f5e851485d1a30.jpg@480w_270h_1c.webp",
-  "tags": [
-   "信仰制作指南",
-   "Vocaloid",
-   "ボカロ",
-   "重音テト"
-  ],
-  "desc": "Vocal : 重音テトSV Music : 佐倉流星 Movie : キャラメルさん",
-  "tier": "novice"
- },
- {
-  "bvid": "BV194421D7F5",
-  "aid": 1755587485,
-  "title": "【Vsinger原创 | 第五人格同人曲】《欧律狄刻》/全员向",
-  "artist": "玄羽遥",
-  "singers": [
-   "洛天依",
-   "乐正绫",
-   "言和",
-   "乐正龙牙",
-   "徵羽摩柯",
-   "墨清弦"
-  ],
-  "lang": "zh",
-  "year": 2024,
-  "play": 19038,
-  "duration": "3:29",
-  "cover": "https://i0.hdslb.com/bfs/archive/cf727835d76ec74892993ce8deb3f19fa1b17e2a.jpg@480w_270h_1c.webp",
-  "tags": [
-   "徵羽摩柯",
-   "Vsinger创作激励计划2024夏日回响",
-   "原创",
-   "VOCALOID",
-   "Vsinger创作激励计划",
-   "乐正绫",
-   "言和",
-   "乐正龙牙"
-  ],
-  "desc": "曲名：《欧律狄刻》 词曲：玄羽遥 混音：@0ctavarium 演唱：洛天依（调：@焓Enthalpy ） 言和(调：@",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1BW411D7Ty",
-  "aid": 30286806,
-  "title": "【初音ミク】感伤受虐狂【cosMo＠暴走P】",
-  "artist": "妄想Delusions",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2018,
-  "play": 18950,
-  "duration": "7:30",
-  "cover": "https://i0.hdslb.com/bfs/archive/cd2503fa763cf83b15a8a76245988ed8c956eccd.jpg@480w_270h_1c.webp",
-  "tags": [
-   "cosMo＠暴走P",
-   "VOCALOID夏曲",
-   "COSMO@暴走P",
-   "感傷マゾヒスト",
-   "初音ミク"
-  ],
-  "desc": "sm33747740 https://youtu.be/MoyBi5SM7XI みなさーん！今年の夏はどうでしたかーーー",
   "tier": "novice"
  },
  {
@@ -39190,26 +39318,49 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1Dt411B7Y1",
-  "aid": 39731219,
-  "title": "【GUMI】 雪月花 【オリジナル曲：RE】【OFFICIAL】",
-  "artist": "devilish5150",
+  "bvid": "BV1a4y2zjEMH",
+  "aid": 117680963061402,
+  "title": "【中泰字幕】นิติภาวะ/法人资格 feat.重音テト【manaoP】",
+  "artist": "キャラメル布丁",
   "singers": [
-   "GUMI"
+   "重音テト"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 18592,
+  "duration": "3:41",
+  "cover": "https://i2.hdslb.com/bfs/archive/deac66efa47067e07a6bb866b09fffc67ff44964.jpg@480w_270h_1c.webp",
+  "tags": [
+   "重音テト",
+   "นิติภาวะ",
+   "manaoP",
+   "法人资格",
+   "术力口",
+   "中文字幕"
+  ],
+  "desc": "https://youtu.be/uuZKU7faIvo?si=HT3IGbOF88QiMQU6 ความสุขของท",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV1tE411d7VK",
+  "aid": 71115407,
+  "title": "【鏡音リン】adult children【カンザキイオリ】",
+  "artist": "rotbala",
+  "singers": [
+   "鏡音リン"
   ],
   "lang": "ja",
   "year": 2019,
-  "play": 18375,
-  "duration": "5:3",
-  "cover": "https://i1.hdslb.com/bfs/archive/6291561689dd7bb25c3d5ddedc4975a7edea6865.jpg@480w_270h_1c.webp",
+  "play": 18431,
+  "duration": "4:1",
+  "cover": "https://i0.hdslb.com/bfs/archive/c0953dba0e491606cb9ed0955b41d5e7352fafbd.jpg@480w_270h_1c.webp",
   "tags": [
-   "VOCALOIDCHINA",
-   "GUMI",
-   "原创曲",
-   "音乐",
-   "自制"
+   "カンザキイオリ",
+   "アダルトチルドレン",
+   "VOCALOID",
+   "鏡音リン"
   ],
-  "desc": "大家好！あけましておめでとうございます！ダルPです。 私事で恐縮ですが、2019年1月1日でボカロPデビュー10周年を迎",
+  "desc": "https://youtu.be/Ll0xpP7dHPE https://www.nicovideo.jp/watch/",
   "tier": "novice"
  },
  {
@@ -39235,6 +39386,32 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1CWxt6DEbS",
+  "aid": 117542098108659,
+  "title": "【本家投稿】才女ダリアの人形劇 / -Red- feat. 初音ミク V6（才女大丽花的人偶剧）",
+  "artist": "-Red-official",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2026,
+  "play": 18333,
+  "duration": "2:6",
+  "cover": "https://i0.hdslb.com/bfs/archive/229cbfbfdfc29b2e3196617873b1b67b27a64142.jpg@480w_270h_1c.webp",
+  "tags": [
+   "原创曲",
+   "オリジナル曲",
+   "日本",
+   "初音未来",
+   "VOCALOID",
+   "-Red-",
+   "术力口"
+  ],
+  "desc": "-Red- 本人投稿（官方账号）/ 本人によるアップロードです 曲名：才女ダリアの人形劇（中文：才女大丽花的人偶剧） 初",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV1QhChzeEA3",
   "aid": 117752182343122,
   "title": "【初音ミク·重音テト】悪ノ娘 & 悪ノ召使",
@@ -39245,7 +39422,7 @@ window.SONGS = [
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 18298,
+  "play": 18593,
   "duration": "5:42",
   "cover": "https://i1.hdslb.com/bfs/archive/9a4876bde25548b5d8924c2357422e231614ea62.jpg@480w_270h_1c.webp",
   "tags": [
@@ -39258,182 +39435,94 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV17y1Wz8ExD",
-  "aid": 117686935821836,
-  "title": "【乐正绫solo同人专辑】《试香Linger》试听PV【中文/英文/粤语】【Ace/V3/V5】",
-  "artist": "是纪远不是之元",
-  "singers": [
-   "乐正绫",
-   "言和"
-  ],
-  "lang": "zh",
-  "year": 2026,
-  "play": 17680,
-  "duration": "6:34",
-  "cover": "https://i1.hdslb.com/bfs/archive/c7c1954c86972c0043b09ca026075a0740e945bc.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Vsinger创作激励计划",
-   "乐正绫",
-   "VOCALOID CHINA",
-   "英文",
-   "同人",
-   "专辑",
-   "粤语",
-   "中文"
-  ],
-  "desc": "“陪伴我……直到香气与永恒的尽头。” —————————————————— Intro-Blush 作曲/编曲： @味素",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1D6UezXE54",
-  "aid": 117806725072425,
-  "title": "【原创曲/重音テト】所有人！感受爵士大乐队！【星が出会えた奇跡】",
-  "artist": "Cuppudding卡普布丁",
+  "bvid": "BV1ZDU5z5Enz",
+  "aid": 117812647429269,
+  "title": "【中文字幕】Dieくらい/讨厌到想死 feat.重音テト【Chopil】",
+  "artist": "キャラメル布丁",
   "singers": [
    "重音テト"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 17298,
-  "duration": "4:23",
-  "cover": "https://i1.hdslb.com/bfs/archive/08ef2341ab3a06ef3645019c35bf1209ab804e6e.jpg@480w_270h_1c.webp",
+  "play": 17784,
+  "duration": "2:15",
+  "cover": "https://i1.hdslb.com/bfs/archive/f042ae9becfe905d84855fbf4aa88752d45e4c13.jpg@480w_270h_1c.webp",
   "tags": [
-   "卡普布丁",
-   "术力口（ ボカロ）",
-   "Synthesizer V",
-   "teto",
-   "虚拟歌手",
-   "原创音乐",
+   "讨厌到想死",
+   "Dieくらい",
    "重音テト",
-   "VOCALOID"
-  ],
-  "desc": "大家好——☆ 这里是卡普布丁\\(*´∀｀*)人(*´∀｀*)/！☆由Hakubun和Kseiun组成的从音乐组合☆ ✨与",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1wQGqz4EJc",
-  "aid": 114431904253596,
-  "title": "【洛天依×乐正绫】国际歌｜劳动节快乐｜世界人民大团结万岁",
-  "artist": "BOWENHUANG",
-  "singers": [
-   "洛天依",
-   "乐正绫"
-  ],
-  "lang": "zh",
-  "year": 2025,
-  "play": 17118,
-  "duration": "4:17",
-  "cover": "https://i0.hdslb.com/bfs/archive/1cc197a9af47a300c6ed2793f15b26c15c09decb.jpg@480w_270h_1c.webp",
-  "tags": [
-   "洛天依",
-   "劳动节",
-   "世界人民大团结万岁",
-   "VOCALOIDCHINA",
-   "乐正绫",
-   "国际歌",
-   "ACE",
-   "人民万岁"
-  ],
-  "desc": "谱曲: 皮埃尔·狄盖特 填词: 欧仁·鲍狄埃 演唱: 洛天依、乐正绫 调混: BOWENHUANG 后期: BOWENH",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1PT41147F7",
-  "aid": 486358522,
-  "title": "【墨清弦原创曲】孤岛日志【墨清弦五周年生贺曲】",
-  "artist": "墨清弦相关收集站",
-  "singers": [
-   "墨清弦"
-  ],
-  "lang": "zh",
-  "year": 2023,
-  "play": 17077,
-  "duration": "4:18",
-  "cover": "https://i0.hdslb.com/bfs/archive/ba8543255ba543d76015d1b21dc05f9a650fd69d.jpg@480w_270h_1c.webp",
-  "tags": [
-   "墨清弦",
-   "墨清弦五周年生日快乐",
-   "原创曲",
-   "Vsing",
-   "VOCALOID CHINA",
    "VOCALOID",
-   "VOCALOID中文曲",
-   "虚拟歌手"
+   "中文字幕",
+   "Chopil",
+   "Meglo",
+   "术力口"
   ],
-  "desc": "“渴望成为你落脚” 墨清弦五周年原创EP.《爱与我》友爱主题曲 谢谢你曾经路过我的生命，或许，我也有勇气，去将某人的生命",
-  "tier": "novice"
+  "desc": "https://youtu.be/wR3vw5exnb4?si=clzG_F93bscupnsi Vocal：重音テト ",
+  "tier": "novice",
+  "yt": "wR3vw5exnb4"
  },
  {
-  "bvid": "BV1Du411d72M",
-  "aid": 506252741,
-  "title": "劣等上等－（中文字幕）",
-  "artist": "BEI___",
+  "bvid": "BV1kQUazqEU9",
+  "aid": 117806104316325,
+  "title": "社会适应体操第一 初音未来・重音Teto x彩监小电视",
+  "artist": "渣z先生",
   "singers": [
-   "初音未来",
-   "镜音铃",
-   "镜音连"
-  ],
-  "lang": "ja",
-  "year": 2021,
-  "play": 16776,
-  "duration": "3:55",
-  "cover": "https://i2.hdslb.com/bfs/archive/397dc215639d24a86025f8038e41ac157defe621.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟歌手",
-   "镜音铃",
-   "VOCALOID",
-   "初音未来",
-   "镜音连",
-   "镜音双子"
-  ],
-  "desc": "素材来源于油管Nico Nico官方账号 「Nico Nico 超会议 2020 夏」 双子的10周年曲子，Giga君的",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1d4ccz2EXM",
-  "aid": 116036024145517,
-  "title": "【Project Sekai/自制】ミスクレイジースピード MASTER 35",
-  "artist": "M36",
-  "singers": [
-   "初音ミク"
+   "初音未来"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 16704,
-  "duration": "2:27",
-  "cover": "https://i1.hdslb.com/bfs/archive/4a259365cb0f677ec9614432c93603deee06eed9.jpg@480w_270h_1c.webp",
+  "play": 17390,
+  "duration": "3:10",
+  "cover": "https://i0.hdslb.com/bfs/archive/f955a111c1386c95a38b1f523c601ffe91811cdd.jpg@480w_270h_1c.webp",
   "tags": [
-   "PolarisChord",
-   "自制谱",
-   "Project SEKAI",
-   "世界计划",
-   "音游",
-   "cosMo@暴走P",
-   "音乐游戏",
-   "游戏"
+   "VOCALOID CHINA",
+   "VOCALOID",
+   "体操"
   ],
-  "desc": "暴走P在PolarisChord献给术粉长达4年的一封情书—— 作为机关枪续作，原谱的配置比较多，谱风上也就几乎没有使用",
+  "desc": "-",
   "tier": "novice"
  },
  {
-  "bvid": "BV1Nb411P7X6",
-  "aid": 35024914,
-  "title": "自白／RINGO ft.初音ミク",
-  "artist": "音乐视频转载技术专家",
+  "bvid": "BV1EX4y1g7ui",
+  "aid": 714956046,
+  "title": "『んっあっあっ。』",
+  "artist": "泥泞小海盗",
   "singers": [
    "初音ミク"
   ],
   "lang": "ja",
-  "year": 2018,
-  "play": 16452,
-  "duration": "4:16",
-  "cover": "https://i0.hdslb.com/bfs/archive/a4ebf1697670272ecb88111b4ac7e7e891fbe9ae.jpg@480w_270h_1c.webp",
+  "year": 2021,
+  "play": 17066,
+  "duration": "3:32",
+  "cover": "https://i2.hdslb.com/bfs/archive/cc4dadde7ab56d2441a3c8bf09d70d63b54ec4ea.jpg@480w_270h_1c.webp",
   "tags": [
-   "初音ミク",
-   "RINGO",
-   "VOCALOID"
+   "VOCALOIDCHINA",
+   "初音MIKU"
   ],
-  "desc": "https://youtu.be/NMAJ6OlXBDw あなたたちの幸せを願っています。私を忘れてください。",
+  "desc": "https://youtu.be/ZDfedFXfb3w 搬 『んっあっあっ。』 Vocal 初音ミク 作詞作曲動画 S",
+  "tier": "novice",
+  "yt": "ZDfedFXfb3w"
+ },
+ {
+  "bvid": "BV1hA1RYbEXM",
+  "aid": 113255032816805,
+  "title": "Hatsune Miku - melody... (2007)",
+  "artist": "P_Mushroom",
+  "singers": [
+   "初音ミク"
+  ],
+  "lang": "ja",
+  "year": 2024,
+  "play": 16593,
+  "duration": "4:54",
+  "cover": "https://i0.hdslb.com/bfs/archive/5ab56518d0d22a6e510bda08c7b61b6ac33106de.jpg@480w_270h_1c.webp",
+  "tags": [
+   "Trance",
+   "y2k",
+   "DIVA",
+   "初音ミク"
+  ],
+  "desc": "sm1783839 搬点上古老物",
   "tier": "novice"
  },
  {
@@ -39538,81 +39627,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1DjY5ePEwf",
-  "aid": 112935661735338,
-  "title": "[中字]みゅーじっく えんじぇぅ 豆カカオ feat.初音ミク",
-  "artist": "MuratBeysss",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2024,
-  "play": 15874,
-  "duration": "3:40",
-  "cover": "https://i2.hdslb.com/bfs/archive/5589879a9817c38d6096f18b5c304c1e48502590.jpg@480w_270h_1c.webp",
-  "tags": [
-   "中文",
-   "初音ミク",
-   "VOCALOID",
-   "みゅーじっく えんじぇぅ",
-   "豆カカオ",
-   "日语",
-   "中字"
-  ],
-  "desc": "YouTube https://www.youtube.com/watch?v=s0EGvcQUbxc NicoNico",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1DT411j7jt",
-  "aid": 471446100,
-  "title": "いちにのさんで feat.初音ミク",
-  "artist": "nogumi",
-  "singers": [
-   "初音ミク",
-   "GUMI"
-  ],
-  "lang": "ja",
-  "year": 2022,
-  "play": 15824,
-  "duration": "4:3",
-  "cover": "https://i1.hdslb.com/bfs/archive/418c10cba89cfb6492d33c3bd9d57d2316a489f2.jpg@480w_270h_1c.webp",
-  "tags": [
-   "虚拟歌手",
-   "VOCALOID",
-   "nogumi",
-   "音乐",
-   "初音MIKU"
-  ],
-  "desc": "◇Music/Illust/muvie nogumi Twitter：https://twitter.com/nogum",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1idHszqEAb",
-  "aid": 115299772795437,
-  "title": "【乐正龙牙原创曲】乱序【2025乐正龙牙生贺/旧梦荒忆系列曲·战墟之梦】",
-  "artist": "悠枫在上班",
-  "singers": [
-   "乐正龙牙"
-  ],
-  "lang": "zh",
-  "year": 2025,
-  "play": 15814,
-  "duration": "3:49",
-  "cover": "https://i0.hdslb.com/bfs/archive/49f9d5ac6bad1944e6c1218748c10dd3887a06b6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "原创音乐",
-   "乐正龙牙八周年",
-   "VSINGER",
-   "中文VOCALOID",
-   "VOCALOID CHINA",
-   "音乐",
-   "乐正龙牙",
-   "VOCALOID"
-  ],
-  "desc": "旧时之梦，一些已经荒芜的回忆，织就我们的歌。 “我曾梦到纷飞的战火，坍塌的秩序，骤来的死亡。这些最好，永远只是个梦。” ",
-  "tier": "novice"
- },
- {
   "bvid": "BV18ZCFz1ErP",
   "aid": 117750102033619,
   "title": "【徵羽摩柯原创曲】花音【阿良良木健×徵羽摩柯 第一首生贺曲】",
@@ -39636,30 +39650,6 @@ window.SONGS = [
    "花音"
   ],
   "desc": "【请佩戴耳机享受本曲，获得更好效果】 一个人的花期能有多久？ 或许只有短短数月， 或许仅有数载， 但也有可能，直到永远。",
-  "tier": "novice"
- },
- {
-  "bvid": "BV1hjy6zfE8W",
-  "aid": 117676416434482,
-  "title": "受伤痛苦的时候，表现得脆弱一点，刚刚好丨拟花夜蛉 ∙ 初音未来",
-  "artist": "我是开水KAISHUI",
-  "singers": [
-   "初音未来"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 15454,
-  "duration": "3:0",
-  "cover": "https://i0.hdslb.com/bfs/archive/7b1b315ebef7ff199ab60226a7415f9b1c1614eb.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Best Friend Remix",
-   "3D",
-   "MMD",
-   "初音未来",
-   "舞蹈",
-   "VOCALOID"
-  ],
-  "desc": "：） 通过网盘分享的文件：拟花夜蛉 ∙ 初音未来.zip 链接: https://pan.baidu.com/s/1Kv",
   "tier": "novice"
  },
  {
@@ -39787,6 +39777,34 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1zYmwBsETV",
+  "aid": 115677578921760,
+  "title": "ryo 创作的《Melt（融化）》 feat. 初音未来 高清版（个人已加字幕，n站发行18周年特作）",
+  "artist": "那個七里香屬於妳",
+  "singers": [
+   "初音ミク",
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 14588,
+  "duration": "4:17",
+  "cover": "https://i1.hdslb.com/bfs/archive/01aca490d7a93514043c295f3787557d72549695.jpg@480w_270h_1c.webp",
+  "tags": [
+   "中文",
+   "VOCALOID",
+   "初音ミク",
+   "字幕",
+   "ボ力口",
+   "メルト",
+   "ryo",
+   "初音未来"
+  ],
+  "desc": "https://m.youtube.com/watch?v=iIYKRz2kFpw&list=RDiIYKRz2kFpw",
+  "tier": "novice",
+  "yt": "iIYKRz2kFpw"
+ },
+ {
   "bvid": "BV1F3yAzBEhR",
   "aid": 117772851872194,
   "title": "星尘原创独立摇滚SSOK 2026remix",
@@ -39892,33 +39910,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1ZCtGzUEAb",
-  "aid": 114970050171705,
-  "title": "小馋猫洛天依我超想要！大漫匠AniMester 洛天依&墨清弦 茶歇奇遇Ver. 1/7 手办 【吾昂王的模玩分享】",
-  "artist": "吾昂王的模玩分享",
-  "singers": [
-   "洛天依",
-   "墨清弦"
-  ],
-  "lang": "zh",
-  "year": 2025,
-  "play": 13512,
-  "duration": "1:56",
-  "cover": "https://i2.hdslb.com/bfs/archive/7e3cfbddfe013b9c8b21bafedf304ac9288e19bf.jpg@480w_270h_1c.webp",
-  "tags": [
-   "Vsinger",
-   "手办模玩",
-   "手办",
-   "手办模型",
-   "手办模玩怎么玩？",
-   "开箱",
-   "大漫匠",
-   "墨清弦"
-  ],
-  "desc": "来我直播间领券下单更优惠！还可和欧气宝箱叠加使用100%概率随机减尾款，最高可得免尾款！",
-  "tier": "novice"
- },
- {
   "bvid": "BV1uW1xzQEY8",
   "aid": 117688059828826,
   "title": "【中文字幕】伤痕化作艺术！/キズがアートになっちゃった！feat. 重音テト/Scars Became Art! 【munina】",
@@ -39969,6 +39960,37 @@ window.SONGS = [
   "tier": "novice"
  },
  {
+  "bvid": "BV1kru96jEdT",
+  "aid": 117069718753436,
+  "title": "【Vsinger全员】别把夏天关掉",
+  "artist": "昏昏欲睡的柯基p",
+  "singers": [
+   "洛天依",
+   "乐正绫",
+   "言和",
+   "乐正龙牙",
+   "徵羽摩柯",
+   "墨清弦"
+  ],
+  "lang": "zh",
+  "year": 2026,
+  "play": 13160,
+  "duration": "3:19",
+  "cover": "https://i1.hdslb.com/bfs/archive/e04d6f2a27edc03e3fb64c548c23ac8ebe92998c.jpg@480w_270h_1c.webp",
+  "tags": [
+   "徵羽摩柯",
+   "Vsinger创作激励计划",
+   "vsinger",
+   "墨清弦",
+   "乐正龙牙",
+   "乐正绫",
+   "中文VOCALOID",
+   "言和"
+  ],
+  "desc": "歌名：《别把夏天关掉》 原唱：洛天依 演唱：Vsinger 作词/作曲/绘画制作：乐小君 视频制作/调教/混音：柯基p ",
+  "tier": "novice"
+ },
+ {
   "bvid": "BV13zaQz8EHX",
   "aid": 115147217573042,
   "title": "（補檔）【巡音ルカ】glass【オリジナル曲】",
@@ -39993,24 +40015,49 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV18Dxt6AERV",
-  "aid": 117541812898704,
-  "title": "英语书惊现术力口p主",
-  "artist": "胃癌p_official",
+  "bvid": "BV1RJcneCEWt",
+  "aid": 113802842476318,
+  "title": "【4K60】THE END / 終点 - cosMo＠暴走P",
+  "artist": "FANdoraxxx",
+  "singers": [
+   "初音未来"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 12975,
+  "duration": "4:10",
+  "cover": "https://i2.hdslb.com/bfs/archive/73ebe34f6d1c1f71d831c7f4e318df46489c8160.jpg@480w_270h_1c.webp",
+  "tags": [
+   "4K",
+   "日语MV",
+   "超分辨率",
+   "暴走P",
+   "初音未来",
+   "VOCALOID",
+   "终点",
+   "音游"
+  ],
+  "desc": "https://www.youtube.com/watch?v=m_phuaZAsGk THE END 个人视频修复 将",
+  "tier": "novice",
+  "yt": "m_phuaZAsGk"
+ },
+ {
+  "bvid": "BV1sPyxzrEk6",
+  "aid": 117649237349738,
+  "title": "VOCALOID/术力口石八甲动画合集",
+  "artist": "秽土天意",
   "singers": [
    "初音ミク"
   ],
   "lang": "ja",
   "year": 2026,
-  "play": 13039,
-  "duration": "4:29",
-  "cover": "https://i1.hdslb.com/bfs/archive/294520765e36ce0e34da035fbe6f708ce9433a96.jpg@480w_270h_1c.webp",
+  "play": 13073,
+  "duration": "2:7",
+  "cover": "https://i1.hdslb.com/bfs/archive/5c838a048bc42a8676fba4e80f70cb52b11effa6.jpg@480w_270h_1c.webp",
   "tags": [
+   "术力口",
    "VOCALOID",
-   "初音ミク",
-   "胃弱",
-   "iyowa",
-   "术力口"
+   "初音ミク"
   ],
   "desc": "-",
   "tier": "novice"
@@ -40068,27 +40115,6 @@ window.SONGS = [
   "tier": "novice"
  },
  {
-  "bvid": "BV1sPyxzrEk6",
-  "aid": 117649237349738,
-  "title": "VOCALOID/术力口石八甲动画合集",
-  "artist": "秽土天意",
-  "singers": [
-   "初音ミク"
-  ],
-  "lang": "ja",
-  "year": 2026,
-  "play": 12864,
-  "duration": "2:7",
-  "cover": "https://i1.hdslb.com/bfs/archive/5c838a048bc42a8676fba4e80f70cb52b11effa6.jpg@480w_270h_1c.webp",
-  "tags": [
-   "术力口",
-   "VOCALOID",
-   "初音ミク"
-  ],
-  "desc": "-",
-  "tier": "novice"
- },
- {
   "bvid": "BV1FBJi6QEwa",
   "aid": 117455863159304,
   "title": "（n站已删老曲）【KAITO】Robinson【レアメタルP】",
@@ -40111,6 +40137,31 @@ window.SONGS = [
    "ロビンソン"
   ],
   "desc": "sm12443962（自删） 原投稿时间:2010年10月16日 6時20分50秒 原视频简介 こんにちは。久しぶりにう",
+  "tier": "novice"
+ },
+ {
+  "bvid": "BV19JWAzzEYF",
+  "aid": 115242042397323,
+  "title": "某家族的御茶会议 Master谱面",
+  "artist": "yorutsuki_",
+  "singers": [
+   "GUMI"
+  ],
+  "lang": "ja",
+  "year": 2025,
+  "play": 12389,
+  "duration": "2:57",
+  "cover": "https://i1.hdslb.com/bfs/archive/7bb0e0168b302a29c55c278311f447c4943622f2.jpg@480w_270h_1c.webp",
+  "tags": [
+   "pjsk",
+   "GUMI",
+   "术力口",
+   "世界计划",
+   "滚苹果p",
+   "音乐游戏",
+   "自制谱"
+  ],
+  "desc": "怀旧向，好听",
   "tier": "novice"
  },
  {
